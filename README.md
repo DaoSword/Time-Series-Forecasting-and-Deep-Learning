@@ -3921,6 +3921,10 @@ This collection primarily focuses on time series forecasting. It also covers adj
   
   - This library expands the [Captum library](https://captum.ai/) with a specific focus on time-series.
 
+- [TimeNet](https://github.com/OpenTSLM/TimeNet)
+
+  - `TimeNet` is an open-source data standard and infrastructure that converts heterogeneous time series datasets into one unified format, so they can be mixed for training temporal foundation models across tasks ([paper](https://arxiv.org/abs/2610.04407)).
+
 - [Time Series Library (TSlib)](https://github.com/thuml/Time-Series-Library)
   
   - `TSlib` is an open-source library for deep learning researchers, especially deep time series analysis.
