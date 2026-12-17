@@ -46,10 +46,11 @@ TOC_PAPERS_LINE = "- [Papers](#Papers)"
 TOC_YEAR_RE = re.compile(r"^  - \[\d{4}\]\(#\d{4}\)$")
 
 REQUIRED_KEYS = ("title", "url", "date", "authors")
-OPTIONAL_KEYS = ("links",)
+OPTIONAL_KEYS = ("venue", "links")
 LINK_KEYS = ("label", "url")
 
 URL_RE = re.compile(r"^https?://\S+$")
+VENUE_YEAR_RE = re.compile(r"(?<!\d)(?:19|20)\d{2}(?!\d)")
 ARXIV_RE = re.compile(r"^arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$")
 STAR_MARKER_RE = re.compile(r"^\s*\*\s")
 
@@ -69,6 +70,7 @@ class Paper:
     date: datetime.date
     authors: str
     links: tuple[Link, ...] = ()
+    venue: str | None = None
 
 
 class DataError(Exception):
@@ -145,6 +147,18 @@ def _parse_date(value: object, line: int, errors: list[str]) -> datetime.date | 
     return None
 
 
+def _check_venue(value: object, line: int, errors: list[str]) -> bool:
+    if not _check_text(value, "venue", line, errors):
+        return False
+    if "`" in value or not VENUE_YEAR_RE.search(value):
+        errors.append(
+            f"line {line}: `venue` must name the venue and its year, such as `ICLR 2026`, "
+            "without backticks"
+        )
+        return False
+    return True
+
+
 def _parse_links(
     node: yaml.Node, value: object, errors: list[str]
 ) -> tuple[Link, ...] | None:
@@ -189,14 +203,16 @@ def _parse_paper(node: yaml.Node, value: object, errors: list[str]) -> Paper | N
     date = _parse_date(value["date"], line, errors)
     authors_ok = _check_text(value["authors"], "authors", line, errors)
 
+    venue_ok = "venue" not in value or _check_venue(value["venue"], line, errors)
+
     links: tuple[Link, ...] | None = ()
     if "links" in value:
         links_node = next(v for k, v in node.value if k.value == "links")
         links = _parse_links(links_node, value["links"], errors)
 
-    if not (title_ok and url_ok and authors_ok) or date is None or links is None:
+    if not (title_ok and url_ok and authors_ok and venue_ok) or date is None or links is None:
         return None
-    return Paper(value["title"], value["url"], date, value["authors"], links)
+    return Paper(value["title"], value["url"], date, value["authors"], links, value.get("venue"))
 
 
 def load_papers(text: str) -> list[Paper]:
@@ -265,6 +281,8 @@ def dump_papers(papers: Sequence[Paper]) -> str:
             f"  date: {paper.date.isoformat()}",
             f"  authors: {_quote(paper.authors)}",
         ]
+        if paper.venue:
+            lines.append(f"  venue: {_quote(paper.venue)}")
         if paper.links:
             lines.append("  links:")
             for link in paper.links:
@@ -305,7 +323,8 @@ def render_papers(papers: Sequence[Paper]) -> str:
     for year, entries in grouped.items():
         lines.extend(("", f"### {year}"))
         for paper in entries:
-            lines.extend(("", f"- [{paper.title}]({paper.url})"))
+            venue = f" `{paper.venue}`" if paper.venue else ""
+            lines.extend(("", f"- [{paper.title}]({paper.url}){venue}"))
             lines.extend(("", f"  - {format_date(paper.date)}, {paper.authors}"))
             if paper.links:
                 links = " ".join(f"[[{link.label}]({link.url})]" for link in paper.links)
