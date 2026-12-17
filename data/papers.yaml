@@ -9,6 +9,7 @@
   url: "https://aclanthology.org/2026.emnlp-main.805/"
   date: 2026-10-24
   authors: "Chenghao Liu, et al."
+  venue: "EMNLP 2026"
   links:
     - label: "Official Code - TimePrune"
       url: "https://github.com/coenliu/timeprune"
@@ -17,6 +18,7 @@
   url: "https://arxiv.org/abs/2609.32363"
   date: 2026-10-14
   authors: "Weiwei Ye, et al."
+  venue: "NeurIPS 2026"
   links:
     - label: "Official Code - DiffPTS"
       url: "https://github.com/wwy155/DiffPTS"
@@ -25,6 +27,7 @@
   url: "https://arxiv.org/abs/2510.24574"
   date: 2026-10-06
   authors: "Hao Wang, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - DistDF"
       url: "https://github.com/Master-PLC/DistDF"
@@ -33,6 +36,7 @@
   url: "https://arxiv.org/abs/2606.14222"
   date: 2026-10-03
   authors: "Xilin Dai, et al."
+  venue: "NeurIPS 2026"
   links:
     - label: "Official Code - ORCA"
       url: "https://github.com/Fifthky/ORCA"
@@ -41,6 +45,7 @@
   url: "https://arxiv.org/abs/2608.23473"
   date: 2026-09-03
   authors: "ChengAo Shen, et al."
+  venue: "EMNLP 2026"
   links:
     - label: "Official Code - MetaCaster"
       url: "https://github.com/D2I-Group/metacaster"
@@ -49,6 +54,7 @@
   url: "https://proceedings.mlr.press/v306/li26bu.html"
   date: 2026-07-06
   authors: "Dongyuan Li, et al."
+  venue: "ICML 2026"
   links:
     - label: "Official Code - ChaTSFM"
       url: "https://github.com/Clearloveyuan/ChaTSFM"
@@ -57,6 +63,7 @@
   url: "https://icml.cc/virtual/2026/poster/60845"
   date: 2026-07-06
   authors: "Wencheng Zhang, et al."
+  venue: "ICML 2026"
   links:
     - label: "Official Code - DualTimesField"
       url: "https://github.com/WisdomTogether/DualTimesField"
@@ -65,6 +72,7 @@
   url: "https://arxiv.org/abs/2605.27286"
   date: 2026-06-09
   authors: "Yiding Liu, et al."
+  venue: "NeurIPS 2026"
   links:
     - label: "Official Code - Falcon-TST"
       url: "https://github.com/ant-intl/Falcon-TST"
@@ -73,6 +81,7 @@
   url: "https://arxiv.org/abs/2512.22702"
   date: 2026-05-30
   authors: "Valentina Moretti, et al."
+  venue: "ICML 2026"
   links:
     - label: "Official Code - deep-forecasting-benchmarking-issues"
       url: "https://github.com/valentina-moretti/deep-forecasting-benchmarking-issues"
@@ -81,6 +90,7 @@
   url: "https://arxiv.org/abs/2605.26562"
   date: 2026-05-26
   authors: "Shuang Liang, et al."
+  venue: "KDD 2026"
   links:
     - label: "Official Code - TSCOMP"
       url: "https://github.com/SUFE-AILAB/TSCOMP"
@@ -89,6 +99,7 @@
   url: "https://arxiv.org/abs/2605.14551"
   date: 2026-05-14
   authors: "Hao Li, et al."
+  venue: "IJCAI 2026"
   links:
     - label: "Official Code - SeesawNet"
       url: "https://github.com/dreamone-Lee/SeesawNet"
@@ -97,6 +108,7 @@
   url: "https://arxiv.org/abs/2509.23597"
   date: 2026-05-13
   authors: "Zheng Wang, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - RootPurge"
       url: "https://github.com/Wangzzzzzzzz/RootPurge"
@@ -105,6 +117,7 @@
   url: "https://arxiv.org/abs/2508.13434"
   date: 2026-05-10
   authors: "Yunfeng Ge, et al."
+  venue: "IJCAI 2026"
   links:
     - label: "Official Code - EventTSF"
       url: "https://github.com/WinfredGe/EventTSF"
@@ -113,6 +126,7 @@
   url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0ba40a7aaea28fb9b4fc4a2229fddb71-Abstract-Conference.html"
   date: 2026-04-25
   authors: "Edgardo Solano Carrillo, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - TEDM"
       url: "https://gitlab.com/dlr-dw/tedm"
@@ -121,11 +135,13 @@
   url: "https://doi.org/10.1145/3774904.3792539"
   date: 2026-04-12
   authors: "Boning Zhang, et al."
+  venue: "WWW 2026"
 
 - title: "AlphaCast: A Human Wisdom-LLM Intelligence Co-Reasoning Framework for Interactive Time Series Forecasting"
   url: "https://arxiv.org/abs/2511.08947"
   date: 2026-04-10
   authors: "Xiaohan Zhang, et al."
+  venue: "CIKM 2026"
   links:
     - label: "Official Code - AlphaCast"
       url: "https://github.com/echo01-ai/AlphaCast"
@@ -134,6 +150,7 @@
   url: "https://arxiv.org/abs/2506.06482"
   date: 2026-03-25
   authors: "Zhiyuan Zhao, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - TimeRecipe"
       url: "https://github.com/AdityaLab/TimeRecipe"
@@ -142,6 +159,7 @@
   url: "https://arxiv.org/abs/2603.21828"
   date: 2026-03-23
   authors: "Hanyin Cheng, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - CoRA"
       url: "https://github.com/decisionintelligence/CoRA"
@@ -155,6 +173,7 @@
   url: "https://arxiv.org/abs/2603.15452"
   date: 2026-03-16
   authors: "Siyuan Wang, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - VoT"
       url: "https://github.com/decisionintelligence/VoT"
@@ -163,6 +182,7 @@
   url: "https://ojs.aaai.org/index.php/AAAI/article/view/39700"
   date: 2026-03-14
   authors: "Chuanru Ren, et al."
+  venue: "AAAI 2026"
   links:
     - label: "Official Code - TimeCAP"
       url: "https://github.com/RCR-LYY/TimeCAP"
@@ -171,6 +191,7 @@
   url: "https://arxiv.org/abs/2504.08818"
   date: 2026-03-06
   authors: "Xinyu Zhang, et al."
+  venue: "KDD 2026"
 
 - title: "Position: Beyond Model-Centric Prediction -- Agentic Time Series Forecasting"
   url: "https://arxiv.org/abs/2602.01776"
@@ -181,6 +202,7 @@
   url: "https://arxiv.org/abs/2603.00629"
   date: 2026-02-28
   authors: "Yunzhong Qiu, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - TATO"
       url: "https://github.com/thulab/TATO"
@@ -189,6 +211,7 @@
   url: "https://arxiv.org/abs/2601.20318"
   date: 2026-02-27
   authors: "Jiyuan Xu, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - CPiRi"
       url: "https://github.com/JasonStraka/CPiRi"
@@ -197,6 +220,7 @@
   url: "https://arxiv.org/abs/2602.21498"
   date: 2026-02-25
   authors: "Boyuan Li, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - PyOmniTS"
       url: "https://github.com/Ladbaby/PyOmniTS"
@@ -205,16 +229,19 @@
   url: "https://arxiv.org/abs/2510.03255"
   date: 2026-02-25
   authors: "Wen Wu, et al."
+  venue: "ICLR 2026"
 
 - title: "TiMi: Empower Time Series Transformers with Multimodal Mixture of Experts"
   url: "https://arxiv.org/abs/2602.21693"
   date: 2026-02-25
   authors: "Jiafeng Lin, et al."
+  venue: "ICML 2026"
 
 - title: "TimeOmni-1: Incentivizing Complex Reasoning with Time Series in Large Language Models"
   url: "https://arxiv.org/abs/2509.24803"
   date: 2026-02-24
   authors: "Tong Guan, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - TimeOmni-1"
       url: "https://github.com/AntonGuan/TimeOmni-1"
@@ -223,6 +250,7 @@
   url: "https://arxiv.org/abs/2602.16220"
   date: 2026-02-18
   authors: "Xu Zhang, et al."
+  venue: "WWW 2026"
   links:
     - label: "Official Code - SEMixer"
       url: "https://github.com/Meteor-Stars/SEMixer"
@@ -231,6 +259,7 @@
   url: "https://arxiv.org/abs/2410.02081"
   date: 2026-02-16
   authors: "Aitian Ma, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - MixLinear"
       url: "https://github.com/aitianma/MixLinear"
@@ -239,11 +268,13 @@
   url: "https://arxiv.org/abs/2510.06419"
   date: 2026-02-11
   authors: "Mert Kayaalp, et al."
+  venue: "ICLR 2026"
 
 - title: "StretchTime: Adaptive Time Series Forecasting via Symplectic Attention"
   url: "https://arxiv.org/abs/2602.08983"
   date: 2026-02-09
   authors: "Yubin Kim, et al."
+  venue: "ICML 2026"
 
 - title: "Position: The Inevitable End of One-Architecture-Fits-All-Domains in Time Series Forecasting"
   url: "https://arxiv.org/abs/2602.01736"
@@ -259,6 +290,7 @@
   url: "https://arxiv.org/abs/2502.10721"
   date: 2026-01-27
   authors: "Xiangfei Qiu, et al."
+  venue: "IJCAI 2026"
   links:
     - label: "Official Code - CS4TS"
       url: "https://github.com/decisionintelligence/CS4TS"
@@ -267,6 +299,7 @@
   url: "https://openreview.net/forum?id=nGBN7UjHcy"
   date: 2026-01-26
   authors: "Coen Adler, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - Beyond-Accuracy-TSFM-Calibration"
       url: "https://github.com/Coaster41/Beyond-Accuracy-TSFM-Calibration"
@@ -283,11 +316,13 @@
   url: "https://arxiv.org/abs/2511.11991"
   date: 2026-01-09
   authors: "Xiang Ma, et al."
+  venue: "AAAI 2026"
 
 - title: "TimeDistill: Efficient Long-Term Time Series Forecasting with MLP via Cross-Architecture Distillation"
   url: "https://arxiv.org/abs/2502.15016"
   date: 2026-01-07
   authors: "Juntong Ni, et al."
+  venue: "KDD 2026"
   links:
     - label: "Official Code - TimeDistill"
       url: "https://github.com/LingFengGold/TimeDistill"
@@ -296,11 +331,13 @@
   url: "https://dl.acm.org/doi/10.1145/3772726.3772794"
   date: 2025-12-16
   authors: "Xu Wang, et al."
+  venue: "ICDA 2025"
 
 - title: "FusAD: Time-Frequency Fusion with Adaptive Denoising for General Time Series Analysis"
   url: "https://arxiv.org/abs/2512.14078"
   date: 2025-12-16
   authors: "Da Zhang, et al."
+  venue: "ICDE 2026"
   links:
     - label: "Official Code - FusAD"
       url: "https://github.com/zhangda1018/FusAD"
@@ -317,6 +354,7 @@
   url: "https://arxiv.org/abs/2505.15312"
   date: 2025-12-09
   authors: "Yuxuan Shu, et al."
+  venue: "AAAI 2026"
   links:
     - label: "Official Code - Sonnet"
       url: "https://github.com/ClaudiaShu/Sonnet"
@@ -325,6 +363,7 @@
   url: "https://arxiv.org/abs/2511.23260"
   date: 2025-11-28
   authors: "Linghao Kong, et al."
+  venue: "AAAI 2026"
   links:
     - label: "Official Code - interPDN"
       url: "https://github.com/leonardokong486/interPDN"
@@ -333,6 +372,7 @@
   url: "https://arxiv.org/abs/2511.10130"
   date: 2025-11-27
   authors: "Jieting Wang, et al."
+  venue: "AAAI 2026"
   links:
     - label: "Official Code - RI-Loss"
       url: "https://github.com/shang-xl/RI-Loss"
@@ -341,16 +381,19 @@
   url: "https://arxiv.org/abs/2511.19256"
   date: 2025-11-24
   authors: "Hang Ding, et al."
+  venue: "AAAI 2026"
 
 - title: "Adapformer: Adaptive Channel Management for Multivariate Time Series Forecasting"
   url: "https://arxiv.org/abs/2511.14632"
   date: 2025-11-18
   authors: "Yuchen Luo, et al."
+  venue: "Neural Networks 2026"
 
 - title: "Rethinking Irregular Time Series Forecasting: A Simple yet Effective Baseline"
   url: "https://arxiv.org/abs/2505.11250"
   date: 2025-11-17
   authors: "Xvyuan Liu, et al."
+  venue: "AAAI 2026"
   links:
     - label: "Official Code - APN"
       url: "https://github.com/decisionintelligence/APN"
@@ -359,6 +402,7 @@
   url: "https://arxiv.org/abs/2508.01727"
   date: 2025-11-14
   authors: "Sisuo Lyu, et al."
+  venue: "AAAI 2026"
   links:
     - label: "Official Code - OccamVTS"
       url: "https://github.com/sisuolv/OccamVTS"
@@ -367,6 +411,7 @@
   url: "https://arxiv.org/abs/2511.10200"
   date: 2025-11-13
   authors: "Jieting Wang, et al."
+  venue: "AAAI 2026"
   links:
     - label: "Official Code - OCE-TS"
       url: "https://github.com/Shi-hm/OCE-TS"
@@ -375,6 +420,7 @@
   url: "https://arxiv.org/abs/2511.09924"
   date: 2025-11-13
   authors: "Hu Zhang, et al."
+  venue: "AAAI 2026"
   links:
     - label: "Official Code - MDMLP-EIA"
       url: "https://github.com/zh1985csuccsu/MDMLP-EIA"
@@ -388,6 +434,7 @@
   url: "https://arxiv.org/abs/2511.08396"
   date: 2025-11-11
   authors: "Zhiwei Zhang, et al."
+  venue: "AAAI 2026"
   links:
     - label: "Official Code - EMAformer"
       url: "https://github.com/PlanckChang/EMAformer"
@@ -396,6 +443,7 @@
   url: "https://aclanthology.org/2025.findings-emnlp.58/"
   date: 2025-11-09
   authors: "Yuhang Pei, et al."
+  venue: "EMNLP 2025 Findings"
   links:
     - label: "Official Code - LEAF"
       url: "https://github.com/YushengZhao/LEAF"
@@ -404,6 +452,7 @@
   url: "https://arxiv.org/abs/2505.14766"
   date: 2025-11-04
   authors: "Ben Cohen, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - toto"
       url: "https://github.com/DataDog/toto"
@@ -412,6 +461,7 @@
   url: "https://arxiv.org/abs/2404.14757"
   date: 2025-11-02
   authors: "Xiongxiao Xu, et al."
+  venue: "CIKM 2025"
   links:
     - label: "Official Code - SST"
       url: "https://github.com/XiongxiaoXu/SST"
@@ -420,6 +470,7 @@
   url: "https://arxiv.org/abs/2505.24003"
   date: 2025-10-31
   authors: "ChengAo Shen, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - dmmv"
       url: "https://github.com/D2I-Group/dmmv"
@@ -428,11 +479,13 @@
   url: "https://arxiv.org/abs/2510.25502"
   date: 2025-10-31
   authors: "Vladyslav Moroshan, et al."
+  venue: "NeurIPS 2026"
 
 - title: "Selective Learning for Deep Time Series Forecasting"
   url: "https://arxiv.org/abs/2510.25207"
   date: 2025-10-29
   authors: "Yisong Fu, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - selective-learning"
       url: "https://github.com/GestaltCogTeam/selective-learning"
@@ -441,6 +494,7 @@
   url: "https://arxiv.org/abs/2511.00053"
   date: 2025-10-28
   authors: "Hao Wang, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - QDF"
       url: "https://github.com/Master-PLC/QDF"
@@ -449,6 +503,7 @@
   url: "https://arxiv.org/abs/2502.14704"
   date: 2025-10-27
   authors: "Yuxuan Yang, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - SCAM"
       url: "https://github.com/Dutch-voyage/SCAM"
@@ -457,11 +512,13 @@
   url: "https://arxiv.org/abs/2510.23051"
   date: 2025-10-27
   authors: "Tengxue Zhang, et al."
+  venue: "ICLR 2026"
 
 - title: "DMSC: Dynamic Multi-Scale Coordination Framework for Time Series Forecasting"
   url: "https://arxiv.org/abs/2508.02753"
   date: 2025-10-23
   authors: "Haonan Yang, et al."
+  venue: "TKDD 2026"
   links:
     - label: "Official Code - DMSC"
       url: "https://github.com/1327679995/DMSC"
@@ -470,6 +527,7 @@
   url: "https://arxiv.org/abs/2510.19980"
   date: 2025-10-22
   authors: "Renzhao Liang, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - AMRC"
       url: "https://github.com/MazelTovy/AMRC"
@@ -478,6 +536,7 @@
   url: "https://arxiv.org/abs/2510.19710"
   date: 2025-10-22
   authors: "Hui He, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - SEMPO"
       url: "https://github.com/mala-lab/SEMPO"
@@ -486,6 +545,7 @@
   url: "https://arxiv.org/abs/2510.19236"
   date: 2025-10-22
   authors: "Annan Yu, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - TSFM-Biases"
       url: "https://github.com/amazon-science/TSFM-Biases"
@@ -494,6 +554,7 @@
   url: "https://arxiv.org/abs/2510.14510"
   date: 2025-10-20
   authors: "Xingjian Wu, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - SRSNet"
       url: "https://github.com/decisionintelligence/SRSNet"
@@ -510,6 +571,7 @@
   url: "https://arxiv.org/abs/2510.14814"
   date: 2025-10-16
   authors: "Zhiyuan Zhao, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - ShifTS"
       url: "https://github.com/AdityaLab/ShifTS"
@@ -523,6 +585,7 @@
   url: "https://arxiv.org/abs/2506.14087"
   date: 2025-10-10
   authors: "Zhongzheng Qiao, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - MSFT"
       url: "https://github.com/zqiao11/MSFT"
@@ -536,6 +599,7 @@
   url: "https://arxiv.org/abs/2510.04134"
   date: 2025-10-05
   authors: "Yiming Niu, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - PhaseFormer_TSL"
       url: "https://github.com/neumyor/PhaseFormer_TSL"
@@ -544,6 +608,7 @@
   url: "https://arxiv.org/abs/2510.03358"
   date: 2025-10-02
   authors: "Annan Yu, et al."
+  venue: "ICLR 2026"
 
 - title: "U-Cast: Learning Hierarchical Structures for High-Dimensional Time Series Forecasting"
   url: "https://arxiv.org/abs/2507.15119"
@@ -565,6 +630,7 @@
   url: "https://arxiv.org/abs/2509.14868"
   date: 2025-09-19
   authors: "Qianyang Li, et al."
+  venue: "ICASSP 2026"
   links:
     - label: "Official Code - DPANet"
       url: "https://github.com/hit636/DPANet"
@@ -573,6 +639,7 @@
   url: "https://arxiv.org/abs/2509.14933"
   date: 2025-09-18
   authors: "Xiangfei Qiu, et al."
+  venue: "ICML 2026"
   links:
     - label: "Official Code - DAG"
       url: "https://github.com/decisionintelligence/DAG"
@@ -581,6 +648,7 @@
   url: "https://arxiv.org/abs/2509.15105"
   date: 2025-09-18
   authors: "Liran Nochumsohn, et al."
+  venue: "TMLR 2026"
   links:
     - label: "Official Code - SuperLinear"
       url: "https://github.com/azencot-group/SuperLinear"
@@ -597,11 +665,13 @@
   url: "https://arxiv.org/abs/2508.19609"
   date: 2025-08-27
   authors: "Zhuohang Zhu, et al."
+  venue: "CIKM 2025"
 
 - title: "FLAIRR-TS -- Forecasting LLM-Agents with Iterative Refinement and Retrieval for Time Series"
   url: "https://arxiv.org/abs/2508.19279"
   date: 2025-08-24
   authors: "Gunjan Jalori, et al."
+  venue: "EMNLP 2025 Findings"
 
 - title: "Interpreting Time Series Forecasts with LIME and SHAP: A Case Study on the Air Passengers Dataset"
   url: "https://arxiv.org/abs/2508.12253"
@@ -612,11 +682,13 @@
   url: "https://arxiv.org/abs/2508.08825"
   date: 2025-08-12
   authors: "Zheng Zhou, et al."
+  venue: "Expert Systems with Applications 2026"
 
 - title: "From Values to Tokens: An LLM-Driven Framework for Context-aware Time Series Forecasting via Symbolic Discretization"
   url: "https://arxiv.org/abs/2508.09191"
   date: 2025-08-08
   authors: "Xiaoyu Tao, et al."
+  venue: "IJCAI 2026"
   links:
     - label: "Official Code - TokenCast"
       url: "https://github.com/Xiaoyu-Tao/TokenCast"
@@ -625,6 +697,7 @@
   url: "https://arxiv.org/abs/2508.04251"
   date: 2025-08-06
   authors: "Abdul Monaf Chowdhury, et al."
+  venue: "AAAI 2026"
   links:
     - label: "Official Code - T3Time"
       url: "https://github.com/monaf-chowdhury/T3Time"
@@ -633,6 +706,7 @@
   url: "https://dl.acm.org/doi/10.1145/3711896.3736881"
   date: 2025-08-03
   authors: "Haiqi Jiang, et al."
+  venue: "KDD 2025"
   links:
     - label: "Official Code - CMA_KDD_2025"
       url: "https://github.com/FancyAI-SCNU/CMA_KDD_2025"
@@ -641,16 +715,19 @@
   url: "https://dl.acm.org/doi/10.1145/3711896.3736934"
   date: 2025-08-03
   authors: "Weijun Chen, et al."
+  venue: "KDD 2025"
 
 - title: "Tailored Forecasting from Short Time Series via Meta-learning"
   url: "https://arxiv.org/abs/2501.16325"
   date: 2025-07-31
   authors: "Declan A. Norton, et al."
+  venue: "Science Advances 2026"
 
 - title: "Multi-period Learning for Financial Time Series Forecasting"
   url: "https://dl.acm.org/doi/10.1145/3690624.3709422"
   date: 2025-07-20
   authors: "Xu Zhang, et al."
+  venue: "KDD 2025"
   links:
     - label: "Official Code - MLF"
       url: "https://github.com/Meteor-Stars/MLF"
@@ -659,6 +736,7 @@
   url: "https://arxiv.org/abs/2507.12803"
   date: 2025-07-17
   authors: "Qianru Zhang, et al."
+  venue: "Neural Networks 2027"
 
 - title: "The Power of Architecture: Deep Dive into Transformer Architectures for Long-Term Time Series Forecasting"
   url: "https://arxiv.org/abs/2507.13043"
@@ -680,6 +758,7 @@
   url: "https://proceedings.mlr.press/v267/huang25az.html"
   date: 2025-07-13
   authors: "Qihe Huang, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - TimeBase"
       url: "https://github.com/hqh0728/TimeBase"
@@ -696,6 +775,7 @@
   url: "https://arxiv.org/abs/2506.03176"
   date: 2025-07-02
   authors: "Bin Wang, et al."
+  venue: "IJCAI 2025"
   links:
     - label: "Official Code - SoP"
       url: "https://github.com/hanyuki23/SoP"
@@ -704,6 +784,7 @@
   url: "https://arxiv.org/abs/2503.08271"
   date: 2025-07-01
   authors: "Wenzhe Niu, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - LangTime"
       url: "https://github.com/niuwz/LangTime"
@@ -717,6 +798,7 @@
   url: "https://arxiv.org/abs/2506.10630"
   date: 2025-06-12
   authors: "Yucong Luo, et al."
+  venue: "CIKM 2026"
   links:
     - label: "Official Code - Time-R1"
       url: "https://github.com/lqzxt/Time-R1"
@@ -725,6 +807,7 @@
   url: "https://arxiv.org/abs/2410.11802"
   date: 2025-06-12
   authors: "Zhe Li, et al."
+  venue: "KDD 2025"
   links:
     - label: "Official Code - TSFM-Bench"
       url: "https://github.com/decisionintelligence/TSFM-Bench"
@@ -733,6 +816,7 @@
   url: "https://arxiv.org/abs/2503.10873"
   date: 2025-06-11
   authors: "Pedro Pessoa, et al."
+  venue: "Machine Learning: Science and Technology 2025"
   links:
     - label: "Official Code - Mamba-ProbTSF"
       url: "https://github.com/PessoaP/Mamba-ProbTSF"
@@ -741,6 +825,7 @@
   url: "https://arxiv.org/abs/2505.24511"
   date: 2025-06-10
   authors: "Jiahao Wang, et al."
+  venue: "WSDM 2026"
   links:
     - label: "Official Code - TimeReasoner"
       url: "https://github.com/realwangjiahao/TimeReasoner"
@@ -757,6 +842,7 @@
   url: "https://arxiv.org/abs/2506.08939"
   date: 2025-06-10
   authors: "Hang Ye, et al."
+  venue: "WASA 2025"
   links:
     - label: "Official Code - KARMA"
       url: "https://github.com/yedadasd/KARMA"
@@ -765,6 +851,7 @@
   url: "https://arxiv.org/abs/2506.06005"
   date: 2025-06-06
   authors: "Yihang Wang, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - LightGTS"
       url: "https://github.com/decisionintelligence/LightGTS"
@@ -773,6 +860,7 @@
   url: "https://arxiv.org/abs/2505.24835"
   date: 2025-06-05
   authors: "Fuyuan Lyu, et al."
+  venue: "KDD 2025"
   links:
     - label: "Official Code - RTS-PnO"
       url: "https://github.com/fuyuanlyu/RTS-PnO"
@@ -781,6 +869,7 @@
   url: "https://arxiv.org/abs/2506.05515"
   date: 2025-06-05
   authors: "Adrien Cortés, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - timeMCL"
       url: "https://github.com/Victorletzelter/timeMCL"
@@ -789,6 +878,7 @@
   url: "https://arxiv.org/abs/2502.08942"
   date: 2025-06-01
   authors: "Zihao Li, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - TaTS"
       url: "https://github.com/iDEA-iSAIL-Lab-UIUC/TaTS"
@@ -797,6 +887,7 @@
   url: "https://arxiv.org/abs/2505.22815"
   date: 2025-05-30
   authors: "Zhangyi Hu, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - VIMTS"
       url: "https://github.com/WHU-HZY/VIMTS"
@@ -805,6 +896,7 @@
   url: "https://arxiv.org/abs/2505.23017"
   date: 2025-05-30
   authors: "Xingjian Wu, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - K2VAE"
       url: "https://github.com/decisionintelligence/K2VAE"
@@ -813,6 +905,7 @@
   url: "https://arxiv.org/abs/2502.00816"
   date: 2025-05-30
   authors: "Yong Liu, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - Sundial"
       url: "https://github.com/thuml/Sundial"
@@ -821,6 +914,7 @@
   url: "https://arxiv.org/abs/2505.23583"
   date: 2025-05-29
   authors: "Zhiding Liu, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - PIR"
       url: "https://github.com/icantnamemyself/PIR"
@@ -829,16 +923,19 @@
   url: "https://arxiv.org/abs/2505.23195"
   date: 2025-05-29
   authors: "Lifan Zhao, et al."
+  venue: "NeurIPS 2025"
 
 - title: "Explainable Multi-modal Time Series Prediction with LLM-in-the-Loop"
   url: "https://arxiv.org/abs/2503.01013"
   date: 2025-05-27
   authors: "Yushan Jiang, et al."
+  venue: "NeurIPS 2025"
 
 - title: "TimePro: Efficient Multivariate Long-term Time Series Forecasting with Variable- and Time-Aware Hyper-state"
   url: "https://arxiv.org/abs/2505.20774"
   date: 2025-05-27
   authors: "Xiaowen Ma, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - TimePro"
       url: "https://github.com/xwmaxwma/TimePro"
@@ -847,6 +944,7 @@
   url: "https://arxiv.org/abs/2505.17871"
   date: 2025-05-27
   authors: "Zezhi Shao, et al."
+  venue: "KDD 2025"
   links:
     - label: "Official Code - BLAST"
       url: "https://github.com/GestaltCogTeam/BLAST"
@@ -855,6 +953,7 @@
   url: "https://arxiv.org/abs/2505.19090"
   date: 2025-05-25
   authors: "Haotian Si, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - CMoS"
       url: "https://github.com/CSTCloudOps/CMoS"
@@ -863,6 +962,7 @@
   url: "https://arxiv.org/abs/2505.17431"
   date: 2025-05-23
   authors: "Boyuan Li, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - PyOmniTS"
       url: "https://github.com/Ladbaby/PyOmniTS"
@@ -871,6 +971,7 @@
   url: "https://arxiv.org/abs/2409.06282"
   date: 2025-05-22
   authors: "Haochen Yuan, et al."
+  venue: "ICML 2026"
 
 - title: "Output Scaling: YingLong-Delayed Chain of Thought in a Large Pretrained Time Series Forecasting Model"
   url: "https://arxiv.org/abs/2506.11029"
@@ -884,6 +985,7 @@
   url: "https://arxiv.org/abs/2501.13041"
   date: 2025-05-20
   authors: "Yifan Hu, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - TimeFilter"
       url: "https://github.com/TROUBADOUR000/TimeFilter"
@@ -892,6 +994,7 @@
   url: "https://arxiv.org/abs/2505.04278"
   date: 2025-05-19
   authors: "Weiwei Ye, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - NsDiff"
       url: "https://github.com/wwy155/NsDiff"
@@ -900,6 +1003,7 @@
   url: "https://arxiv.org/abs/2505.12917"
   date: 2025-05-19
   authors: "Shengsheng Lin, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - TQNet"
       url: "https://github.com/ACAT-SCUT/TQNet"
@@ -916,6 +1020,7 @@
   url: "https://arxiv.org/abs/2505.08550"
   date: 2025-05-14
   authors: "Wenzhen Yue, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - OLinear"
       url: "https://github.com/jackyue1994/OLinear"
@@ -929,6 +1034,7 @@
   url: "https://arxiv.org/abs/2505.04158"
   date: 2025-05-07
   authors: "Yulong Wang, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - FilterTS"
       url: "https://github.com/wyl010607/FilterTS"
@@ -937,6 +1043,7 @@
   url: "https://arxiv.org/abs/2505.04163"
   date: 2025-05-07
   authors: "Sungwon Han, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - RAFT"
       url: "https://github.com/archon159/RAFT"
@@ -945,6 +1052,7 @@
   url: "https://arxiv.org/abs/2505.02138"
   date: 2025-05-06
   authors: "Chenxi Liu, et al."
+  venue: "ICDE 2025"
   links:
     - label: "Official Code - TimeKD"
       url: "https://github.com/ChenxiLiu-HNU/TimeKD"
@@ -953,6 +1061,7 @@
   url: "https://arxiv.org/abs/2402.02399"
   date: 2025-05-06
   authors: "Hao Wang, et al."
+  venue: "ICLR 2025"
   links:
     - label: "Official Code - FreDF"
       url: "https://github.com/Master-PLC/FreDF"
@@ -961,16 +1070,19 @@
   url: "https://arxiv.org/abs/2505.02011"
   date: 2025-05-04
   authors: "Minhyuk Lee, et al."
+  venue: "IJCAI 2025"
 
 - title: "A Closer Look at Transformers for Time Series Forecasting: Understanding Why They Work and Where They Struggle"
   url: "https://openreview.net/forum?id=kHEVCfES4Q"
   date: 2025-05-01
   authors: "Yu Chen, et al."
+  venue: "ICML 2025"
 
 - title: "Hi-Patch: Hierarchical Patch GNN for Irregular Multivariate Time Series"
   url: "https://openreview.net/forum?id=nBgQ66iEUu"
   date: 2025-05-01
   authors: "Yicheng Luo, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - Hi-Patch"
       url: "https://github.com/easonLuo2001/Hi-Patch"
@@ -979,6 +1091,7 @@
   url: "https://arxiv.org/abs/2412.03104"
   date: 2025-04-16
   authors: "Zhe Xie, et al."
+  venue: "VLDB 2025"
   links:
     - label: "Official Code - ChatTS"
       url: "https://github.com/NetManAIOps/ChatTS"
@@ -987,6 +1100,7 @@
   url: "https://www.techrxiv.org/users/909144/articles/1283131-a-comprehensive-survey-of-time-series-forecasting-concepts-challenges-and-future-directions"
   date: 2025-04-10
   authors: "Mingyue Cheng, et al."
+  venue: "TKDE 2026"
   links:
     - label: "Official Code - Awesome-Papers-Time-Series-Forecasting"
       url: "https://github.com/USTCAGI/Awesome-Papers-Time-Series-Forecasting"
@@ -995,6 +1109,7 @@
   url: "https://arxiv.org/abs/2504.07654"
   date: 2025-04-10
   authors: "Yusuf Meric Karadag, et al."
+  venue: "Neurocomputing 2026"
 
 - title: "Foundation Models for Time Series: A Survey"
   url: "https://arxiv.org/abs/2504.04011"
@@ -1013,6 +1128,7 @@
   url: "https://arxiv.org/abs/2406.01638"
   date: 2025-03-29
   authors: "Chenxi Liu, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - TimeCMA"
       url: "https://github.com/ChenxiLiu-HNU/TimeCMA"
@@ -1021,11 +1137,13 @@
   url: "https://arxiv.org/abs/2502.18410"
   date: 2025-03-27
   authors: "Young-Chae Hong, et al."
+  venue: "AAAI 2025 Workshop"
 
 - title: "Towards Neural Scaling Laws for Time Series Foundation Models"
   url: "https://arxiv.org/abs/2410.12360"
   date: 2025-03-18
   authors: "Qingren Yao, et al."
+  venue: "ICLR 2025"
   links:
     - label: "Official Code - TSFM-ScalingLaws"
       url: "https://github.com/Qingrenn/TSFM-ScalingLaws"
@@ -1034,6 +1152,7 @@
   url: "https://arxiv.org/abs/2501.15125"
   date: 2025-03-16
   authors: "Ziqi Liu."
+  venue: "AISTATS 2025"
   links:
     - label: "Official Code - FreqMoE-main"
       url: "https://github.com/sunbus100/FreqMoE-main"
@@ -1042,6 +1161,7 @@
   url: "https://arxiv.org/abs/2503.12107"
   date: 2025-03-15
   authors: "Sebastian Pineda Arango, et al."
+  venue: "AISTATS 2025"
   links:
     - label: "Official Code - chronosx"
       url: "https://github.com/amazon-science/chronos-forecasting/tree/chronosx"
@@ -1050,6 +1170,7 @@
   url: "https://arxiv.org/abs/2412.08099"
   date: 2025-03-12
   authors: "Fuqiang Liu, et al."
+  venue: "AISTATS 2025"
   links:
     - label: "Official Code - AdvAttack_LLM4TS"
       url: "https://github.com/JohnsonJiang1996/AdvAttack_LLM4TS"
@@ -1066,11 +1187,13 @@
   url: "https://arxiv.org/abs/2502.11418"
   date: 2025-03-10
   authors: "Geon Lee, et al."
+  venue: "AAAI 2025"
 
 - title: "TS-LIF: A Temporal Segment Spiking Neuron Network for Time Series Forecasting"
   url: "https://arxiv.org/abs/2503.05108"
   date: 2025-03-07
   authors: "Shibo Feng, et al."
+  venue: "ICLR 2025"
   links:
     - label: "Official Code - TS-LIF"
       url: "https://github.com/kkking-kk/TS-LIF"
@@ -1084,6 +1207,7 @@
   url: "https://arxiv.org/abs/2503.00877"
   date: 2025-03-02
   authors: "Dilfira Kudrat, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - PS_Loss"
       url: "https://github.com/Dilfiraa/PS_Loss"
@@ -1092,6 +1216,7 @@
   url: "https://arxiv.org/abs/2502.21245"
   date: 2025-02-28
   authors: "Haoran Zhang, et al"
+  venue: "ACM MM 2025"
 
 - title: "Efficient Time Series Forecasting via Hyper-Complex Models and Frequency Aggregation"
   url: "https://arxiv.org/abs/2502.19983"
@@ -1102,6 +1227,7 @@
   url: "https://arxiv.org/abs/2502.06910"
   date: 2025-02-26
   authors: "Songtao Huang, et al."
+  venue: "ICLR 2025"
   links:
     - label: "Official Code - TimeKAN"
       url: "https://github.com/huangst21/TimeKAN"
@@ -1110,6 +1236,7 @@
   url: "https://arxiv.org/abs/2501.17216"
   date: 2025-02-22
   authors: "Jingru Fei, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - Amplifier"
       url: "https://github.com/aikunyi/Amplifier"
@@ -1118,6 +1245,7 @@
   url: "https://arxiv.org/abs/2502.16294"
   date: 2025-02-22
   authors: "Ege Onur Taga, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - TimePFN"
       url: "https://github.com/egetaga/TimePFN"
@@ -1126,6 +1254,7 @@
   url: "https://arxiv.org/abs/2410.05711"
   date: 2025-02-21
   authors: "Daoyu Wang, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - TimeDART"
       url: "https://github.com/Melmaphother/TimeDART"
@@ -1134,11 +1263,13 @@
   url: "https://arxiv.org/abs/2502.13725"
   date: 2025-02-19
   authors: "Juyuan Zhang, et al."
+  venue: "ACL 2025 Workshop"
 
 - title: "AdaPTS: Adapting Univariate Foundation Models to Probabilistic Multivariate Time Series Forecasting"
   url: "https://arxiv.org/abs/2502.10235"
   date: 2025-02-14
   authors: "Abdelhakim Benechehab, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - AdaPTS"
       url: "https://github.com/abenechehab/AdaPTS"
@@ -1147,6 +1278,7 @@
   url: "https://arxiv.org/abs/2502.08869"
   date: 2025-02-13
   authors: "Jingchao Ni, et al."
+  venue: "IJCAI 2025"
   links:
     - label: "Official Code - awesome-vision-time-series"
       url: "https://github.com/D2I-Group/awesome-vision-time-series"
@@ -1155,6 +1287,7 @@
   url: "https://arxiv.org/abs/2502.08302"
   date: 2025-02-12
   authors: "Shibo Feng, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - HDT"
       url: "https://github.com/hdtkk/HDT"
@@ -1171,6 +1304,7 @@
   url: "https://arxiv.org/abs/2412.17323"
   date: 2025-02-11
   authors: "Artyom Stitsyuk, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - xPatch"
       url: "https://github.com/stitsyuk/xPatch"
@@ -1179,11 +1313,13 @@
   url: "https://arxiv.org/abs/2401.16777"
   date: 2025-02-06
   authors: "Wei Fan, et al."
+  venue: "KDD 2025"
 
 - title: "Error-quantified Conformal Inference for Time Series"
   url: "https://arxiv.org/abs/2502.00818"
   date: 2025-02-02
   authors: "Junxi Wu, et al."
+  venue: "ICLR 2025"
   links:
     - label: "Official Code - Error-quantified-Conformal-Inference"
       url: "https://github.com/creator-xi/Error-quantified-Conformal-Inference"
@@ -1192,6 +1328,7 @@
   url: "https://arxiv.org/abs/2501.13989"
   date: 2025-01-23
   authors: "Wenzhen Yue, et al."
+  venue: "IJCAI 2025"
   links:
     - label: "Official Code - FreEformer"
       url: "https://github.com/jackyue1994/FreEformer"
@@ -1200,16 +1337,19 @@
   url: "https://openreview.net/forum?id=MZDdTzN6Cy"
   date: 2025-01-23
   authors: "Chenghan Li, et al."
+  venue: "ICLR 2025"
 
 - title: "Towards Lightweight Time Series Forecasting: a Patch-wise Transformer with Weak Data Enriching"
   url: "https://arxiv.org/abs/2501.10448"
   date: 2025-01-14
   authors: "Meng Wang, et al."
+  venue: "ICDE 2025"
 
 - title: "Battling the Non-stationarity in Time Series Forecasting via Test-time Adaptation"
   url: "https://arxiv.org/abs/2501.04970"
   date: 2025-01-09
   authors: "HyunGi Kim, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - TAFAS"
       url: "https://github.com/kimanki/TAFAS"
@@ -1218,6 +1358,7 @@
   url: "https://arxiv.org/abs/2501.02945"
   date: 2025-01-09
   authors: "Shi Bin Hoo, et al."
+  venue: "TMLR 2026"
   links:
     - label: "Official Code - tabpfn-time-series"
       url: "https://github.com/liam-sbhoo/tabpfn-time-series"
@@ -1226,11 +1367,13 @@
   url: "https://arxiv.org/abs/2501.03747"
   date: 2025-01-07
   authors: "Yuxiao Hu, et al."
+  venue: "ICLR 2025"
 
 - title: "LMS-AutoTSF: Learnable Multi-Scale Decomposition and Integrated Autocorrelation for Time Series Forecasting"
   url: "https://arxiv.org/abs/2412.06866"
   date: 2025-01-07
   authors: "Ibrahim Delibasoglu, et al."
+  venue: "Engineering Applications of Artificial Intelligence 2026"
   links:
     - label: "Official Code - LMS-TSF"
       url: "https://github.com/mribrahim/LMS-TSF"
@@ -1239,6 +1382,7 @@
   url: "https://arxiv.org/abs/2501.02735"
   date: 2025-01-06
   authors: "Xiwen Chen, et al."
+  venue: "AAAI 2025"
 
 - title: "AverageLinear: Enhance Long-Term Time series forcasting with simple averaging"
   url: "https://arxiv.org/abs/2412.20727"
@@ -1252,16 +1396,19 @@
   url: "https://arxiv.org/abs/2412.20810"
   date: 2024-12-30
   authors: "Huanyu Zhang, et al."
+  venue: "TKDE 2025"
 
 - title: "Unlocking the Power of Patch: Patch-Based MLP for Long-Term Time Series Forecasting"
   url: "https://arxiv.org/abs/2405.13575"
   date: 2024-12-25
   authors: "Peiwang Tang, et al."
+  venue: "AAAI 2025"
 
 - title: "Hierarchical Classification Auxiliary Network for Time Series Forecasting"
   url: "https://arxiv.org/abs/2405.18975"
   date: 2024-12-24
   authors: "Yanru Sun, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - HCAN"
       url: "https://github.com/syrgithub/hcan"
@@ -1270,6 +1417,7 @@
   url: "https://arxiv.org/abs/2412.10859"
   date: 2024-12-23
   authors: "Xiangfei Qiu, et al."
+  venue: "KDD 2025"
   links:
     - label: "Official Code - DUET"
       url: "https://github.com/decisionintelligence/duet"
@@ -1278,6 +1426,7 @@
   url: "https://arxiv.org/abs/2412.17176"
   date: 2024-12-22
   authors: "Md Mahmuddun Nabi Murad, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - WPMixer"
       url: "https://github.com/Secure-and-Intelligent-Systems-Lab/WPMixer"
@@ -1286,11 +1435,13 @@
   url: "https://arxiv.org/abs/2412.16643"
   date: 2024-12-21
   authors: "Silin Yang, et al."
+  venue: "ICASSP 2025"
 
 - title: "Cherry-Picking in Time Series Forecasting: How to Select Datasets to Make Your Model Shine"
   url: "https://arxiv.org/abs/2412.14435"
   date: 2024-12-19
   authors: "Luis Roque, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - bench"
       url: "https://github.com/luisroque/bench"
@@ -1299,6 +1450,7 @@
   url: "https://arxiv.org/abs/2312.06220"
   date: 2024-12-17
   authors: "Haoxin Wang, et al."
+  venue: "AAAI 2025"
 
 - title: "LiNo: Advancing Recursive Residual Decomposition of Linear and Nonlinear Patterns for Robust Time Series Forecasting"
   url: "https://arxiv.org/abs/2410.17159"
@@ -1312,6 +1464,7 @@
   url: "https://arxiv.org/abs/2412.12886"
   date: 2024-12-17
   authors: "Jiexi Liu, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - TimeCHEAT"
       url: "https://github.com/Alrash/TimeCHEAT"
@@ -1320,6 +1473,7 @@
   url: "https://arxiv.org/abs/2412.11376"
   date: 2024-12-16
   authors: "Chengsen Wang, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - ChatTime"
       url: "https://github.com/forestsking/chattime"
@@ -1328,6 +1482,7 @@
   url: "https://arxiv.org/abs/2403.01493"
   date: 2024-12-14
   authors: "Mingyue Cheng, et al."
+  venue: "WWW 2025 Companion"
   links:
     - label: "Official Code - ConvTimeNet"
       url: "https://github.com/Mingyue-Cheng/ConvTimeNet"
@@ -1336,6 +1491,7 @@
   url: "https://arxiv.org/abs/2412.09328"
   date: 2024-12-12
   authors: "Jiaxin Gao, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - ARMD"
       url: "https://github.com/daxin007/ARMD"
@@ -1349,6 +1505,7 @@
   url: "https://doi.org/10.1016/j.ins.2024.121715"
   date: 2024-11-29
   authors: "Yuning Wei, et al."
+  venue: "Information Sciences 2025"
   links:
     - label: "Official Code"
       url: "https://github.com/OrigamiSL/A2A"
@@ -1357,6 +1514,7 @@
   url: "https://arxiv.org/abs/2411.17257"
   date: 2024-11-26
   authors: "Yuang Zhao, et al."
+  venue: "DASFAA 2026"
   links:
     - label: "Official Code - DiPE-Linear"
       url: "https://github.com/wintertee/dipe-linear"
@@ -1365,6 +1523,7 @@
   url: "https://arxiv.org/abs/2409.18696"
   date: 2024-11-13
   authors: "Chengsen Wang, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - GLAFF"
       url: "https://github.com/ForestsKing/GLAFF"
@@ -1373,6 +1532,7 @@
   url: "https://arxiv.org/abs/2405.15124"
   date: 2024-11-09
   authors: "Jingzhe Shi, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - ScalingLawForTimeSeriesForecasting"
       url: "https://github.com/jingzheshi/scalinglawfortimeseriesforecasting"
@@ -1386,6 +1546,7 @@
   url: "https://arxiv.org/abs/2411.04554"
   date: 2024-11-07
   authors: "Qiang Wu, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - Peri-midFormer"
       url: "https://github.com/WuQiangXDU/Peri-midFormer"
@@ -1394,6 +1555,7 @@
   url: "https://arxiv.org/abs/2404.01340"
   date: 2024-11-06
   authors: "Jialin Chen, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - TimeSeriesCCM"
       url: "https://github.com/graph-and-geometric-learning/timeseriesccm"
@@ -1407,6 +1569,7 @@
   url: "https://arxiv.org/abs/2403.12372"
   date: 2024-11-05
   authors: "Mingyue Cheng, et al."
+  venue: "WSDM 2025"
   links:
     - label: "Official Code - CrossTimeNet"
       url: "https://github.com/mingyue-cheng/crosstimenet"
@@ -1415,6 +1578,7 @@
   url: "https://arxiv.org/abs/2407.12415"
   date: 2024-11-05
   authors: "Xingyu Zhang, et al."
+  venue: "ACM MM 2024"
   links:
     - label: "Offcial Code - FreDF"
       url: "https://github.com/Zh-XY22/FreDF"
@@ -1423,6 +1587,7 @@
   url: "https://arxiv.org/abs/2411.01842"
   date: 2024-11-04
   authors: "Jiawen Zhang, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - ElasTST"
       url: "https://github.com/microsoft/ProbTS/tree/elastst"
@@ -1431,6 +1596,7 @@
   url: "https://arxiv.org/abs/2411.01623"
   date: 2024-11-03
   authors: "Kun Yi, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - FilterNet"
       url: "https://github.com/aikunyi/filternet"
@@ -1439,6 +1605,7 @@
   url: "https://arxiv.org/abs/2410.23992"
   date: 2024-10-31
   authors: "Zongjiang Shang, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - Ada-MSHyper"
       url: "https://github.com/shangzongjiang/Ada-MSHyper"
@@ -1447,6 +1614,7 @@
   url: "https://arxiv.org/abs/2410.23160"
   date: 2024-10-30
   authors: "Jingge Xiao, et al."
+  venue: "TKDE 2026"
   links:
     - label: "Official Code - FlexTSF"
       url: "https://github.com/jingge326/flextsf"
@@ -1455,6 +1623,7 @@
   url: "https://arxiv.org/abs/2409.17515"
   date: 2024-10-30
   authors: "Xinlei Wang, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - From_News_to_Forecast"
       url: "https://github.com/ameliawong1996/From_News_to_Forecast"
@@ -1463,11 +1632,13 @@
   url: "https://arxiv.org/abs/2410.23356"
   date: 2024-10-30
   authors: "Seunghan Lee, et al."
+  venue: "NeurIPS 2024 Workshop"
 
 - title: "LTBoost: Boosted Hybrids of Ensemble Linear and Gradient Algorithms for the Long-term Time Series Forecasting"
   url: "https://dl.acm.org/doi/10.1145/3627673.3679527"
   date: 2024-10-21
   authors: "Hubert Truchan, et al."
+  venue: "CIKM 2024"
   links:
     - label: "Official Code - LTBoost"
       url: "https://github.com/hubtru/LTBoost"
@@ -1476,6 +1647,7 @@
   url: "https://arxiv.org/abs/2410.16032"
   date: 2024-10-21
   authors: "Shiyu Wang, et al."
+  venue: "ICLR 2025"
   links:
     - label: "Official Code - TimeMixer"
       url: "https://github.com/kwuking/TimeMixer"
@@ -1489,11 +1661,13 @@
   url: "https://arxiv.org/abs/2401.11929"
   date: 2024-10-16
   authors: "Jinliang Deng, et al."
+  venue: "NeurIPS 2024"
 
 - title: "LLM-Mixer: Multiscale Mixing in LLMs for Time Series Forecasting"
   url: "https://arxiv.org/abs/2410.11674"
   date: 2024-10-15
   authors: "Md Kowsher, et al."
+  venue: "ACL 2025 Workshop"
   links:
     - label: "Official Code - LLMMixer"
       url: "https://github.com/Kowsher/LLMMixer"
@@ -1502,6 +1676,7 @@
   url: "https://arxiv.org/abs/2410.10469"
   date: 2024-10-14
   authors: "Xu Liu, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - moirai-moe-1"
       url: "https://github.com/SalesforceAIResearch/uni2ts/tree/main/project/moirai-moe-1"
@@ -1510,6 +1685,7 @@
   url: "https://arxiv.org/abs/2410.09836"
   date: 2024-10-13
   authors: "Yanru Sun, et al."
+  venue: "NeurIPS 2025"
   links:
     - label: "Official Code - TFPS"
       url: "https://github.com/syrGitHub/TFPS"
@@ -1518,6 +1694,7 @@
   url: "https://arxiv.org/abs/2405.16877"
   date: 2024-10-12
   authors: "Dongbin Kim, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - CATS"
       url: "https://github.com/dongbeank/cats"
@@ -1534,6 +1711,7 @@
   url: "https://arxiv.org/abs/2410.04442"
   date: 2024-10-12
   authors: "Peiyuan Liu, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - TimeBridge"
       url: "https://github.com/hank0626/timebridge"
@@ -1542,16 +1720,19 @@
   url: "https://arxiv.org/abs/2405.14252"
   date: 2024-10-08
   authors: "Qingxiang Liu, et al."
+  venue: "NeurIPS 2024"
 
 - title: "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting"
   url: "https://arxiv.org/abs/2410.04803"
   date: 2024-10-07
   authors: "Yong Liu, et al."
+  venue: "ICLR 2025"
 
 - title: "Autoregressive Moving-average Attention Mechanism for Time Series Forecasting"
   url: "https://arxiv.org/abs/2410.03159"
   date: 2024-10-04
   authors: "Jiecheng Lu, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - ARMA-Attention"
       url: "https://github.com/ljc-fvnr/arma-attention"
@@ -1560,6 +1741,7 @@
   url: "https://arxiv.org/abs/2410.02070"
   date: 2024-10-02
   authors: "Aitian Ma, et al."
+  venue: "SAC 2026"
 
 - title: "NuwaTS: a Foundation Model Mending Every Incomplete Time Series"
   url: "https://arxiv.org/abs/2405.15317"
@@ -1573,6 +1755,7 @@
   url: "https://arxiv.org/abs/2409.20371"
   date: 2024-09-30
   authors: "Weiwei Ye, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - FAN"
       url: "https://github.com/wayne155/FAN"
@@ -1589,6 +1772,7 @@
   url: "https://arxiv.org/abs/2409.18479"
   date: 2024-09-27
   authors: "Shengsheng Lin, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - CycleNet"
       url: "https://github.com/ACAT-SCUT/CycleNet"
@@ -1605,6 +1789,7 @@
   url: "https://arxiv.org/abs/2409.17703"
   date: 2024-09-26
   authors: "Yuxin Jia, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - TPGN"
       url: "https://github.com/Water2sea/TPGN"
@@ -1613,11 +1798,13 @@
   url: "https://arxiv.org/abs/2409.15662"
   date: 2024-09-24
   authors: "Wenbo Yan, et al."
+  venue: "ECAI 2025"
 
 - title: "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts"
   url: "https://arxiv.org/abs/2409.16040"
   date: 2024-09-24
   authors: "Xiaoming Shi, et al."
+  venue: "ICLR 2025"
   links:
     - label: "Official Code - Time-MoE"
       url: "https://github.com/time-moe/time-moe"
@@ -1626,6 +1813,7 @@
   url: "https://arxiv.org/abs/2409.11024"
   date: 2024-09-17
   authors: "Xiaobao Song, et al."
+  venue: "TNNLS 2026"
   links:
     - label: "Official Code - D2Vformer"
       url: "https://github.com/TeamofHaoWang/D2Vformer"
@@ -1634,11 +1822,13 @@
   url: "https://arxiv.org/abs/2409.02322"
   date: 2024-09-03
   authors: "Defu Cao, et al."
+  venue: "ICML 2024 Workshop"
 
 - title: "VisionTS: Visual Masked Autoencoders Are Free-Lunch Zero-Shot Time Series Forecasters"
   url: "https://arxiv.org/abs/2408.17253"
   date: 2024-08-30
   authors: "Mouxiang Chen, et al."
+  venue: "ICML 2025"
   links:
     - label: "Official Code - VisionTS"
       url: "https://github.com/keytoyze/visionts"
@@ -1655,6 +1845,7 @@
   url: "https://arxiv.org/abs/2408.10483"
   date: 2024-08-20
   authors: "Yongbo Yu, et al."
+  venue: "Neural Networks 2025"
   links:
     - label: "Official Code - PRformer"
       url: "https://github.com/usualheart/prformer"
@@ -1663,11 +1854,13 @@
   url: "https://arxiv.org/abs/2408.10006"
   date: 2024-08-19
   authors: "Yaxuan Kong, et al."
+  venue: "AAAI 2025"
 
 - title: "Rethinking Channel Dependence for Multivariate Time Series Forecasting: Learning from Leading Indicators"
   url: "https://arxiv.org/abs/2401.17548"
   date: 2024-08-13
   authors: "Lifan Zhao, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - LIFT"
       url: "https://github.com/sjtu-dmtai/lift"
@@ -1684,6 +1877,7 @@
   url: "https://arxiv.org/abs/2408.04245"
   date: 2024-08-08
   authors: "Xin Zhou, et al."
+  venue: "CIKM 2024"
   links:
     - label: "Official Code - ScalableTransformer4HighDimensionMTSF"
       url: "https://github.com/xinzzzhou/scalabletransformer4highdimensionmtsf"
@@ -1692,6 +1886,7 @@
   url: "https://arxiv.org/abs/2408.03399"
   date: 2024-08-06
   authors: "Luis Roque, et al."
+  venue: "KDD 2024"
   links:
     - label: "Official Code - robustness_hierarchical_time_series_forecasting_algorithms"
       url: "https://github.com/luisroque/robustness_hierarchical_time_series_forecasting_algorithms"
@@ -1708,16 +1903,19 @@
   url: "https://arxiv.org/abs/2401.05012"
   date: 2024-08-01
   authors: "Shubao Zhao, et al."
+  venue: "CIKM 2024"
 
 - title: "DAM: Towards A Foundation Model for Time Series Forecasting"
   url: "https://arxiv.org/abs/2407.17880"
   date: 2024-07-25
   authors: "Luke Darlow, et al."
+  venue: "ICLR 2024"
 
 - title: "A Survey of Explainable Artificial Intelligence (XAI) in Financial Time Series Forecasting"
   url: "https://arxiv.org/abs/2407.15909"
   date: 2024-07-22
   authors: "Pierre-Daniel Arsenault, et al."
+  venue: "ACM Computing Surveys 2025"
 
 - title: "Omni-Dimensional Frequency Learner for General Time Series Analysis"
   url: "https://arxiv.org/abs/2407.10419"
@@ -1728,6 +1926,7 @@
   url: "https://arxiv.org/abs/2305.14543"
   date: 2024-07-18
   authors: "Yirui Liu, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - df2m"
       url: "https://github.com/yiruiliu110/df2m"
@@ -1736,6 +1935,7 @@
   url: "https://arxiv.org/abs/2407.13278"
   date: 2024-07-18
   authors: "Yuxuan Wang, et al."
+  venue: "TPAMI 2026"
   links:
     - label: "Official Code - Time-Series-Library"
       url: "https://github.com/thuml/Time-Series-Library"
@@ -1749,6 +1949,7 @@
   url: "https://arxiv.org/abs/2407.13806"
   date: 2024-07-18
   authors: "Haixiang Wu, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - FSatten-SOatten"
       url: "https://github.com/Joeland4/FSatten-SOatten"
@@ -1757,16 +1958,19 @@
   url: "https://arxiv.org/abs/2311.11413"
   date: 2024-07-11
   authors: "Harshavardhan Kamarthi, et al."
+  venue: "NeurIPS 2024"
 
 - title: "Loss Shaping Constraints for Long-Term Time Series Forecasting"
   url: "https://arxiv.org/abs/2402.09373"
   date: 2024-07-11
   authors: "Ignacio Hounie, et al."
+  venue: "ICML 2024"
 
 - title: "ViTime: A Visual Intelligence-Based Foundation Model for Time Series Forecasting"
   url: "https://arxiv.org/abs/2407.07311"
   date: 2024-07-10
   authors: "Luoxiao Yang, et al."
+  venue: "TMLR 2025"
   links:
     - label: "Official Code - ViTime"
       url: "https://github.com/IkeYang/ViTime"
@@ -1775,6 +1979,7 @@
   url: "https://arxiv.org/abs/2403.05798"
   date: 2024-07-07
   authors: "Zijie Pan, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - S2IP-LLM"
       url: "https://github.com/panzijie825/s2ip-llm"
@@ -1783,6 +1988,7 @@
   url: "https://arxiv.org/abs/2406.09009"
   date: 2024-07-03
   authors: "Xihao Piao, et al."
+  venue: "KDD 2024"
   links:
     - label: "Official Code - Fredformer"
       url: "https://github.com/chenzrg/fredformer"
@@ -1791,6 +1997,7 @@
   url: "https://arxiv.org/abs/2402.12694"
   date: 2024-07-01
   authors: "Guoqi Yu, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - Leddam"
       url: "https://github.com/Levi-Ackman/Leddam"
@@ -1799,6 +2006,7 @@
   url: "https://arxiv.org/abs/2407.01622"
   date: 2024-06-29
   authors: "SheoYon Jhin, et al."
+  venue: "KDD 2024"
   links:
     - label: "Official Code - CONTIME"
       url: "https://github.com/sheoyon-jhin/contime"
@@ -1807,6 +2015,7 @@
   url: "https://arxiv.org/abs/2407.00502"
   date: 2024-06-29
   authors: "Wei Fan, et al."
+  venue: "IJCAI 2024"
 
 - title: "SigKAN: Signature-Weighted Kolmogorov-Arnold Networks for Time Series"
   url: "https://arxiv.org/abs/2406.17890"
@@ -1820,6 +2029,7 @@
   url: "https://arxiv.org/abs/2406.16964"
   date: 2024-06-22
   authors: "Mingtian Tan, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - TS_Models"
       url: "https://github.com/bennytmt/ts_models"
@@ -1828,6 +2038,7 @@
   url: "https://arxiv.org/abs/2406.14528"
   date: 2024-06-20
   authors: "Assaf Ben-Kish, et al."
+  venue: "ICLR 2025"
   links:
     - label: "Official Code - DeciMamba"
       url: "https://github.com/assafbk/decimamba"
@@ -1844,11 +2055,13 @@
   url: "https://arxiv.org/abs/2403.14735"
   date: 2024-06-18
   authors: "Yuxuan Liang, et al."
+  venue: "KDD 2024"
 
 - title: "Generative Pretrained Hierarchical Transformer for Time Series Forecasting"
   url: "https://arxiv.org/abs/2402.16516"
   date: 2024-06-18
   authors: "Zhiding Liu, et al."
+  venue: "KDD 2024"
   links:
     - label: "Official Code - GPHT"
       url: "https://github.com/icantnamemyself/gpht"
@@ -1857,6 +2070,7 @@
   url: "https://arxiv.org/abs/2310.07446"
   date: 2024-06-17
   authors: "Jiawen Zhang, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - ProbTS"
       url: "https://github.com/microsoft/probts"
@@ -1865,16 +2079,19 @@
   url: "https://arxiv.org/abs/2406.10811"
   date: 2024-06-16
   authors: "Meiyun Wang, et al."
+  venue: "ACL 2024 Findings"
 
 - title: "RPMixer: Shaking Up Time Series Forecasting with Random Projections for Large Spatial-Temporal Data"
   url: "https://arxiv.org/abs/2402.10487"
   date: 2024-06-12
   authors: "Chin-Chia Michael Yeh, et al."
+  venue: "KDD 2024"
 
 - title: "SOFTS: Efficient Multivariate Time Series Forecasting with Series-Core Fusion"
   url: "https://arxiv.org/abs/2404.14197"
   date: 2024-06-12
   authors: "Lu Han, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - SOFTS"
       url: "https://github.com/secilia-cxy/softs"
@@ -1883,6 +2100,7 @@
   url: "https://arxiv.org/abs/2406.08627"
   date: 2024-06-12
   authors: "Haoxin Liu, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - Time-MMD"
       url: "https://github.com/adityalab/time-mmd"
@@ -1891,6 +2109,7 @@
   url: "https://arxiv.org/abs/2404.18886"
   date: 2024-06-11
   authors: "Yiyuan Yang, et al."
+  venue: "ACM Computing Surveys 2026"
   links:
     - label: "Official Code - Awesome-TimeSeries-SpatioTemporal-Diffusion-Model"
       url: "https://github.com/yyysjz1997/awesome-timeseries-spatiotemporal-diffusion-model"
@@ -1899,6 +2118,7 @@
   url: "https://arxiv.org/abs/2310.14838"
   date: 2024-06-11
   authors: "Mouxiang Chen, et al."
+  venue: "KDD 2024"
   links:
     - label: "Official Code - Calibration-CDS"
       url: "https://github.com/half111/calibration_cds"
@@ -1912,6 +2132,7 @@
   url: "https://arxiv.org/abs/2406.03751"
   date: 2024-06-06
   authors: "Yifan Hu, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - AMD"
       url: "https://github.com/troubadour000/amd"
@@ -1925,6 +2146,7 @@
   url: "https://arxiv.org/abs/2402.02368"
   date: 2024-06-04
   authors: "Yong Liu, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - Large-Time-Series-Model"
       url: "https://github.com/thuml/Large-Time-Series-Model"
@@ -1933,6 +2155,7 @@
   url: "https://arxiv.org/abs/2402.10198"
   date: 2024-06-03
   authors: "Romain Ilbert, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - samformer"
       url: "https://github.com/romilbert/samformer"
@@ -1941,6 +2164,7 @@
   url: "https://arxiv.org/abs/2405.00946"
   date: 2024-06-03
   authors: "Shengsheng Lin, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - SparseTSF"
       url: "https://github.com/lss-1138/SparseTSF"
@@ -1949,6 +2173,7 @@
   url: "https://arxiv.org/abs/2308.14906"
   date: 2024-05-30
   authors: "Shikai Fang, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - BayOTIDE"
       url: "https://github.com/xuangu-fang/bayotide"
@@ -1957,6 +2182,7 @@
   url: "https://arxiv.org/abs/2402.01533"
   date: 2024-05-29
   authors: "Changze Lv, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - SeqSNN"
       url: "https://github.com/microsoft/seqsnn"
@@ -1965,6 +2191,7 @@
   url: "https://arxiv.org/abs/2403.00131"
   date: 2024-05-29
   authors: "Shanghua Gao, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - UniTS"
       url: "https://github.com/mims-harvard/UniTS"
@@ -1978,6 +2205,7 @@
   url: "https://arxiv.org/abs/2405.16440"
   date: 2024-05-26
   authors: "Xiuding Cai, et al."
+  venue: "Pattern Recognition 2026"
   links:
     - label: "Official Code - MambaTS-pytorch"
       url: "https://github.com/XiudingCai/MambaTS-pytorch"
@@ -1986,6 +2214,7 @@
   url: "https://arxiv.org/abs/2403.07300"
   date: 2024-05-23
   authors: "Peiyuan Liu, et al."
+  venue: "AAAI 2025"
   links:
     - label: "Official Code - CALF"
       url: "https://github.com/Hank0626/CALF"
@@ -1994,6 +2223,7 @@
   url: "https://arxiv.org/abs/2405.14616"
   date: 2024-05-23
   authors: "Shiyu Wang, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - TimeMixer"
       url: "https://github.com/kwuking/TimeMixer"
@@ -2002,6 +2232,7 @@
   url: "https://arxiv.org/abs/2405.11333"
   date: 2024-05-18
   authors: "Chengqing Yu, et al."
+  venue: "KDD 2024"
   links:
     - label: "Official Code - GinAR"
       url: "https://github.com/chengqingyu/ginar"
@@ -2025,6 +2256,7 @@
   url: "https://arxiv.org/abs/2405.08790"
   date: 2024-05-14
   authors: "Cristian J. Vaca-Rubio, et al."
+  venue: "GLOBECOM 2024 Workshop"
 
 - title: "TKAN: Temporal Kolmogorov-Arnold Networks"
   url: "https://arxiv.org/abs/2405.07344"
@@ -2038,11 +2270,13 @@
   url: "https://arxiv.org/abs/2405.07022"
   date: 2024-05-11
   authors: "Zexue Wu, et al."
+  venue: "Tsinghua Science and Technology 2026"
 
 - title: "Time Evidence Fusion Network: Multi-source View in Long-Term Time Series Forecasting"
   url: "https://arxiv.org/abs/2405.06419"
   date: 2024-05-10
   authors: "Tianxiang Zhan, et al."
+  venue: "TPAMI 2025"
   links:
     - label: "Official Code - TEFN"
       url: "https://github.com/ztxtech/Time-Evidence-Fusion-Network"
@@ -2051,6 +2285,7 @@
   url: "https://arxiv.org/abs/2310.04486"
   date: 2024-05-09
   authors: "Archibald Fraikin, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - T-Rep"
       url: "https://github.com/let-it-care/t-rep"
@@ -2067,6 +2302,7 @@
   url: "https://arxiv.org/abs/2404.08472"
   date: 2024-05-06
   authors: "Emadeldeen Eldele, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - TSLANet"
       url: "https://github.com/emadeldeen24/tslanet"
@@ -2075,11 +2311,13 @@
   url: "https://openreview.net/forum?id=UZlMXUGI6e"
   date: 2024-05-02
   authors: "Weijia Zhang, et al."
+  venue: "ICML 2024"
 
 - title: "Biased Temporal Convolution Graph Network for Time Series Forecasting with Missing Values"
   url: "https://openreview.net/forum?id=O9nZCwdGcG"
   date: 2024-04-21
   authors: "Xiaodan Chen, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - BiTGraph"
       url: "https://github.com/chenxiaodanhit/BiTGraph"
@@ -2088,6 +2326,7 @@
   url: "https://arxiv.org/abs/2310.10688"
   date: 2024-04-17
   authors: "Abhimanyu Das, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - timesfm"
       url: "https://github.com/google-research/timesfm"
@@ -2096,11 +2335,13 @@
   url: "https://openreview.net/forum?id=TYXtXLYHpR"
   date: 2024-04-15
   authors: "Krzysztof Kacprzyk, et al."
+  venue: "ICLR 2024"
 
 - title: "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series"
   url: "https://arxiv.org/abs/2401.03955"
   date: 2024-04-09
   authors: "Vijay Ekambaram, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - granite-tsfm"
       url: "https://github.com/ibm-granite/granite-tsfm"
@@ -2117,6 +2358,7 @@
   url: "https://arxiv.org/abs/2403.11144"
   date: 2024-04-02
   authors: "Zihan Wang, et al."
+  venue: "Neurocomputing 2025"
   links:
     - label: "Official Code - S-D-Mamba"
       url: "https://github.com/wzhwzhwzh0921/S-D-Mamba"
@@ -2125,6 +2367,7 @@
   url: "https://arxiv.org/abs/2310.04948"
   date: 2024-04-02
   authors: "Defu Cao, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - TEMPO"
       url: "https://github.com/dc-research/tempo"
@@ -2138,6 +2381,7 @@
   url: "https://arxiv.org/abs/2403.20150"
   date: 2024-03-29
   authors: "Xiangfei Qiu, et al."
+  venue: "VLDB 2024"
   links:
     - label: "Official Code - TFB"
       url: "https://github.com/decisionintelligence/TFB"
@@ -2146,6 +2390,7 @@
   url: "https://arxiv.org/abs/2403.14587"
   date: 2024-03-25
   authors: "William Toner, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - linear-forecasting"
       url: "https://github.com/sir-lab/linear-forecasting"
@@ -2154,6 +2399,7 @@
   url: "https://arxiv.org/abs/2404.07969"
   date: 2024-03-25
   authors: "Chufeng Li, et al."
+  venue: "ICONIP 2023"
   links:
     - label: "Official Code - ACEFormer"
       url: "https://github.com/durandallee/aceformer"
@@ -2162,16 +2408,19 @@
   url: "https://ojs.aaai.org/index.php/AAAI/article/view/29155"
   date: 2024-03-24
   authors: "Qihe Huang, et al."
+  venue: "AAAI 2024"
 
 - title: "Latent Diffusion Transformer for Probabilistic Time Series Forecasting"
   url: "https://ojs.aaai.org/index.php/AAAI/article/view/29085"
   date: 2024-03-24
   authors: "Shibo Feng, et al."
+  venue: "AAAI 2024"
 
 - title: "StockMixer: A Simple Yet Strong MLP-Based Architecture for Stock Price Forecasting"
   url: "https://ojs.aaai.org/index.php/AAAI/article/view/28681"
   date: 2024-03-24
   authors: "Jinyong Fan, et al."
+  venue: "AAAI 2024"
   links:
     - label: "Official Code - StockMixer"
       url: "https://github.com/SJTU-Quant/StockMixer"
@@ -2180,6 +2429,7 @@
   url: "https://openreview.net/forum?id=vpJMJerXHU"
   date: 2024-03-22
   authors: "Donghao Luo, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - ModernTCN"
       url: "https://github.com/luodhhh/ModernTCN"
@@ -2196,6 +2446,7 @@
   url: "https://arxiv.org/abs/2310.06625"
   date: 2024-03-14
   authors: "Yong Liu, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - iTransformer"
       url: "https://github.com/thuml/iTransformer"
@@ -2204,6 +2455,7 @@
   url: "https://arxiv.org/abs/2403.09809"
   date: 2024-03-14
   authors: "Ziyu Liu, et al."
+  venue: "IJCAI 2023 Workshop"
   links:
     - label: "Official Code - SSL_Comparison"
       url: "https://github.com/dl4mhealth/ssl_comparison"
@@ -2212,6 +2464,7 @@
   url: "https://arxiv.org/abs/2403.09898"
   date: 2024-03-14
   authors: "Md Atik Ahamed, et al."
+  venue: "ECAI 2024"
   links:
     - label: "Official Code - TimeMachine"
       url: "https://github.com/atik-ahamed/timemachine"
@@ -2220,6 +2473,7 @@
   url: "https://arxiv.org/abs/2312.04142"
   date: 2024-03-13
   authors: "Ching Chang, et al."
+  venue: "ICDE 2024"
   links:
     - label: "Official Code - TimeDRL"
       url: "https://github.com/blacksnail789521/timedrl"
@@ -2228,6 +2482,7 @@
   url: "https://arxiv.org/abs/2403.07815"
   date: 2024-03-12
   authors: "Abdul Fatir Ansari, et al."
+  venue: "TMLR 2024"
   links:
     - label: "Official Code - chronos-forecasting"
       url: "https://github.com/amazon-science/chronos-forecasting"
@@ -2236,6 +2491,7 @@
   url: "https://arxiv.org/abs/2402.04852"
   date: 2024-03-10
   authors: "Yuxuan Bian, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - aLLM4TS"
       url: "https://github.com/yxbian23/aLLM4TS"
@@ -2244,6 +2500,7 @@
   url: "https://arxiv.org/abs/2403.05751"
   date: 2024-03-09
   authors: "Xinyao Fan, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - MG-TSD"
       url: "https://github.com/hundredl/mg-tsd"
@@ -2252,6 +2509,7 @@
   url: "https://arxiv.org/abs/2403.05406"
   date: 2024-03-08
   authors: "Muyao Wang, et al."
+  venue: "AAAI 2024"
   links:
     - label: "Official Code - HTV_Trans"
       url: "https://github.com/flare200020/HTV_Trans"
@@ -2260,6 +2518,7 @@
   url: "https://arxiv.org/abs/2402.05956"
   date: 2024-03-07
   authors: "Peng Chen, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - pathformer"
       url: "https://github.com/decisionintelligence/pathformer"
@@ -2268,6 +2527,7 @@
   url: "https://openreview.net/forum?id=dp27P5HBBt"
   date: 2024-03-06
   authors: "Tao Dai, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - PDF"
       url: "https://github.com/Hank0626/PDF"
@@ -2276,11 +2536,13 @@
   url: "https://arxiv.org/abs/2403.02814"
   date: 2024-03-05
   authors: "Ce Chi, et al."
+  venue: "ICASSP 2025"
 
 - title: "CATS: Enhancing Multivariate Time Series Forecasting by Constructing Auxiliary Time Series as Exogenous Variables"
   url: "https://arxiv.org/abs/2403.01673"
   date: 2024-03-04
   authors: "Jiecheng Lu, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - CATS"
       url: "https://github.com/LJC-FVNR/CATS"
@@ -2289,6 +2551,7 @@
   url: "https://arxiv.org/abs/2403.01742"
   date: 2024-03-04
   authors: "Xinyu Yuan, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - Diffusion-TS"
       url: "https://github.com/y-debug-sys/diffusion-ts"
@@ -2297,6 +2560,7 @@
   url: "https://arxiv.org/abs/2402.03659"
   date: 2024-02-29
   authors: "Kelvin Koa, et al."
+  venue: "WWW 2024"
   links:
     - label: "Official Code - SEP"
       url: "https://github.com/koa-fin/sep"
@@ -2305,6 +2569,7 @@
   url: "https://arxiv.org/abs/2402.19072"
   date: 2024-02-29
   authors: "Yuxuan Wang, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - TimeXer"
       url: "https://github.com/thuml/timexer"
@@ -2313,6 +2578,7 @@
   url: "https://arxiv.org/abs/2402.16412"
   date: 2024-02-26
   authors: "Sabera Talukder, et al."
+  venue: "TMLR 2024"
   links:
     - label: "Official Code - TOTEM"
       url: "https://github.com/saberatalukder/totem"
@@ -2321,6 +2587,7 @@
   url: "https://arxiv.org/abs/2402.16132"
   date: 2024-02-25
   authors: "Haoxin Liu, et al."
+  venue: "ACL 2024 Findings"
   links:
     - label: "Official Code - lstprompt"
       url: "https://github.com/AdityaLab/lstprompt"
@@ -2329,11 +2596,13 @@
   url: "https://arxiv.org/abs/2402.15134"
   date: 2024-02-23
   authors: "Kun Yi, et al."
+  venue: "TOIS 2024"
 
 - title: "TEST: Text Prototype Aligned Embedding to Activate LLM's Ability for Time Series"
   url: "https://arxiv.org/abs/2308.08241"
   date: 2024-02-22
   authors: "Chenxi Sun, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - TEST"
       url: "https://github.com/scxsunchenxi/test"
@@ -2342,6 +2611,7 @@
   url: "https://arxiv.org/abs/2305.12095"
   date: 2024-02-16
   authors: "Wang Xue, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - CARD"
       url: "https://github.com/wxie9/card"
@@ -2350,6 +2620,7 @@
   url: "https://arxiv.org/abs/2402.10635"
   date: 2024-02-16
   authors: "Yuqi Chen, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - ContiFormer"
       url: "https://github.com/microsoft/SeqML/tree/main/ContiFormer"
@@ -2376,6 +2647,7 @@
   url: "https://arxiv.org/abs/2402.03885"
   date: 2024-02-06
   authors: "Mononito Goswami, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - MOMENT"
       url: "https://github.com/moment-timeseries-foundation-model/moment"
@@ -2389,11 +2661,13 @@
   url: "https://arxiv.org/abs/2402.02713"
   date: 2024-02-05
   authors: "Ming Jin, et al."
+  venue: "ICML 2024"
 
 - title: "AutoTimes: Autoregressive Time Series Forecasters via Large Language Models"
   url: "https://arxiv.org/abs/2402.02370"
   date: 2024-02-04
   authors: "Yong Liu, et al."
+  venue: "NeurIPS 2024"
   links:
     - label: "Official Code - AutoTimes"
       url: "https://github.com/thuml/AutoTimes"
@@ -2402,6 +2676,7 @@
   url: "https://arxiv.org/abs/2402.02592"
   date: 2024-02-04
   authors: "Gerald Woo, et al."
+  venue: "ICML 2024"
   links:
     - label: "Official Code - uni2ts"
       url: "https://github.com/SalesforceAIResearch/uni2ts"
@@ -2410,6 +2685,7 @@
   url: "https://arxiv.org/abs/2402.02032"
   date: 2024-02-03
   authors: "Hao Cheng, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - RobustTSF"
       url: "https://github.com/haochenglouis/robusttsf"
@@ -2418,6 +2694,7 @@
   url: "https://arxiv.org/abs/2402.01801"
   date: 2024-02-02
   authors: "Xiyuan Zhang, et al."
+  venue: "IJCAI 2024"
   links:
     - label: "Official Code - awesome-llm-time-series"
       url: "https://github.com/xiyuanzh/awesome-llm-time-series"
@@ -2431,11 +2708,13 @@
   url: "https://arxiv.org/abs/2308.08469"
   date: 2024-01-18
   authors: "Ching Chang, et al."
+  venue: "TIST 2025"
 
 - title: "MSHyper: Multi-Scale Hypergraph Transformer for Long-Range Time Series Forecasting"
   url: "https://arxiv.org/abs/2401.09261"
   date: 2024-01-17
   authors: "Zongjiang Shang, et al."
+  venue: "Information Sciences 2027"
 
 - title: "RWKV-TS: Beyond Traditional Recurrent Neural Network for Time Series Tasks"
   url: "https://arxiv.org/abs/2401.09093"
@@ -2449,11 +2728,13 @@
   url: "https://openreview.net/forum?id=O8ouVV8PjF"
   date: 2024-01-16
   authors: "Eric Qu, et al."
+  venue: "ICLR 2024"
 
 - title: "GAFormer: Enhancing Timeseries Transformers Through Group-Aware Embeddings"
   url: "https://openreview.net/forum?id=c56TWtYp0W"
   date: 2024-01-16
   authors: "Jingyun Xiao, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - GAFormer"
       url: "https://github.com/nerdslab/GAFormer"
@@ -2462,21 +2743,25 @@
   url: "https://openreview.net/forum?id=CdjnzWsQax"
   date: 2024-01-16
   authors: "Hongbin Huang, et al."
+  venue: "ICLR 2024"
 
 - title: "Interpretable Sparse System Identification: Beyond Recent Deep Learning Techniques on Time-Series Prediction"
   url: "https://openreview.net/forum?id=aFWUY3E7ws"
   date: 2024-01-16
   authors: "Xiaoyi Liu, et al."
+  venue: "ICLR 2024"
 
 - title: "Leveraging Generative Models for Unsupervised Alignment of Neural Time Series Data"
   url: "https://openreview.net/forum?id=9zhHVyLY4K"
   date: 2024-01-16
   authors: "Ayesha Vermani, et al."
+  venue: "ICLR 2024"
 
 - title: "Self-Supervised Contrastive Learning for Long-term Forecasting"
   url: "https://openreview.net/forum?id=nBCuRzjqK7"
   date: 2024-01-16
   authors: "Junwoo Park, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - Self-Supervised-Contrastive-Forecsating"
       url: "https://github.com/junwoopark92/Self-Supervised-Contrastive-Forecsating"
@@ -2485,16 +2770,19 @@
   url: "https://openreview.net/forum?id=s9z0HzWJJp"
   date: 2024-01-16
   authors: "Junyan Cheng, et al."
+  venue: "ICLR 2024"
 
 - title: "Transformer-Modulated Diffusion Models for Probabilistic Multivariate Time Series Forecasting"
   url: "https://openreview.net/forum?id=qae04YACHs"
   date: 2024-01-16
   authors: "Yuxin Li, et al."
+  venue: "ICLR 2024"
 
 - title: "Universal Time-Series Representation Learning: A Survey"
   url: "https://arxiv.org/abs/2401.03717"
   date: 2024-01-08
   authors: "Patara Trirat, et al."
+  venue: "ACM Computing Surveys 2026"
   links:
     - label: "Official Code - awesome-deep-time-series-representations"
       url: "https://github.com/itouchz/awesome-deep-time-series-representations"
@@ -2511,6 +2799,7 @@
   url: "https://arxiv.org/abs/2401.02236"
   date: 2024-01-04
   authors: "Xiang Ma, et al."
+  venue: "AAAI 2024"
   links:
     - label: "Official Code - U-Mixer"
       url: "https://github.com/XiangMa-Shaun/U-Mixer"
@@ -2519,6 +2808,7 @@
   url: "https://arxiv.org/abs/2401.00423"
   date: 2023-12-31
   authors: "Wanlin Cai, et al."
+  venue: "AAAI 2024"
   links:
     - label: "Official Code - MSGNet"
       url: "https://github.com/yozhibo/msgnet"
@@ -2543,11 +2833,13 @@
   url: "https://arxiv.org/abs/2312.16581"
   date: 2023-12-27
   authors: "Hyowon Wi, et al."
+  venue: "WSDM 2024"
 
 - title: "Learning to Embed Time Series Patches Independently"
   url: "https://arxiv.org/abs/2312.16427"
   date: 2023-12-27
   authors: "Seunghan Lee, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - pits"
       url: "https://github.com/seunghan96/pits"
@@ -2556,11 +2848,13 @@
   url: "https://arxiv.org/abs/2312.15709"
   date: 2023-12-25
   authors: "Jiexi Liu, et al."
+  venue: "AAAI 2024"
 
 - title: "AutoXPCR: Automated Multi-Objective Model Selection for Time Series Forecasting"
   url: "https://arxiv.org/abs/2312.13038"
   date: 2023-12-20
   authors: "Raphael Fischer, et al."
+  venue: "KDD 2024"
   links:
     - label: "Official Code - xpcr"
       url: "https://github.com/raphischer/xpcr"
@@ -2569,11 +2863,13 @@
   url: "https://arxiv.org/abs/2312.09513"
   date: 2023-12-15
   authors: "Feng Lu, et al."
+  venue: "AAAI 2024"
 
 - title: "Learning from Polar Representation: An Extreme-Adaptive Model for Long-Term Time Series Forecasting"
   url: "https://arxiv.org/abs/2312.08763"
   date: 2023-12-14
   authors: "Yanhong Li, et al."
+  venue: "AAAI 2024"
   links:
     - label: "Official Code - DAN"
       url: "https://github.com/davidanastasiu/dan"
@@ -2582,6 +2878,7 @@
   url: "https://arxiv.org/abs/2312.05790"
   date: 2023-12-10
   authors: "Hyun Ryu, et al."
+  venue: "AAAI 2024"
   links:
     - label: "Official Code - simpsi"
       url: "https://github.com/hyun-ryu/simpsi"
@@ -2590,6 +2887,7 @@
   url: "https://arxiv.org/abs/2312.00752"
   date: 2023-12-01
   authors: "Albert Gu, et al."
+  venue: "COLM 2024"
   links:
     - label: "Official Code - mamba"
       url: "https://github.com/state-spaces/mamba"
@@ -2598,6 +2896,7 @@
   url: "https://arxiv.org/abs/2205.14415"
   date: 2023-11-24
   authors: "Yong Liu, et al."
+  venue: "NeurIPS 2022"
   links:
     - label: "Official Code - Nonstationary_Transformers"
       url: "https://github.com/thuml/Nonstationary_Transformers"
@@ -2606,6 +2905,7 @@
   url: "https://arxiv.org/abs/2311.06190"
   date: 2023-11-10
   authors: "Kun Yi, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - FourierGNN"
       url: "https://github.com/aikunyi/fouriergnn"
@@ -2614,6 +2914,7 @@
   url: "https://arxiv.org/abs/2311.06184"
   date: 2023-11-10
   authors: "Kun Yi, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - FreTS"
       url: "https://github.com/aikunyi/frets"
@@ -2622,6 +2923,7 @@
   url: "https://arxiv.org/abs/2311.04147"
   date: 2023-11-07
   authors: "Yitian Zhang, et al."
+  venue: "AISTATS 2024"
   links:
     - label: "Official Code - MTST"
       url: "https://github.com/networkslab/MTST"
@@ -2630,11 +2932,13 @@
   url: "https://arxiv.org/abs/2311.03768"
   date: 2023-11-07
   authors: "Hao Liu, et al."
+  venue: "DASFAA 2024"
 
 - title: "BasisFormer: Attention-based Time Series Forecasting with Learnable and Interpretable Basis"
   url: "https://arxiv.org/abs/2310.20496"
   date: 2023-10-31
   authors: "Zelin Ni, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - Basisformer"
       url: "https://github.com/nzl5116190/basisformer"
@@ -2643,6 +2947,7 @@
   url: "https://arxiv.org/abs/2310.19322"
   date: 2023-10-30
   authors: "Yang Lin"
+  venue: "Information Sciences 2024"
 
 - title: "Hierarchical Ensemble-Based Feature Selection for Time Series Forecasting"
   url: "https://arxiv.org/abs/2310.17544"
@@ -2661,6 +2966,7 @@
   url: "https://arxiv.org/abs/2310.13029"
   date: 2023-10-19
   authors: "Ioannis Nasios, et al."
+  venue: "IJF 2022"
   links:
     - label: "Official Code - M5_Uncertainty_3rd_place"
       url: "https://github.com/IoannisNasios/M5_Uncertainty_3rd_place"
@@ -2669,6 +2975,7 @@
   url: "https://arxiv.org/abs/2310.11959"
   date: 2023-10-18
   authors: "Shuhan Zhong, et al."
+  venue: "VLDB 2024"
   links:
     - label: "Official Code - MSD-Mixer"
       url: "https://github.com/zshhans/msd-mixer"
@@ -2677,6 +2984,7 @@
   url: "https://arxiv.org/abs/2310.10196"
   date: 2023-10-16
   authors: "Ming Jin, et al."
+  venue: "ACM Computing Surveys 2026"
   links:
     - label: "Official Code - awesome-timeseries-spatiotemporal-lm-llm"
       url: "https://github.com/qingsongedu/awesome-timeseries-spatiotemporal-lm-llm"
@@ -2685,6 +2993,7 @@
   url: "https://arxiv.org/abs/2310.09751"
   date: 2023-10-15
   authors: "Xu Liu, et al."
+  venue: "WWW 2024"
   links:
     - label: "Official Code - UniTime"
       url: "https://github.com/liuxu77/unitime"
@@ -2693,6 +3002,7 @@
   url: "https://arxiv.org/abs/2310.08137"
   date: 2023-10-12
   authors: "Zhendong Wang, et al."
+  venue: "ICDM 2023"
   links:
     - label: "Official Code - counterfactual-explanations-for-forecasting"
       url: "https://github.com/zhendong3wang/counterfactual-explanations-for-forecasting"
@@ -2701,6 +3011,7 @@
   url: "https://arxiv.org/abs/2310.07820"
   date: 2023-10-11
   authors: "Nate Gruver, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - llmtime"
       url: "https://github.com/ngruver/llmtime"
@@ -2717,11 +3028,13 @@
   url: "https://arxiv.org/abs/2310.02619"
   date: 2023-10-04
   authors: "Ilan Naiman, et al."
+  venue: "ICLR 2024"
 
 - title: "Time-LLM: Time Series Forecasting by Reprogramming Large Language Models"
   url: "https://arxiv.org/abs/2310.01728"
   date: 2023-10-03
   authors: "Ming Jin, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - Time-LLM"
       url: "https://github.com/kimmeen/time-llm"
@@ -2735,6 +3048,7 @@
   url: "https://arxiv.org/abs/2310.00655"
   date: 2023-10-01
   authors: "Zeying Gong, et al."
+  venue: "IJCAI 2024 Workshop"
   links:
     - label: "Official Code - PatchMixer"
       url: "https://github.com/Zeying-Gong/PatchMixer"
@@ -2743,11 +3057,13 @@
   url: "https://openreview.net/forum?id=5BqDSw8r5j"
   date: 2023-09-22
   authors: "Zhiding Liu, et al."
+  venue: "NeurIPS 2023"
 
 - title: "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling"
   url: "https://arxiv.org/abs/2309.12659"
   date: 2023-09-22
   authors: "Yi-Fan Zhang, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - OneNet"
       url: "https://github.com/yfzhang114/onenet"
@@ -2756,6 +3072,7 @@
   url: "https://arxiv.org/abs/2309.11319"
   date: 2023-09-20
   authors: "Peiyuan Liu, et al."
+  venue: "ICASSP 2024"
   links:
     - label: "Official Code - WFTNet"
       url: "https://github.com/Hank0626/WFTNet"
@@ -2764,6 +3081,7 @@
   url: "https://arxiv.org/abs/2309.05305"
   date: 2023-09-11
   authors: "Yucheng Wang, et al."
+  venue: "AAAI 2024"
   links:
     - label: "Official Code - FCSTGNN"
       url: "https://github.com/Frank-Wang-oss/FCSTGNN"
@@ -2780,6 +3098,7 @@
   url: "https://arxiv.org/abs/2308.13386"
   date: 2023-08-25
   authors: "Yuxiao Luo, et al."
+  venue: "Pattern Recognition 2025"
   links:
     - label: "Official Code - TFDNet"
       url: "https://github.com/YuxiaoLuo0013/TFDNet"
@@ -2793,11 +3112,13 @@
   url: "https://arxiv.org/abs/2308.11946"
   date: 2023-08-23
   authors: "Yifan Zhang, et al."
+  venue: "IEEE Access 2024"
 
 - title: "SegRNN: Segment Recurrent Neural Network for Long-Term Time Series Forecasting"
   url: "https://arxiv.org/abs/2308.11200"
   date: 2023-08-22
   authors: "Shengsheng Lin, et al."
+  venue: "IEEE IoT Journal 2026"
   links:
     - label: "Official Code - SegRNN"
       url: "https://github.com/lss-1138/SegRNN"
@@ -2806,16 +3127,19 @@
   url: "https://arxiv.org/abs/2308.04791"
   date: 2023-08-09
   authors: "Shengsheng Lin, et al."
+  venue: "TETCI 2025"
 
 - title: "DSformer: A Double Sampling Transformer for Multivariate Time Series Long-term Prediction"
   url: "https://arxiv.org/abs/2308.03274"
   date: 2023-08-07
   authors: "Chengqing Yu, et al."
+  venue: "CIKM 2023"
 
 - title: "Hierarchical Proxy Modeling for Improved HPO in Time Series Forecasting"
   url: "https://dl.acm.org/doi/abs/10.1145/3580305.3599378"
   date: 2023-08-04
   authors: "Arindam Jati, et al."
+  venue: "KDD 2023"
 
 - title: "Unsupervised Representation Learning for Time Series: A Review"
   url: "https://arxiv.org/abs/2308.01578"
@@ -2829,6 +3153,7 @@
   url: "https://arxiv.org/abs/2308.01071"
   date: 2023-08-02
   authors: "Aurélien Renault, et al."
+  venue: "IJCNN 2023"
   links:
     - label: "Official Code - Automatic-Feature-Engineering-for-TSC"
       url: "https://github.com/aurelien-renault/Automatic-Feature-Engineering-for-TSC"
@@ -2845,11 +3170,13 @@
   url: "https://dl.acm.org/doi/10.14778/3611540.3611561"
   date: 2023-08-01
   authors: "Yuanyuan Yao, et al."
+  venue: "VLDB 2023"
 
 - title: "DeepTSF: Codeless machine learning operations for time series forecasting"
   url: "https://arxiv.org/abs/2308.00709"
   date: 2023-07-28
   authors: "Sotiris Pelekis, et al."
+  venue: "SoftwareX 2024"
   links:
     - label: "Official Code - DeepTSF"
       url: "https://github.com/I-NERGY/DeepTSF"
@@ -2858,6 +3185,7 @@
   url: "https://arxiv.org/abs/2307.14680"
   date: 2023-07-27
   authors: "Nancy Xu, et al."
+  venue: "Complex Networks 2023"
   links:
     - label: "Official Code - Time-GNN"
       url: "https://github.com/xun468/Time-GNN"
@@ -2866,6 +3194,7 @@
   url: "https://arxiv.org/abs/2307.12667"
   date: 2023-07-24
   authors: "Md Fahim Sikder, et al."
+  venue: "Machine Learning with Applications 2025"
   links:
     - label: "Official Code - TransFusion"
       url: "https://github.com/fahim-sikder/TransFusion"
@@ -2874,6 +3203,7 @@
   url: "https://arxiv.org/abs/2307.11494"
   date: 2023-07-21
   authors: "Marcel Kollovieh, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - unconditional-time-series-diffusion"
       url: "https://github.com/amazon-science/unconditional-time-series-diffusion"
@@ -2882,6 +3212,7 @@
   url: "https://arxiv.org/abs/2307.09916"
   date: 2023-07-19
   authors: "Jianing Hao, et al."
+  venue: "IEEE VIS 2023"
   links:
     - label: "Official Code - TimeTuner"
       url: "https://github.com/catherinehao/timetuner"
@@ -2890,6 +3221,7 @@
   url: "https://dl.acm.org/doi/abs/10.1145/3539618.3592013"
   date: 2023-07-18
   authors: "Seonmin Kim, et al."
+  venue: "SIGIR 2023"
   links:
     - label: "Official Code - Look Ahead"
       url: "https://github.com/sunsunmin/Look_Ahead"
@@ -2898,6 +3230,7 @@
   url: "https://arxiv.org/abs/2307.08302"
   date: 2023-07-17
   authors: "Li Shen, et al."
+  venue: "Neural Networks 2023"
   links:
     - label: "Official Code - GBT-Neural_Networks_2023"
       url: "https://github.com/OrigamiSL/GBT-Neural_Networks_2023"
@@ -2906,6 +3239,7 @@
   url: "https://arxiv.org/abs/2307.09607"
   date: 2023-07-13
   authors: "Feras A. Saad, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - AutoGP.jl"
       url: "https://github.com/probsys/AutoGP.jl"
@@ -2914,6 +3248,7 @@
   url: "https://arxiv.org/abs/2307.03759"
   date: 2023-07-07
   authors: "Ming Jin, et al."
+  venue: "TPAMI 2024"
   links:
     - label: "Official Code - Awesome-GNN4TS"
       url: "https://github.com/kimmeen/awesome-gnn4ts"
@@ -2927,6 +3262,7 @@
   url: "https://arxiv.org/abs/2307.03756"
   date: 2023-07-06
   authors: "Zhijian Xu, et al."
+  venue: "ICLR 2024"
   links:
     - label: "Official Code - FITS"
       url: "https://github.com/vewoxic/fits"
@@ -2935,6 +3271,7 @@
   url: "https://arxiv.org/abs/2202.08516"
   date: 2023-07-05
   authors: "Wenjie Du, et al."
+  venue: "Expert Systems with Applications 2023"
   links:
     - label: "Official Code - SAITS"
       url: "https://github.com/WenjieDu/SAITS"
@@ -2943,11 +3280,13 @@
   url: "https://arxiv.org/abs/2307.01616"
   date: 2023-07-04
   authors: "Zhenwei Zhang, et al."
+  venue: "IEEE IoT Journal 2024"
 
 - title: "ImDiffusion: Imputed Diffusion Models for Multivariate Time Series Anomaly Detection"
   url: "https://arxiv.org/abs/2307.00754"
   date: 2023-07-03
   authors: "Yuhang Chen, et al."
+  venue: "VLDB 2024"
   links:
     - label: "Official Code - IMDiffusion"
       url: "https://github.com/17000cyh/imdiffusion"
@@ -2956,6 +3295,7 @@
   url: "https://arxiv.org/abs/2306.15489"
   date: 2023-06-27
   authors: "SheoYon Jhin, et al."
+  venue: "KDD 2023"
   links:
     - label: "Official Code - PAD"
       url: "https://github.com/sheoyon-jhin/PAD"
@@ -2964,6 +3304,7 @@
   url: "https://arxiv.org/abs/2306.14403"
   date: 2023-06-26
   authors: "Minqi Jiang, et al."
+  venue: "KDD 2023"
   links:
     - label: "Official Code - Overlap"
       url: "https://github.com/Minqi824/Overlap"
@@ -2972,16 +3313,19 @@
   url: "https://ojs.aaai.org/index.php/AAAI/article/view/25845"
   date: 2023-06-26
   authors: "Haizhou Cao, et al."
+  venue: "AAAI 2023"
 
 - title: "Temporal Data Meets LLM -- Explainable Financial Time Series Forecasting"
   url: "https://arxiv.org/abs/2306.11025"
   date: 2023-06-19
   authors: "Xinli Yu, et al."
+  venue: "EMNLP 2023 Industry Track"
 
 - title: "DCdetector: Dual Attention Contrastive Representation Learning for Time Series Anomaly Detection"
   url: "https://arxiv.org/abs/2306.10347"
   date: 2023-06-17
   authors: "Yiyuan Yang, et al."
+  venue: "KDD 2023"
   links:
     - label: "Official Code - KDD2023-DCdetector"
       url: "https://github.com/DAMO-DI-ML/KDD2023-DCdetector"
@@ -2990,6 +3334,7 @@
   url: "https://arxiv.org/abs/2306.10164"
   date: 2023-06-16
   authors: "Iman Deznabi, et al."
+  venue: "CHIL 2023"
   links:
     - label: "Official Code - MultiWave"
       url: "https://github.com/information-fusion-lab-umass/multiwave"
@@ -2998,6 +3343,7 @@
   url: "https://arxiv.org/abs/2306.10125"
   date: 2023-06-16
   authors: "Kexin Zhang, et al."
+  venue: "TPAMI 2024"
   links:
     - label: "Official Code - Awesome-SSL4TS"
       url: "https://github.com/qingsongedu/Awesome-SSL4TS"
@@ -3006,6 +3352,7 @@
   url: "https://arxiv.org/abs/2306.08325"
   date: 2023-06-14
   authors: "YanJun Zhao, et al."
+  venue: "CIKM 2023"
   links:
     - label: "Official Code - GCformer"
       url: "https://github.com/Yanjun-Zhao/GCformer"
@@ -3014,6 +3361,7 @@
   url: "https://arxiv.org/abs/2306.09364"
   date: 2023-06-14
   authors: "Vijay Ekambaram, et al."
+  venue: "KDD 2023"
   links:
     - label: "Official Code - tsfm"
       url: "https://github.com/ibm/tsfm"
@@ -3022,11 +3370,13 @@
   url: "https://arxiv.org/abs/2306.06994"
   date: 2023-06-12
   authors: "Luxuan Wang, et al."
+  venue: "CASE 2023"
 
 - title: "Feature Programming for Multivariate Time Series Prediction"
   url: "https://arxiv.org/abs/2306.06252"
   date: 2023-06-09
   authors: "Alex Reneau, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - FeatureProgramming"
       url: "https://github.com/SirAlex900/FeatureProgramming"
@@ -3035,26 +3385,31 @@
   url: "https://arxiv.org/abs/2306.06024"
   date: 2023-06-09
   authors: "Jingquan Yan, et al."
+  venue: "ICML 2023"
 
 - title: "Time Series Continuous Modeling for Imputation and Forecasting with Implicit Neural Representations"
   url: "https://arxiv.org/abs/2306.05880"
   date: 2023-06-09
   authors: "Etienne Le Naour, et al."
+  venue: "TMLR 2024"
 
 - title: "Non-autoregressive Conditional Diffusion Models for Time Series Prediction"
   url: "https://arxiv.org/abs/2306.05043"
   date: 2023-06-08
   authors: "Lifeng Shen, et al."
+  venue: "ICML 2023"
 
 - title: "Encoding Time-Series Explanations through Self-Supervised Model Behavior Consistency"
   url: "https://arxiv.org/abs/2306.02109"
   date: 2023-06-03
   authors: "Owen Queen, et al."
+  venue: "NeurIPS 2023"
 
 - title: "DYffusion: A Dynamics-informed Diffusion Model for Spatiotemporal Forecasting"
   url: "https://arxiv.org/abs/2306.01984"
   date: 2023-06-03
   authors: "Salva Rühling Cachay, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - DYffusion"
       url: "https://github.com/Rose-STL-Lab/dyffusion"
@@ -3068,6 +3423,7 @@
   url: "https://arxiv.org/abs/2306.01112"
   date: 2023-06-01
   authors: "Oussama Boussif, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - CrossViVit"
       url: "https://github.com/gitbooo/CrossViVit"
@@ -3076,6 +3432,7 @@
   url: "https://arxiv.org/abs/2305.18838"
   date: 2023-05-30
   authors: "Jiaxin Gao, et al."
+  venue: "AI Open 2025"
   links:
     - label: "Official Code - Client"
       url: "https://github.com/daxin007/client"
@@ -3084,6 +3441,7 @@
   url: "https://arxiv.org/abs/2305.18803"
   date: 2023-05-30
   authors: "Yong Liu, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - Koopa"
       url: "https://github.com/thuml/Koopa"
@@ -3092,6 +3450,7 @@
   url: "https://arxiv.org/abs/2305.18840"
   date: 2023-05-30
   authors: "Joseph Enguehard."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - time_interpret"
       url: "https://github.com/josephenguehard/time_interpret"
@@ -3105,6 +3464,7 @@
   url: "https://arxiv.org/abs/2305.14649"
   date: 2023-05-24
   authors: "Yushu Chen, et al."
+  venue: "Neural Networks 2024"
   links:
     - label: "Official Code - JTFT"
       url: "https://github.com/rationalspark/jtft"
@@ -3113,6 +3473,7 @@
   url: "https://arxiv.org/abs/2305.12932"
   date: 2023-05-22
   authors: "Vijaya Krishna Yalavarthi, et al."
+  venue: "AAAI 2024"
   links:
     - label: "Official Code - GraFITi"
       url: "https://github.com/yalavarthivk/GraFITi"
@@ -3121,6 +3482,7 @@
   url: "https://arxiv.org/abs/2305.13036"
   date: 2023-05-22
   authors: "Jinliang Deng, et al."
+  venue: "TKDE 2024"
   links:
     - label: "Official Code - SCNN"
       url: "https://github.com/KDDtest/SCNN"
@@ -3129,6 +3491,7 @@
   url: "https://arxiv.org/abs/2305.10721"
   date: 2023-05-18
   authors: "Zhe Li, et al."
+  venue: "Academia AI and Applications 2026"
   links:
     - label: "Official Code - RTSF"
       url: "https://github.com/plumprc/rtsf"
@@ -3137,11 +3500,13 @@
   url: "https://arxiv.org/abs/2305.06587"
   date: 2023-05-11
   authors: "Ming Jin, et al."
+  venue: "TPAMI 2025"
 
 - title: "IVP-VAE: Modeling EHR Time Series with Initial Value Problem Solvers"
   url: "https://arxiv.org/abs/2305.06741"
   date: 2023-05-11
   authors: "Jingge Xiao, et al."
+  venue: "AAAI 2024"
   links:
     - label: "Official Code - ivpvae"
       url: "https://github.com/jingge326/ivpvae"
@@ -3150,6 +3515,7 @@
   url: "https://arxiv.org/abs/2305.05890"
   date: 2023-05-10
   authors: "Yuxiao Cheng, et al."
+  venue: "AAAI 2024"
   links:
     - label: "Official Code - UNN"
       url: "https://github.com/jarrycyx/unn"
@@ -3158,6 +3524,7 @@
   url: "https://arxiv.org/abs/2305.05276"
   date: 2023-05-09
   authors: "Mingzhou Liu, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - proxy_causal_discovery"
       url: "https://github.com/lmz123321/proxy_causal_discovery"
@@ -3166,6 +3533,7 @@
   url: "https://arxiv.org/abs/2305.08740"
   date: 2023-05-09
   authors: "Sheng Xiang, et al."
+  venue: "CIKM 2022"
   links:
     - label: "Official Code - THGNN"
       url: "https://github.com/TongjiFinLab/THGNN"
@@ -3184,6 +3552,7 @@
   url: "https://openreview.net/forum?id=EvGOdASdHi"
   date: 2023-04-25
   authors: "Yooju Shin, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - CrossMatch"
       url: "https://github.com/kaist-dmlab/CrossMatch"
@@ -3192,6 +3561,7 @@
   url: "https://openreview.net/forum?id=3vO4lS6PuF"
   date: 2023-04-25
   authors: "Yuxin Li, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - PUAD"
       url: "https://github.com/BoChenGroup/PUAD"
@@ -3200,6 +3570,7 @@
   url: "https://openreview.net/forum?id=WhRLdsDTBD"
   date: 2023-04-25
   authors: "Aniruddh Raghu, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - SMD-SSL"
       url: "https://github.com/aniruddhraghu/smd-ssl"
@@ -3208,11 +3579,13 @@
   url: "https://arxiv.org/abs/2305.04811"
   date: 2023-04-21
   authors: "Cheng Zhang, et al."
+  venue: "WIREs DMKD 2023"
 
 - title: "Long-term Forecasting with TiDE: Time-series Dense Encoder"
   url: "https://arxiv.org/abs/2304.08424"
   date: 2023-04-17
   authors: "Abhimanyu Das, et al."
+  venue: "TMLR 2023"
   links:
     - label: "Official Code - google-research - tide"
       url: "https://github.com/google-research/google-research/tree/master/tide"
@@ -3223,11 +3596,13 @@
   url: "https://arxiv.org/abs/2304.04912"
   date: 2023-04-11
   authors: "Zhen Zeng, et al."
+  venue: "AAAI 2023 Bridge"
 
 - title: "The Capacity and Robustness Trade-off: Revisiting the Channel Independent Strategy for Multivariate Time Series Forecasting"
   url: "https://arxiv.org/abs/2304.05206"
   date: 2023-04-11
   authors: "Lu Han, et al."
+  venue: "TKDE 2024"
   links:
     - label: "Official Code"
       url: "https://github.com/hanlu-nju/channel_independent_mtsf"
@@ -3244,6 +3619,7 @@
   url: "https://arxiv.org/abs/2304.01506"
   date: 2023-04-04
   authors: "Xiao He, et al."
+  venue: "VLDB 2023"
   links:
     - label: "Official Code - OneShotSTL"
       url: "https://github.com/xiao-he/oneshotstl"
@@ -3252,6 +3628,7 @@
   url: "https://arxiv.org/abs/2303.18205"
   date: 2023-03-31
   authors: "Xiaochen Zheng, et al."
+  venue: "ICASSP 2024"
   links:
     - label: "Official Code - SimTS_Representation_Learning"
       url: "https://github.com/xingyu617/SimTS_Representation_Learning"
@@ -3260,11 +3637,13 @@
   url: "https://arxiv.org/abs/2303.14254"
   date: 2023-03-24
   authors: "Xiyuan Zhang, et al."
+  venue: "ICASSP 2023"
 
 - title: "UniTS: A Universal Time Series Analysis Framework with Self-supervised Representation Learning"
   url: "https://arxiv.org/abs/2303.13804"
   date: 2023-03-24
   authors: "Zhiyu Liang, et al."
+  venue: "SIGMOD 2024 Companion"
   links:
     - label: "Official Code"
       url: "https://github.com/LceOmlet/UniTS"
@@ -3273,6 +3652,7 @@
   url: "https://arxiv.org/abs/2303.12783"
   date: 2023-03-22
   authors: "Andreas Auer, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - HopCPT"
       url: "https://github.com/ml-jku/hopcpt"
@@ -3281,11 +3661,13 @@
   url: "https://arxiv.org/abs/2303.11716"
   date: 2023-03-21
   authors: "Dapeng Li, et al."
+  venue: "ICONIP 2024"
 
 - title: "Late Meta-learning Fusion Using Representation Learning for Time Series Forecasting"
   url: "https://arxiv.org/abs/2303.11000"
   date: 2023-03-20
   authors: "Terence L van Zyl."
+  venue: "FUSION 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/Pieter-Cawood/FFORMA-ESRNN"
@@ -3294,6 +3676,7 @@
   url: "https://arxiv.org/abs/2303.10426"
   date: 2023-03-18
   authors: "Jingyi Hou, et al."
+  venue: "TKDE 2024"
   links:
     - label: "Official Code - discover_PLF"
       url: "https://github.com/houjingyi-ustb/discover_plf"
@@ -3302,6 +3685,7 @@
   url: "https://arxiv.org/abs/2303.06053"
   date: 2023-03-10
   authors: "Si-An Chen, et al."
+  venue: "TMLR 2023"
   links:
     - label: "Official Code - tsmixer"
       url: "https://github.com/google-research/google-research/tree/master/tsmixer"
@@ -3310,6 +3694,7 @@
   url: "https://www.sciencedirect.com/science/article/pii/S0020025523003183"
   date: 2023-03-08
   authors: "M.J. Jiménez-Navarro, et al."
+  venue: "Information Sciences 2023"
   links:
     - label: "Official Code - PHILNet"
       url: "https://github.com/manjimnav/PHILNet"
@@ -3323,6 +3708,7 @@
   url: "https://arxiv.org/abs/2107.14317"
   date: 2023-03-06
   authors: "Kin Kwan Leung, et al."
+  venue: "ICLR 2023"
   links:
     - label: "Official Code - WinIT"
       url: "https://github.com/layer6ai-labs/WinIT"
@@ -3336,6 +3722,7 @@
   url: "https://arxiv.org/abs/2302.11974"
   date: 2023-02-23
   authors: "Zhichen Lai, et al."
+  venue: "SIGMOD 2023"
   links:
     - label: "Official Code - lightcts"
       url: "https://github.com/ai4cts/lightcts"
@@ -3344,6 +3731,7 @@
   url: "https://arxiv.org/abs/2302.11939"
   date: 2023-02-23
   authors: "Tian Zhou, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - NeurIPS2023-One-Fits-All"
       url: "https://github.com/DAMO-DI-ML/NeurIPS2023-One-Fits-All"
@@ -3352,6 +3740,7 @@
   url: "https://arxiv.org/abs/2302.14829"
   date: 2023-02-22
   authors: "Wei Fan, et al."
+  venue: "AAAI 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/weifantt/dish-ts"
@@ -3360,6 +3749,7 @@
   url: "https://arxiv.org/abs/2302.09818"
   date: 2023-02-20
   authors: "Mingyue Cheng, et al."
+  venue: "WWW 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/Mingyue-Cheng/FormerTime"
@@ -3373,6 +3763,7 @@
   url: "https://arxiv.org/abs/2302.07869"
   date: 2023-02-15
   authors: "Aadyot Bhatnagar, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/salesforce/online_conformal"
@@ -3381,11 +3772,13 @@
   url: "https://arxiv.org/abs/2302.05650"
   date: 2023-02-11
   authors: "Fan Zhou, et al."
+  venue: "AAAI 2023"
 
 - title: "MTS-Mixers: Multivariate Time Series Forecasting via Factorized Temporal and Channel Mixing"
   url: "https://arxiv.org/abs/2302.04501"
   date: 2023-02-09
   authors: "Zhe Li, et al."
+  venue: "IJCNN 2025"
   links:
     - label: "Official Code - MTS-Mixers"
       url: "https://github.com/plumprc/MTS-Mixers"
@@ -3394,6 +3787,7 @@
   url: "https://ojs.aaai.org/index.php/AAAI/article/view/25876"
   date: 2023-02-07
   authors: "Ranak Roy Chowdhury, et al."
+  venue: "AAAI 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/ranakroychowdhury/PrimeNet"
@@ -3402,6 +3796,7 @@
   url: "https://arxiv.org/abs/2302.03133"
   date: 2023-02-06
   authors: "Huan He, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - Raincoat"
       url: "https://github.com/mims-harvard/raincoat"
@@ -3410,6 +3805,7 @@
   url: "https://openreview.net/forum?id=vSVLM2j9eie"
   date: 2023-02-02
   authors: "Yunhao Zhang, Junchi Yan"
+  venue: "ICLR 2023"
   links:
     - label: "Official Code - Crossformer"
       url: "https://github.com/Thinklab-SJTU/Crossformer"
@@ -3418,6 +3814,7 @@
   url: "https://openreview.net/forum?id=zt53IDUR1U"
   date: 2023-02-02
   authors: "Huiqiang Wang, et al."
+  venue: "ICLR 2023"
   links:
     - label: "Official Code - MICN"
       url: "https://github.com/wanghq21/MICN"
@@ -3426,6 +3823,7 @@
   url: "https://arxiv.org/abs/2302.00861"
   date: 2023-02-02
   authors: "Jiaxiang Dong, et al."
+  venue: "NeurIPS 2023"
   links:
     - label: "Official Code - SimMTM"
       url: "https://github.com/thuml/simmtm"
@@ -3434,16 +3832,19 @@
   url: "https://arxiv.org/abs/2301.11535"
   date: 2023-01-27
   authors: "Hui He, et al."
+  venue: "TKDE 2024"
 
 - title: "Improving Text-based Early Prediction by Distillation from Privileged Time-Series Text"
   url: "https://arxiv.org/abs/2301.10887"
   date: 2023-01-26
   authors: "Jinghui Liu, et al."
+  venue: "ALTA 2022"
 
 - title: "Neural Continuous-Discrete State Space Models for Irregularly-Sampled Time Series"
   url: "https://arxiv.org/abs/2301.11308"
   date: 2023-01-26
   authors: "Abdul Fatir Ansari, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - NCDSSM"
       url: "https://github.com/clear-nus/NCDSSM"
@@ -3452,11 +3853,13 @@
   url: "https://arxiv.org/abs/2301.09811"
   date: 2023-01-24
   authors: "Arun Pandey, et al."
+  venue: "Neurocomputing 2023"
 
 - title: "Generative Time Series Forecasting with Diffusion, Denoise, and Disentanglement"
   url: "https://arxiv.org/abs/2301.03028"
   date: 2023-01-08
   authors: "Yan Li, et al."
+  venue: "NeurIPS 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/PaddlePaddle/PaddleSpatial/tree/main/research/D3VAE"
@@ -3465,6 +3868,7 @@
   url: "https://arxiv.org/abs/2301.02068"
   date: 2023-01-05
   authors: "Yan Li, et al."
+  venue: "ICDE 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/PaddlePaddle/PaddleSpatial/tree/main/research/Conformer"
@@ -3486,6 +3890,7 @@
   url: "https://arxiv.org/abs/2212.13706"
   date: 2022-12-28
   authors: "Shiyu Wang, et al."
+  venue: "ICDM 2022 Workshop"
   links:
     - label: "Official Code"
       url: "https://github.com/philipperemy/n-beats"
@@ -3494,6 +3899,7 @@
   url: "https://arxiv.org/abs/2212.09840"
   date: 2022-12-19
   authors: "Qiao Xiao, et al."
+  venue: "NeurIPS 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/qiaoxiao7282/dsn"
@@ -3502,6 +3908,7 @@
   url: "https://arxiv.org/abs/2212.09030"
   date: 2022-12-18
   authors: "Slawek Smyl, et al."
+  venue: "Neural Networks 2024"
   links:
     - label: "Official Code"
       url: "https://github.com/slaweks17/es-adrnn-with-context"
@@ -3510,6 +3917,7 @@
   url: "https://arxiv.org/abs/2212.08262"
   date: 2022-12-16
   authors: "Yizhou Dang, et al."
+  venue: "AAAI 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/kinggugu/ticoserec"
@@ -3518,6 +3926,7 @@
   url: "https://arxiv.org/abs/2212.08151"
   date: 2022-12-15
   authors: "Xiyuan Zhang, et al."
+  venue: "NeurIPS 2022 Workshop"
   links:
     - label: "Code"
       url: "https://github.com/xiyuanzh/gluonts/tree/tdformer/src/gluonts/nursery/TDformer"
@@ -3526,6 +3935,7 @@
   url: "https://arxiv.org/abs/2212.07771"
   date: 2022-12-15
   authors: "Nghia Duong-Trung, et al."
+  venue: "ECAI 2023 Workshop"
   links:
     - label: "Official Code"
       url: "https://github.com/duongtrung/time-series-temporal-saliency-patterns"
@@ -3534,6 +3944,7 @@
   url: "https://arxiv.org/abs/2212.03463"
   date: 2022-12-07
   authors: "Chen Xu, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - SPCI-code"
       url: "https://github.com/hamrel-cxu/SPCI-code"
@@ -3547,6 +3958,7 @@
   url: "https://proceedings.mlr.press/v162/lan22a.html"
   date: 2022-12-06
   authors: "Shiyong Lan, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/SYLan2019/DSTAGNN"
@@ -3555,6 +3967,7 @@
   url: "https://proceedings.mlr.press/v162/aguiar22a.html"
   date: 2022-12-06
   authors: "Henrique Aguiar, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/hrna-ox/camelot-icml"
@@ -3563,6 +3976,7 @@
   url: "https://arxiv.org/abs/2212.01555"
   date: 2022-12-03
   authors: "Emadeldeen Eldele, et al."
+  venue: "IEEE TAI 2024"
   links:
     - label: "Official Code - CoTMix"
       url: "https://github.com/emadeldeen24/cotmix"
@@ -3571,6 +3985,7 @@
   url: "https://arxiv.org/abs/2212.01209"
   date: 2022-12-02
   authors: "Maowei Jiang, et al."
+  venue: "Advanced Engineering Informatics 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/zero-coder/fecam"
@@ -3579,6 +3994,7 @@
   url: "https://arxiv.org/abs/2212.01141"
   date: 2022-12-02
   authors: "Qianwen Meng, et al."
+  venue: "AAAI 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/mqwfrog/mhccl"
@@ -3587,11 +4003,13 @@
   url: "https://arxiv.org/abs/2211.16653"
   date: 2022-11-30
   authors: "Sunghyun Sim, et al."
+  venue: "TPAMI 2023"
 
 - title: "AirFormer: Predicting Nationwide Air Quality in China with Transformers"
   url: "https://arxiv.org/abs/2211.15979"
   date: 2022-11-29
   authors: "Yuxuan Liang, et al."
+  venue: "AAAI 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/yoshall/airformer"
@@ -3600,6 +4018,7 @@
   url: "https://nips.cc/Conferences/2022/Schedule?showEvent=55179"
   date: 2022-11-29
   authors: "Zhiyuan Wang, et al."
+  venue: "NeurIPS 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/zhycs/LaST"
@@ -3608,6 +4027,7 @@
   url: "https://arxiv.org/abs/2211.14730"
   date: 2022-11-27
   authors: "Yuqi Nie, et al."
+  venue: "ICLR 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/yuqinie98/PatchTST"
@@ -3616,6 +4036,7 @@
   url: "https://arxiv.org/abs/2211.02989"
   date: 2022-11-05
   authors: "Aryan Jadon, et al."
+  venue: "ICDMAI 2024"
   links:
     - label: "Official Code"
       url: "https://github.com/aryan-jadon/regression-loss-functions-in-time-series-forecasting-tensorflow"
@@ -3624,16 +4045,19 @@
   url: "https://arxiv.org/abs/2211.02590"
   date: 2022-11-04
   authors: "Marin Biloš, et al."
+  venue: "ICML 2023"
 
 - title: "Multivariate Time-Series Forecasting with Temporal Polynomial Graph Neural Networks"
   url: "https://openreview.net/forum?id=pMumil2EJh"
   date: 2022-11-01
   authors: "Yijing Liu, et al."
+  venue: "NeurIPS 2022"
 
 - title: "Time-Conditioned Dances with Simplicial Complexes: Zigzag Filtration Curve based Supra-Hodge Convolution Networks for Time-series Forecasting"
   url: "https://openreview.net/forum?id=2Ln-TWxVtf"
   date: 2022-11-01
   authors: "Yuzhou Chen, et al."
+  venue: "NeurIPS 2022"
 
 - title: "TILDE-Q: A Transformation Invariant Loss Function for Time-Series Forecasting"
   url: "https://arxiv.org/abs/2210.15050"
@@ -3644,6 +4068,7 @@
   url: "https://arxiv.org/abs/2210.14303"
   date: 2022-10-25
   authors: "Youngin Cho, et al."
+  venue: "NeurIPS 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/choyi0521/WaveBound"
@@ -3652,6 +4077,7 @@
   url: "https://arxiv.org/abs/2106.09305"
   date: 2022-10-13
   authors: "Minhao Liu, et al"
+  venue: "NeurIPS 2022"
   links:
     - label: "Official Code - SCINet"
       url: "https://github.com/cure-lab/SCINet"
@@ -3660,6 +4086,7 @@
   url: "https://arxiv.org/abs/2210.03675"
   date: 2022-10-07
   authors: "Rui Wang, et al."
+  venue: "ICLR 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/google-research/google-research/tree/master/KNF"
@@ -3668,6 +4095,7 @@
   url: "https://arxiv.org/abs/2210.02186"
   date: 2022-10-05
   authors: "Haixu Wu, et al."
+  venue: "ICLR 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/thuml/timesnet"
@@ -3676,11 +4104,13 @@
   url: "https://arxiv.org/abs/2209.13525"
   date: 2022-09-27
   authors: "Baoyu Jing, et al."
+  venue: "CIKM 2022 Workshop"
 
 - title: "FDNet: Focal Decomposed Network for Efficient, Robust and Practical Time Series Forecasting"
   url: "https://openreview.net/forum?id=WXjBX7uz7lO"
   date: 2022-09-22
   authors: "Li Shen, et al."
+  venue: "Knowledge-Based Systems 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/OrigamiSL/FDNet"
@@ -3689,6 +4119,7 @@
   url: "https://arxiv.org/abs/2210.08964"
   date: 2022-09-20
   authors: "Hao Xue, et al."
+  venue: "TKDE 2024"
   links:
     - label: "Official Code - PISA"
       url: "https://github.com/haounsw/pisa"
@@ -3697,6 +4128,7 @@
   url: "https://arxiv.org/abs/2209.07027"
   date: 2022-09-15
   authors: "Wang Lu, et al."
+  venue: "ICLR 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/microsoft/robustlearn/tree/main/diversify"
@@ -3705,11 +4137,13 @@
   url: "https://www.tandfonline.com/doi/full/10.1080/01605682.2022.2118629"
   date: 2022-09-05
   authors: "Spyros Makridakis, et al."
+  venue: "JORS 2022"
 
 - title: "Expressing Multivariate Time Series as Graphs with Time Series Attention Transformer"
   url: "https://arxiv.org/abs/2208.09300"
   date: 2022-08-19
   authors: "William T. Ng, et al."
+  venue: "IJCAI 2022 Workshop"
   links:
     - label: "Official Code"
       url: "https://github.com/radiantresearch/tsat"
@@ -3718,6 +4152,7 @@
   url: "https://arxiv.org/abs/2208.09399"
   date: 2022-08-19
   authors: "Juan Miguel Lopez Alcaraz, et al."
+  venue: "TMLR 2023"
   links:
     - label: "Official Code - SSSD"
       url: "https://github.com/AI4HealthUOL/SSSD"
@@ -3726,6 +4161,7 @@
   url: "https://dl.acm.org/doi/10.1145/3534678.3539396"
   date: 2022-08-14
   authors: "Zezhi Shao, et al."
+  venue: "KDD 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/zezhishao/STEP"
@@ -3734,6 +4170,7 @@
   url: "https://arxiv.org/abs/2208.05233"
   date: 2022-08-10
   authors: "Zezhi Shao, et al."
+  venue: "CIKM 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/zezhishao/stid"
@@ -3755,6 +4192,7 @@
   url: "https://arxiv.org/abs/2207.09572"
   date: 2022-07-19
   authors: "Linbo Liu, et al."
+  venue: "ICLR 2023"
   links:
     - label: "Official Code - gluonts"
       url: "https://github.com/awslabs/gluonts"
@@ -3771,6 +4209,7 @@
   url: "https://arxiv.org/abs/2207.06046"
   date: 2022-07-13
   authors: "Gerald Woo, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - DeepTime"
       url: "https://github.com/salesforce/deeptime"
@@ -3779,6 +4218,7 @@
   url: "https://arxiv.org/abs/2207.06544"
   date: 2022-07-13
   authors: "Gregory Benton, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/g-benton/Volt"
@@ -3792,11 +4232,13 @@
   url: "https://ojs.aaai.org/index.php/AAAI/article/view/20320"
   date: 2022-06-28
   authors: "Hui He, et al."
+  venue: "AAAI 2022"
 
 - title: "Learning the Evolutionary and Multi-scale Graph Structure for Multivariate Time Series Forecasting"
   url: "https://arxiv.org/abs/2206.13816"
   date: 2022-06-28
   authors: "Junchen Ye, et al"
+  venue: "KDD 2022"
   links:
     - label: "Official Code - ESG"
       url: "https://github.com/liuzh-19/esg"
@@ -3805,6 +4247,7 @@
   url: "https://arxiv.org/abs/2206.11517"
   date: 2022-06-23
   authors: "Manuel Nonnenmacher, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/boschresearch/expclr"
@@ -3813,6 +4256,7 @@
   url: "https://arxiv.org/abs/2206.08496"
   date: 2022-06-17
   authors: "Xiang Zhang, et al."
+  venue: "NeurIPS 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/mims-harvard/tfc-pretraining"
@@ -3821,6 +4265,7 @@
   url: "https://arxiv.org/abs/2206.08107"
   date: 2022-06-16
   authors: "Iñigo Martinez, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/imartinezl/difw"
@@ -3829,6 +4274,7 @@
   url: "https://arxiv.org/abs/2206.06243"
   date: 2022-06-13
   authors: "Yilmazcan Ozyurt, et al."
+  venue: "ICLR 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/oezyurty/cluda"
@@ -3837,6 +4283,7 @@
   url: "https://arxiv.org/abs/2206.04038"
   date: 2022-06-08
   authors: "Amin Shabani, et al."
+  venue: "ICLR 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/Scaleformer/Scaleformer"
@@ -3845,6 +4292,7 @@
   url: "https://arxiv.org/abs/2205.15875"
   date: 2022-05-31
   authors: "Iris A.M. Huijben, et al."
+  venue: "ICML 2023"
   links:
     - label: "Official Code - SOM-CPC"
       url: "https://github.com/iamhuijben/som-cpc"
@@ -3853,6 +4301,7 @@
   url: "https://arxiv.org/abs/2205.13504"
   date: 2022-05-26
   authors: "Ailing Zeng, et al."
+  venue: "AAAI 2023"
   links:
     - label: "Official Code - LTSF-Linear"
       url: "https://github.com/cure-lab/LTSF-Linear"
@@ -3861,6 +4310,7 @@
   url: "https://arxiv.org/abs/2205.08897"
   date: 2022-05-18
   authors: "Tian Zhou, et al."
+  venue: "NeurIPS 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/tianzhou2011/FiLM/"
@@ -3877,11 +4327,13 @@
   url: "https://arxiv.org/abs/2204.13767"
   date: 2022-04-28
   authors: "Razvan-Gabriel Cirstea, et al."
+  venue: "IJCAI 2022"
 
 - title: "EXIT: Extrapolation and Interpolation-based Neural Controlled Differential Equations for Time-series Classification and Forecasting"
   url: "https://dl.acm.org/doi/abs/10.1145/3485447.3512030"
   date: 2022-04-25
   authors: "Sheo Yon Jhin, et al."
+  venue: "WWW 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/sheoyon-jhin/EXIT"
@@ -3890,11 +4342,13 @@
   url: "https://dl.acm.org/doi/abs/10.1145/3485447.3512056"
   date: 2022-04-25
   authors: "Min Hou, et al."
+  venue: "WWW 2022"
 
 - title: "RETE: Retrieval-Enhanced Temporal Event Forecasting on Unified Query Product Evolutionary Graph"
   url: "https://dl.acm.org/doi/abs/10.1145/3485447.3511974"
   date: 2022-04-25
   authors: "Ruijie Wang, et al."
+  venue: "WWW 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/DiMarzioBian/RETE_TheWebConf"
@@ -3903,11 +4357,13 @@
   url: "https://arxiv.org/abs/2204.09994"
   date: 2022-04-21
   authors: "Kostas Tzoumpas, et al."
+  venue: "IEEE Access 2024"
 
 - title: "ADATIME: A Benchmarking Suite for Domain Adaptation on Time Series Data"
   url: "https://arxiv.org/abs/2203.08321"
   date: 2022-03-15
   authors: "Mohamed Ragab, et al."
+  venue: "TKDD 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/emadeldeen24/AdaTime"
@@ -3916,6 +4372,7 @@
   url: "https://arxiv.org/abs/2203.07681"
   date: 2022-03-15
   authors: "Wei Fan, et al."
+  venue: "ICLR 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/weifantt/depts"
@@ -3924,6 +4381,7 @@
   url: "https://arxiv.org/abs/2202.11356"
   date: 2022-02-23
   authors: "Dazhao Du, et al."
+  venue: "ICASSP 2023"
   links:
     - label: "Code"
       url: "https://github.com/ddz16/Preformer"
@@ -3940,6 +4398,7 @@
   url: "https://arxiv.org/abs/2202.07282"
   date: 2022-02-15
   authors: "Margaux Zaffran, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/mzaffran/adaptiveconformalpredictionstimeseries"
@@ -3948,6 +4407,7 @@
   url: "https://dl.acm.org/doi/10.1145/3488560.3498444"
   date: 2022-02-15
   authors: "Liang Zhao, et al."
+  venue: "WSDM 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/k51/STGSP"
@@ -3956,6 +4416,7 @@
   url: "https://arxiv.org/abs/2202.07125"
   date: 2022-02-15
   authors: "Qingsong Wen, et al."
+  venue: "IJCAI 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/qingsongedu/time-series-transformers-review"
@@ -3964,6 +4425,7 @@
   url: "https://arxiv.org/abs/2202.03528"
   date: 2022-02-07
   authors: "Alexandre Drouin, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code - TACTiS"
       url: "https://github.com/ServiceNow/tactis"
@@ -3972,6 +4434,7 @@
   url: "https://arxiv.org/abs/2202.01575"
   date: 2022-02-03
   authors: "Gerald Woo, et al."
+  venue: "ICLR 2022"
   links:
     - label: "Official Code - CoST"
       url: "https://github.com/salesforce/CoST"
@@ -3988,6 +4451,7 @@
   url: "https://arxiv.org/abs/2201.12740"
   date: 2022-01-30
   authors: "Tian Zhou, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code - FEDformer"
       url: "https://github.com/MAZiqing/FEDformer"
@@ -3996,6 +4460,7 @@
   url: "https://arxiv.org/abs/2201.12886"
   date: 2022-01-30
   authors: "Cristian Challu, et al."
+  venue: "AAAI 2023"
   links:
     - label: "Official Code - n-hits"
       url: "https://github.com/cchallu/n-hits"
@@ -4004,6 +4469,7 @@
   url: "https://openreview.net/forum?id=cGDAkQo1C0p"
   date: 2022-01-29
   authors: "Taesung Kim, et al."
+  venue: "ICLR 2022"
   links:
     - label: "Official Code - RevIN"
       url: "https://github.com/ts-kim/RevIN"
@@ -4012,6 +4478,7 @@
   url: "https://arxiv.org/abs/2201.04828"
   date: 2022-01-13
   authors: "Ling Chen, et al."
+  venue: "TKDE 2023"
   links:
     - label: "Official Code - MAGNN"
       url: "https://github.com/shangzongjiang/magnn"
@@ -4020,6 +4487,7 @@
   url: "https://arxiv.org/abs/2112.11174"
   date: 2021-12-21
   authors: "Xinle Wu, et al."
+  venue: "VLDB 2022"
   links:
     - label: "Official Code - AutoCTS"
       url: "https://github.com/decisionintelligence/AutoCTS"
@@ -4028,11 +4496,13 @@
   url: "https://arxiv.org/abs/2112.09293"
   date: 2021-12-17
   authors: "Saroj Gopali, et al."
+  venue: "IEEE BigData 2021"
 
 - title: "TLogic: Temporal Logical Rules for Explainable Link Forecasting on Temporal Knowledge Graphs"
   url: "https://arxiv.org/abs/2112.08025"
   date: 2021-12-15
   authors: "Yushan Liu, et al."
+  venue: "AAAI 2022"
   links:
     - label: "Official Code - TLogic"
       url: "https://github.com/liu-yushan/tlogic"
@@ -4041,6 +4511,7 @@
   url: "https://arxiv.org/abs/2112.02905"
   date: 2021-12-14
   authors: "Olivier Sprangers, et al."
+  venue: "IJF 2023"
   links:
     - label: "Official Code - PEDPF"
       url: "https://github.com/elephaint/pedpf"
@@ -4057,6 +4528,7 @@
   url: "https://arxiv.org/abs/2111.11344"
   date: 2021-11-22
   authors: "Mona Schirmer, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code - Continuous-Recurrent-Units"
       url: "https://github.com/boschresearch/continuous-recurrent-units"
@@ -4065,6 +4537,7 @@
   url: "https://arxiv.org/abs/2111.03422"
   date: 2021-11-05
   authors: "Zijian Li, et al."
+  venue: "TPAMI 2024"
   links:
     - label: "Official Code - GCA"
       url: "https://github.com/dmirlab-group/gca"
@@ -4073,6 +4546,7 @@
   url: "https://arxiv.org/abs/2111.02922"
   date: 2021-11-04
   authors: "Daniel Kramer, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code - mmPLRNN"
       url: "https://github.com/durstewitzlab/mmplrnn"
@@ -4081,6 +4555,7 @@
   url: "https://dl.acm.org/doi/abs/10.1145/3459637.3482240"
   date: 2021-10-30
   authors: "Patrick Schäfer, et al."
+  venue: "CIKM 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/ermshaua/time-series-segmentation-benchmark"
@@ -4097,6 +4572,7 @@
   url: "https://arxiv.org/abs/2110.08255"
   date: 2021-10-13
   authors: "Kiran Madhusudhanan, et al."
+  venue: "ECML PKDD 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/18kiran12/Yformer-Time-Series-Forecasting"
@@ -4105,6 +4581,7 @@
   url: "https://arxiv.org/abs/2110.02642"
   date: 2021-10-06
   authors: "Jiehui Xu, et al."
+  venue: "ICLR 2022"
   links:
     - label: "Official Code - Anomaly-Transformer"
       url: "https://github.com/thuml/Anomaly-Transformer"
@@ -4113,6 +4590,7 @@
   url: "https://arxiv.org/abs/2109.14778"
   date: 2021-09-30
   authors: "Garrett Wilson, et al."
+  venue: "TPAMI 2023"
   links:
     - label: "Official Code"
       url: "https://github.com/floft/calda"
@@ -4121,6 +4599,7 @@
   url: "https://openreview.net/forum?id=0EXmFzUn5I"
   date: 2021-09-29
   authors: "Shizhan Liu, et al."
+  venue: "ICLR 2022"
   links:
     - label: "Code"
       url: "https://github.com/alipay/Pyraformer"
@@ -4137,6 +4616,7 @@
   url: "https://arxiv.org/abs/2109.11495"
   date: 2021-09-23
   authors: "Dongqi Han, et al."
+  venue: "CCS 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/dongtsi/deepaid"
@@ -4145,6 +4625,7 @@
   url: "https://arxiv.org/abs/2109.07438"
   date: 2021-09-15
   authors: "Harshavardhan Kamarthi, et al."
+  venue: "WWW 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/adityalab/camul"
@@ -4153,6 +4634,7 @@
   url: "https://arxiv.org/abs/2109.04871"
   date: 2021-09-10
   authors: "Ziluo Ding, et al."
+  venue: "AAAI 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/ruizhao26/ste-flownet"
@@ -4161,6 +4643,7 @@
   url: "https://arxiv.org/abs/2108.12784"
   date: 2021-08-29
   authors: "Li Shen, Yangzhu Wang"
+  venue: "Neurocomputing 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/OrigamiSL/TCCT2021-Neurocomputing-"
@@ -4169,11 +4652,13 @@
   url: "https://www.sciencedirect.com/science/article/pii/S0304405X21003743?via%3Dihu"
   date: 2021-08-27
   authors: "Markus Leippold, et al."
+  venue: "Journal of Financial Economics 2022"
 
 - title: "Practical Approach to Asynchronous Multivariate Time Series Anomaly Detection and Localization"
   url: "https://dl.acm.org/doi/10.1145/3447548.3467174"
   date: 2021-08-14
   authors: "Ahmed Abdulaal, et al."
+  venue: "KDD 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/eBay/RANSynCoders"
@@ -4182,6 +4667,7 @@
   url: "https://arxiv.org/abs/2108.04443"
   date: 2021-08-10
   authors: "Yuntao Du, et al."
+  venue: "CIKM 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/jindongwang/transferlearning"
@@ -4190,6 +4676,7 @@
   url: "https://arxiv.org/abs/2107.03502"
   date: 2021-07-07
   authors: "Yusuke Tashiro, et al."
+  venue: "NeurIPS 2021"
   links:
     - label: "Official Code - CSDI"
       url: "https://github.com/ermongroup/csdi"
@@ -4198,6 +4685,7 @@
   url: "https://arxiv.org/abs/2107.01353"
   date: 2021-07-03
   authors: "Hao Peng, et al."
+  venue: "Fundamental Research 2024"
   links:
     - label: "Official Code - STICM"
       url: "https://github.com/mahp-scut/sticm"
@@ -4206,6 +4694,7 @@
   url: "https://arxiv.org/abs/2106.14112"
   date: 2021-06-26
   authors: "Emadeldeen Eldele, et al."
+  venue: "IJCAI 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/emadeldeen24/TS-TCC"
@@ -4214,6 +4703,7 @@
   url: "https://arxiv.org/abs/2106.13008"
   date: 2021-06-24
   authors: "Haixu Wu, et al."
+  venue: "NeurIPS 2021"
   links:
     - label: "Code"
       url: "https://github.com/thuml/Autoformer"
@@ -4222,6 +4712,7 @@
   url: "https://arxiv.org/abs/2106.10466"
   date: 2021-06-19
   authors: "Zhihan Yue, et al."
+  venue: "AAAI 2022"
   links:
     - label: "Code"
       url: "https://github.com/yuezhihan/ts2vec"
@@ -4238,6 +4729,7 @@
   url: "https://arxiv.org/abs/2106.09296"
   date: 2021-06-17
   authors: "Chao-Han Huck Yang, et al."
+  venue: "ICML 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/huckiyang/Voice2Series-Reprogramming"
@@ -4246,6 +4738,7 @@
   url: "https://arxiv.org/abs/2106.00750"
   date: 2021-06-01
   authors: "Sana Tonekaboni, et al."
+  venue: "ICLR 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/sanatonek/TNC_representation_learning"
@@ -4254,6 +4747,7 @@
   url: "https://arxiv.org/abs/2105.04100"
   date: 2021-05-10
   authors: "Yuzhou Chen, et al."
+  venue: "ICML 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/Z-GCNETs/Z-GCNETs"
@@ -4262,6 +4756,7 @@
   url: "https://arxiv.org/abs/2104.05522"
   date: 2021-04-12
   authors: "Kin G. Olivares, et al."
+  venue: "IJF 2023"
   links:
     - label: "Code"
       url: "https://github.com/cchallu/nbeatsx"
@@ -4270,6 +4765,7 @@
   url: "https://arxiv.org/abs/2103.12057"
   date: 2021-03-22
   authors: "Pedro Lara-Benítez, et al."
+  venue: "International Journal of Neural Systems 2021"
   links:
     - label: "Official Code - TimeSeriesForecasting-DeepLearning"
       url: "https://github.com/pedrolarben/TimeSeriesForecasting-DeepLearning"
@@ -4278,6 +4774,7 @@
   url: "https://arxiv.org/abs/2103.07719"
   date: 2021-03-13
   authors: "Defu Cao, et al."
+  venue: "NeurIPS 2020"
   links:
     - label: "Official Code"
       url: "https://github.com/microsoft/StemGNN"
@@ -4286,6 +4783,7 @@
   url: "https://dl.acm.org/doi/10.1145/3437963.3441823"
   date: 2021-03-08
   authors: "Jia Li, et al."
+  venue: "WSDM 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/jlidw/FluxEV"
@@ -4294,6 +4792,7 @@
   url: "https://arxiv.org/abs/2103.03206"
   date: 2021-03-04
   authors: "Andrew Jaegle, et al."
+  venue: "ICML 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/deepmind/deepmind-research/tree/master/perceiver"
@@ -4304,6 +4803,7 @@
   url: "https://arxiv.org/abs/2103.02164"
   date: 2021-03-03
   authors: "Yinjun Wu, et al."
+  venue: "AAAI 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/thuwuyinjun/DGM2"
@@ -4312,6 +4812,7 @@
   url: "https://arxiv.org/abs/2102.06828"
   date: 2021-02-13
   authors: "Xiaoyong Jin, et al."
+  venue: "ICML 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/DMIRLAB-Group/SASA"
@@ -4320,6 +4821,7 @@
   url: "https://arxiv.org/abs/2102.00431"
   date: 2021-01-31
   authors: "Longyuan Li, et al."
+  venue: "AAAI 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/longyuanli/VSMHN"
@@ -4328,6 +4830,7 @@
   url: "https://arxiv.org/abs/2101.12578"
   date: 2021-01-28
   authors: "Fan-Keng Sun, et al."
+  venue: "NeurIPS 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/Daikon-Sun/AdjustAutocorrelation"
@@ -4336,6 +4839,7 @@
   url: "https://arxiv.org/abs/2101.12072"
   date: 2021-01-28
   authors: "Kashif Rasul, et al."
+  venue: "ICML 2021"
   links:
     - label: "Official Code - pytorch-ts"
       url: "https://github.com/zalandoresearch/pytorch-ts"
@@ -4344,6 +4848,7 @@
   url: "https://arxiv.org/abs/2101.02815"
   date: 2021-01-08
   authors: "Prathamesh Deshpande, et al."
+  venue: "WSDM 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/pratham16cse/DualTPP"
@@ -4360,6 +4865,7 @@
   url: "https://arxiv.org/abs/2101.01000"
   date: 2021-01-04
   authors: "Haitao Lin, et al."
+  venue: "AAAI 2022"
   links:
     - label: "Official Code"
       url: "https://github.com/BIRD-TAO/CLCRN"
@@ -4368,6 +4874,7 @@
   url: "https://arxiv.org/abs/2012.07436"
   date: 2020-12-14
   authors: "Haoyi Zhou, et al."
+  venue: "AAAI 2021"
   links:
     - label: "Code"
       url: "https://github.com/zhouhaoyi/Informer2020"
@@ -4376,6 +4883,7 @@
   url: "https://arxiv.org/abs/2012.00073"
   date: 2020-11-30
   authors: "João Bento, et al."
+  venue: "KDD 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/feedzai/timeshap"
@@ -4384,6 +4892,7 @@
   url: "https://arxiv.org/abs/2010.09107"
   date: 2020-10-18
   authors: "Chen Xu, et al."
+  venue: "TPAMI 2023"
   links:
     - label: "Official Code - EnbPI"
       url: "https://github.com/hamrel-cxu/EnbPI"
@@ -4392,6 +4901,7 @@
   url: "https://arxiv.org/abs/2010.02803"
   date: 2020-10-06
   authors: "George Zerveas, et al."
+  venue: "KDD 2021"
   links:
     - label: "Code"
       url: "https://github.com/gzerveas/mvts_transformer"
@@ -4400,6 +4910,7 @@
   url: "https://arxiv.org/abs/2009.05135"
   date: 2020-09-10
   authors: "Amirreza Farnoosh, et al."
+  venue: "AAAI 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/ostadabbas/DSARF"
@@ -4408,11 +4919,13 @@
   url: "https://arxiv.org/abs/2007.02500"
   date: 2020-07-06
   authors: "Guansong Pang, et al."
+  venue: "ACM Computing Surveys 2021"
 
 - title: "On Multivariate Singular Spectrum Analysis and its Variants"
   url: "https://arxiv.org/abs/2006.13448"
   date: 2020-06-24
   authors: "Anish Agarwal, et al."
+  venue: "SIGMETRICS 2022"
   links:
     - label: "Official Code - mSSA"
       url: "https://github.com/AbdullahO/mSSA"
@@ -4421,6 +4934,7 @@
   url: "https://arxiv.org/abs/2005.11650"
   date: 2020-05-24
   authors: "Zonghan Wu, et al."
+  venue: "KDD 2020"
   links:
     - label: "Official Code - MTGNN"
       url: "https://github.com/nnzhan/MTGNN"
@@ -4429,6 +4943,7 @@
   url: "https://arxiv.org/abs/2002.12478"
   date: 2020-02-27
   authors: "Qingsong Wen, et al."
+  venue: "IJCAI 2021"
 
 - title: "Deep Transformer Models for Time Series Forecasting: The Influenza Prevalence Case"
   url: "https://arxiv.org/abs/2001.08317"
@@ -4439,6 +4954,7 @@
   url: "https://arxiv.org/abs/1912.09363"
   date: 2019-12-19
   authors: "Bryan Lim, et al."
+  venue: "IJF 2021"
   links:
     - label: "Code"
       url: "https://github.com/mattsherar/Temporal_Fusion_Transform"
@@ -4447,6 +4963,7 @@
   url: "https://arxiv.org/abs/1912.05122"
   date: 2019-12-11
   authors: "Jiezhu Cheng, et al."
+  venue: "AAAI 2020"
   links:
     - label: "Official Code - MLCNN-Multivariate-Time-Series"
       url: "https://github.com/smallGum/MLCNN-Multivariate-Time-Series"
@@ -4455,11 +4972,13 @@
   url: "https://arxiv.org/abs/1911.13288"
   date: 2019-11-29
   authors: "Omer Berat Sezer, et al."
+  venue: "Applied Soft Computing 2020"
 
 - title: "DSANet: Dual Self-Attention Network for Multivariate Time Series Forecasting"
   url: "https://dl.acm.org/doi/10.1145/3357384.3358132"
   date: 2019-11-03
   authors: "Siteng Huang, et al."
+  venue: "CIKM 2019"
   links:
     - label: "Official Code"
       url: "https://github.com/bighuang624/DSANet"
@@ -4468,6 +4987,7 @@
   url: "https://dl.acm.org/doi/abs/10.1145/3357384.3358118"
   date: 2019-11-03
   authors: "Won-Seok Hwang, et al."
+  venue: "CIKM 2019"
   links:
     - label: "Official Code"
       url: "https://github.com/saurf4ng/eTaPR"
@@ -4476,6 +4996,7 @@
   url: "https://arxiv.org/abs/1910.03002"
   date: 2019-10-07
   authors: "David Salinas, et al."
+  venue: "NeurIPS 2019"
   links:
     - label: "Code"
       url: "https://github.com/awslabs/gluon-ts/tree/dev/src/gluonts/mx/model/gpvar"
@@ -4484,6 +5005,7 @@
   url: "https://arxiv.org/abs/1909.09020"
   date: 2019-09-19
   authors: "Vincent Le Guen, et al."
+  venue: "NeurIPS 2019"
   links:
     - label: "Official Code"
       url: "https://github.com/vincent-leguen/DILATE"
@@ -4492,6 +5014,7 @@
   url: "https://arxiv.org/abs/1909.04939"
   date: 2019-09-11
   authors: "Hassan Ismail Fawaz, et al."
+  venue: "DMKD 2020"
   links:
     - label: "Official Code"
       url: "https://github.com/hfawaz/InceptionTime"
@@ -4508,6 +5031,7 @@
   url: "https://arxiv.org/abs/1907.03907"
   date: 2019-07-08
   authors: "Yulia Rubanova, et al."
+  venue: "NeurIPS 2019"
   links:
     - label: "Official Code - latent_ode"
       url: "https://github.com/YuliaRubanova/latent_ode"
@@ -4516,6 +5040,7 @@
   url: "https://arxiv.org/abs/1907.00235"
   date: 2019-06-29
   authors: "Shiyang Li, et al."
+  venue: "NeurIPS 2019"
   links:
     - label: "Code"
       url: "https://github.com/mlpotter/Transformer_Time_Series"
@@ -4526,6 +5051,7 @@
   url: "https://arxiv.org/abs/1906.04397"
   date: 2019-06-11
   authors: "Yitian Chen, et al."
+  venue: "Neurocomputing 2020"
   links:
     - label: "Official Code - deepTCN"
       url: "https://github.com/oneday88/deepTCN"
@@ -4534,6 +5060,7 @@
   url: "https://arxiv.org/abs/1905.10437"
   date: 2019-05-24
   authors: "Boris N. Oreshkin, et al."
+  venue: "ICLR 2020"
   links:
     - label: "Code"
       url: "https://github.com/ElementAI/N-BEATS"
@@ -4542,6 +5069,7 @@
   url: "https://arxiv.org/abs/1905.05006"
   date: 2019-05-10
   authors: "Wenjie Hu, et al."
+  venue: "WSDM 2021"
   links:
     - label: "Official Code"
       url: "https://github.com/VachelHU/EvoNet"
@@ -4550,6 +5078,7 @@
   url: "https://arxiv.org/abs/1902.07892"
   date: 2019-02-21
   authors: "Nikolaos Passalis, et al."
+  venue: "TNNLS 2020"
   links:
     - label: "Official Code"
       url: "https://github.com/passalis/dain"
@@ -4558,6 +5087,7 @@
   url: "https://arxiv.org/abs/1901.10738"
   date: 2019-01-30
   authors: "Jean-Yves Franceschi, et al."
+  venue: "NeurIPS 2019"
   links:
     - label: "Official Code"
       url: "https://github.com/White-Link/UnsupervisedScalableRepresentationLearningTimeSeries"
@@ -4566,6 +5096,7 @@
   url: "https://www.mdpi.com/2504-4990/1/1/19"
   date: 2019-01-07
   authors: "Meike Nauta, et al."
+  venue: "Machine Learning and Knowledge Extraction 2019"
   links:
     - label: "Official Code"
       url: "https://github.com/M-Nauta/TCDF"
@@ -4574,6 +5105,7 @@
   url: "https://arxiv.org/abs/1812.01767"
   date: 2018-12-05
   authors: "Qingsong Wen, et al."
+  venue: "AAAI 2019"
   links:
     - label: "Code"
       url: "https://github.com/LeeDoYup/RobustSTL"
@@ -4582,6 +5114,7 @@
   url: "https://arxiv.org/abs/1809.04356"
   date: 2018-09-12
   authors: "Hassan Ismail Fawaz, et al."
+  venue: "DMKD 2019"
   links:
     - label: "Official Code"
       url: "https://github.com/hfawaz/dl-4-tsc"
@@ -4590,6 +5123,7 @@
   url: "https://arxiv.org/abs/1805.10572"
   date: 2018-05-27
   authors: "Wei Cao, et al."
+  venue: "NeurIPS 2018"
   links:
     - label: "Official Code"
       url: "https://github.com/caow13/BRITS"
@@ -4606,11 +5140,13 @@
   url: "https://arxiv.org/abs/1803.06917"
   date: 2018-03-19
   authors: "Justin Sirignano, et al."
+  venue: "Quantitative Finance 2019"
 
 - title: "Graph Attention Networks"
   url: "https://arxiv.org/abs/1710.10903"
   date: 2017-10-30
   authors: "Petar Veličković, et al."
+  venue: "ICLR 2018"
   links:
     - label: "Code"
       url: "https://github.com/PetarV-/GAT"
@@ -4619,6 +5155,7 @@
   url: "https://arxiv.org/abs/1706.03762"
   date: 2017-06-12
   authors: "Ashish Vaswani, et al."
+  venue: "NeurIPS 2017"
   links:
     - label: "Code"
       url: "https://github.com/huggingface/transformers"
@@ -4627,11 +5164,13 @@
   url: "https://arxiv.org/abs/1706.03458"
   date: 2017-06-12
   authors: "Xingjian Shi, et al."
+  venue: "NeurIPS 2017"
 
 - title: "DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks"
   url: "https://arxiv.org/abs/1704.04110"
   date: 2017-04-13
   authors: "David Salinas, et al."
+  venue: "IJF 2020"
   links:
     - label: "Code"
       url: "https://github.com/jdb78/pytorch-forecasting"
@@ -4640,6 +5179,7 @@
   url: "https://arxiv.org/abs/1703.07015"
   date: 2017-03-21
   authors: "Guokun Lai, et al."
+  venue: "SIGIR 2018"
   links:
     - label: "Official Code - LSTNet"
       url: "https://github.com/laiguokun/LSTNet"
