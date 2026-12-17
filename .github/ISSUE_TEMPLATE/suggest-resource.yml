@@ -1,0 +1,48 @@
+name: Suggest a resource
+description: Propose a library, dataset, benchmark, course, book, blog, tutorial, or competition.
+title: "Add resource - "
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Applications
+        - Benchmarks
+        - Blogs
+        - Competitions
+        - Courses
+        - Libraries
+        - Datasets
+        - Books
+        - Repositories
+        - Tutorials
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One-sentence description
+      description: What it is and why it is useful for time series work.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched `README.md` and the resource is not already listed.
+          required: true

@@ -1,0 +1,48 @@
+name: Suggest a paper
+description: Propose a paper to add to the list.
+title: "Add paper - "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Please search `README.md` for the title and the arXiv ID first to make sure the paper is not already listed.
+  - type: input
+    id: title
+    attributes:
+      label: Paper title
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Paper link
+      description: The arXiv abstract page if there is one, otherwise the proceedings page or DOI.
+      placeholder: https://arxiv.org/abs/0000.00000
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue
+      description: The conference or journal and year, if the paper has been accepted.
+      placeholder: ICLR 2026
+  - type: input
+    id: code
+    attributes:
+      label: Official code
+      description: Link to the official code repository, if there is one.
+      placeholder: https://github.com/owner/repo
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it belongs in the list
+      description: One or two sentences on what the paper contributes to time series forecasting or an adjacent time series task.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched `README.md` and the paper is not already listed.
+          required: true

@@ -32,6 +32,7 @@ List of research papers focus on time series forecasting and deep learning, as w
 - [Books](#Books)
 - [Repositories](#Repositories)
 - [Tutorials](#Tutorials)
+- [Contributing](#Contributing)
 
 ## Scope
 
@@ -4049,6 +4050,10 @@ This collection primarily focuses on time series forecasting. It also covers adj
 - [time-series-forecasting-with-python](https://github.com/jiwidi/time-series-forecasting-with-python)
 
   - A use-case focused tutorial for time series forecasting with python.
+
+## Contributing
+
+Suggestions and corrections are welcome. Open an issue with the "Suggest a paper" or "Suggest a resource" form, or send a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for the scope and the entry format.
 
 ## ⭐ Star History
 
