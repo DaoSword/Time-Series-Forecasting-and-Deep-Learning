@@ -72,8 +72,8 @@ This collection primarily focuses on time series forecasting. It also covers adj
 | 2026 | 40 |
 | 2025 | 133 |
 | 2024 | 185 |
-| 2023 | 138 |
-| 2022 | 73 |
+| 2023 | 139 |
+| 2022 | 72 |
 | 2021 | 45 |
 | 2020 | 10 |
 | 2019 | 17 |
@@ -608,9 +608,9 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - [[Official Code - mofe-time](https://github.com/alg-znsy-li/mofe-time)]
 
-- [Non-collective Calibrating Strategy for Time Series Forecasting](https://www.arxiv.org/abs/2506.03176)
+- [Non-collective Calibrating Strategy for Time Series Forecasting](https://arxiv.org/abs/2506.03176)
 
-  - 2 Jul 2025, Bin Wang, et al.
+  - 02 Jul 2025, Bin Wang, et al.
 
   - [[Official Code - SoP](https://github.com/hanyuki23/SoP)]
 
@@ -672,7 +672,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - [[Official Code - RTS-PnO](https://github.com/fuyuanlyu/RTS-PnO)]
 
-- [Winner-takes-all for Multivariate Probabilistic Time Series Forecasting](https://www.arxiv.org/abs/2506.05515)
+- [Winner-takes-all for Multivariate Probabilistic Time Series Forecasting](https://arxiv.org/abs/2506.05515)
 
   - 05 Jun 2025, Adrien Cortés, et al.
 
@@ -721,6 +721,12 @@ This collection primarily focuses on time series forecasting. It also covers adj
   - 27 May 2025, Xiaowen Ma, et al.
 
   - [[Official Code - TimePro](https://github.com/xwmaxwma/TimePro)]
+
+- [BLAST: Balanced Sampling Time Series Corpus for Universal Forecasting Models](https://arxiv.org/abs/2505.17871)
+
+  - 27 May 2025, Zezhi Shao, et al.
+
+  - [[Official Code - BLAST](https://github.com/GestaltCogTeam/BLAST)]
 
 - [CMoS: Rethinking Time Series Prediction Through the Lens of Chunk-wise Spatial Correlations](https://arxiv.org/abs/2505.19090)
 
@@ -847,12 +853,6 @@ This collection primarily focuses on time series forecasting. It also covers adj
   - 29 Mar 2025, Chenxi Liu, et al.
 
   - [[Official Code - TimeCMA](https://github.com/ChenxiLiu-HNU/TimeCMA)]
-
-- [BLAST: Balanced Sampling Time Series Corpus for Universal Forecasting Models](https://arxiv.org/abs/2505.17871)
-
-  - 27 May 2025, Zezhi Shao, et al.
-
-  - [[Official Code - BLAST](https://github.com/GestaltCogTeam/BLAST)]
 
 - [TSKANMixer: Kolmogorov-Arnold Networks with MLP-Mixer Model for Time Series Forecasting](https://arxiv.org/abs/2502.18410)
 
@@ -1112,6 +1112,12 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - 06 Dec 2024, Jayanie Bogahawatte, et al.
 
+- [Area2Area Forecasting: Looser Constraints, Better Predictions](https://doi.org/10.1016/j.ins.2024.121715)
+
+  - 29 Nov 2024, Yuning Wei, et al.
+
+  - [[Official Code](https://github.com/OrigamiSL/A2A)]
+
 - [Disentangled Interpretable Representation for Efficient Long-term Time Series Forecasting](https://arxiv.org/abs/2411.17257)
 
   - 26 Nov 2024, Yuang Zhao, et al.
@@ -1336,7 +1342,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - [[Official Code - VisionTS](https://github.com/keytoyze/visionts)]
 
-- [Mamba or Transformer for Time Series Forecasting? Mixture of Universals (MoU) Is All You Need](https://www.arxiv.org/abs/2408.15997)
+- [Mamba or Transformer for Time Series Forecasting? Mixture of Universals (MoU) Is All You Need](https://arxiv.org/abs/2408.15997)
 
   - 28 Aug 2024, Sijia Peng, et al.
 
@@ -1370,7 +1376,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - [[Official Code - ScalableTransformer4HighDimensionMTSF](https://github.com/xinzzzhou/scalabletransformer4highdimensionmtsf)]
 
-- [RHiOTS: A Framework for Evaluating Hierarchical Time Series Forecasting Algorithms](https://www.arxiv.org/abs/2408.03399)
+- [RHiOTS: A Framework for Evaluating Hierarchical Time Series Forecasting Algorithms](https://arxiv.org/abs/2408.03399)
 
   - 06 Aug 2024, Luis Roque, et al.
 
@@ -1393,6 +1399,10 @@ This collection primarily focuses on time series forecasting. It also covers adj
 - [A Survey of Explainable Artificial Intelligence (XAI) in Financial Time Series Forecasting](https://arxiv.org/abs/2407.15909)
 
   - 22 Jul 2024, Pierre-Daniel Arsenault, et al.
+
+- [Omni-Dimensional Frequency Learner for General Time Series Analysis](https://arxiv.org/abs/2407.10419)
+
+  - 19 Jul 2024, Xianing Chen, et al.
 
 - [Deep Functional Factor Models: Forecasting High-Dimensional Functional Time Series via Bayesian Nonparametric Factorization](https://arxiv.org/abs/2305.14543)
 
@@ -1481,10 +1491,6 @@ This collection primarily focuses on time series forecasting. It also covers adj
   - 20 Jun 2024, Yu-Neng Chuang, et al.
 
   - [[Official Code - ltsm](https://github.com/daochenzha/ltsm/)]
-
-- [Omni-Dimensional Frequency Learner for General Time Series Analysis](https://arxiv.org/abs/2407.10419)
-
-  - 19 Jul 2024, Xianing Chen, et al.
 
 - [Foundation Models for Time Series Analysis: A Tutorial and Survey](https://arxiv.org/abs/2403.14735)
 
@@ -1699,12 +1705,6 @@ This collection primarily focuses on time series forecasting. It also covers adj
   - 08 Apr 2024, Hengyu Ye, et al.
 
   - [[Official Code - ATFNet](https://github.com/yhyhyhyhyhy/atfnet)]
-
-- [OneShotSTL: One-Shot Seasonal-Trend Decomposition For Online Time Series Anomaly Detection And Forecasting](https://arxiv.org/abs/2304.01506)
-
-  - 04 Apr 2023, Xiao He, et al.
-
-  - [[Official Code - OneShotSTL](https://github.com/xiao-he/oneshotstl)]
 
 - [Is Mamba Effective for Time Series Forecasting?](https://arxiv.org/abs/2403.11144)
 
@@ -2324,7 +2324,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
 - [Look Ahead: Improving the Accuracy of Time-Series Forecasting by Previewing Future Time Features](https://dl.acm.org/doi/abs/10.1145/3539618.3592013)
 
-  - 18 July 2023, Seonmin Kim, et al.
+  - 18 Jul 2023, Seonmin Kim, et al.
 
   - [[Official Code - Look Ahead](https://github.com/sunsunmin/Look_Ahead)]
 
@@ -2596,6 +2596,12 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - [[Official Code](https://github.com/Neal-Liu-Ziyi/Concept_Drift_Handling)]
 
+- [OneShotSTL: One-Shot Seasonal-Trend Decomposition For Online Time Series Anomaly Detection And Forecasting](https://arxiv.org/abs/2304.01506)
+
+  - 04 Apr 2023, Xiao He, et al.
+
+  - [[Official Code - OneShotSTL](https://github.com/xiao-he/oneshotstl)]
+
 - [SimTS: Rethinking Contrastive Representation Learning for Time Series Forecasting](https://arxiv.org/abs/2303.18205)
 
   - 31 Mar 2023, Xiaochen Zheng, et al.
@@ -2706,6 +2712,12 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - [[Official Code - MTS-Mixers](https://github.com/plumprc/MTS-Mixers)]
 
+- [PrimeNet: Pre-Training for Irregular Multivariate Time Series](https://ojs.aaai.org/index.php/AAAI/article/view/25876)
+
+  - 07 Feb 2023, Ranak Roy Chowdhury, et al.
+
+  - [[Official Code](https://github.com/ranakroychowdhury/PrimeNet)]
+
 - [Domain Adaptation for Time Series Under Feature and Label Shifts](https://arxiv.org/abs/2302.03133)
 
   - 06 Feb 2023, Huan He, et al.
@@ -2729,12 +2741,6 @@ This collection primarily focuses on time series forecasting. It also covers adj
   - 02 Feb 2023, Jiaxiang Dong, et al.
 
   - [[Official Code - SimMTM](https://github.com/thuml/simmtm)]
-
-- PrimeNet : Pre-Training for Irregular Multivariate Time Series
-
-  - [AAAI 2023](https://aaai.org/Conferences/AAAI-23/), Ranak Roy Chowdhury, et al.
-
-  - [[Official Code](https://github.com/ranakroychowdhury/PrimeNet)]
 
 - [Learning Informative Representation for Fairness-aware Multivariate Time-series Forecasting: A Group-based Perspective](https://arxiv.org/abs/2301.11535)
 
@@ -2814,10 +2820,6 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - [[Official Code](https://github.com/duongtrung/time-series-temporal-saliency-patterns)]
 
-- Area2Area Forecasting: Looser Constraints, Better Predictions (Manuscript submitted to journal Information Sciences)
-
-  - [[Official Code](https://github.com/OrigamiSL/A2A)]
-
 - [Sequential Predictive Conformal Inference for Time Series](https://arxiv.org/abs/2212.03463)
 
   - 07 Dec 2022, Chen Xu, et al.
@@ -2854,7 +2856,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - [[Official Code](https://github.com/zero-coder/fecam)]
 
-- [MHCCL: Masked Hierarchical Cluster-wise Contrastive Learning for Multivariate Time Series](https://arxiv.org/abs/2212.01209)
+- [MHCCL: Masked Hierarchical Cluster-wise Contrastive Learning for Multivariate Time Series](https://arxiv.org/abs/2212.01141)
 
   - 02 Dec 2022, Qianwen Meng, et al.
 
@@ -2903,6 +2905,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 - [TILDE-Q: A Transformation Invariant Loss Function for Time-Series Forecasting](https://arxiv.org/abs/2210.15050)
 
   - 26 Oct 2022, Hyunwook Lee, et al.
+
 - [WaveBound: Dynamic Error Bounds for Stable Time Series Forecasting](https://arxiv.org/abs/2210.14303)
 
   - 25 Oct 2022, Youngin Cho, et al.
@@ -2926,6 +2929,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
   - 05 Oct 2022, Haixu Wu, et al.
 
   - [[Official Code](https://github.com/thuml/timesnet)]
+
 - [Retrieval Based Time Series Forecasting](https://arxiv.org/abs/2209.13525)
 
   - 27 Sep 2022, Baoyu Jing, et al.
@@ -2968,7 +2972,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - 14 Aug 2022, Zezhi Shao, et al.
 
-  - [[Official Code]](https://github.com/zezhishao/STEP)
+  - [[Official Code](https://github.com/zezhishao/STEP)]
 
 - [Spatial-Temporal Identity: A Simple yet Effective Baseline for Multivariate Time Series Forecasting](https://arxiv.org/abs/2208.05233)
 
@@ -3078,7 +3082,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - [[Official Code](https://github.com/automl/Auto-PyTorch)]
 
-- [Triformer: Triangular, Variable-Specific Attentions for Long Sequence Multivariate Time Series Forecasting--Full Version](https://arxiv.org/abs/2204.13767) [[An introduction](https://ccloud0525.github.io/en/Triformer/)]
+- [Triformer: Triangular, Variable-Specific Attentions for Long Sequence Multivariate Time Series Forecasting--Full Version](https://arxiv.org/abs/2204.13767)
 
   - 28 Apr 2022, Razvan-Gabriel Cirstea, et al.
 
@@ -3146,7 +3150,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
 - [TACTiS: Transformer-Attentional Copulas for Time Series](https://arxiv.org/abs/2202.03528)
 
-  - 7 Feb 2022, Alexandre Drouin, et al.
+  - 07 Feb 2022, Alexandre Drouin, et al.
 
   - [[Official Code - TACTiS](https://github.com/ServiceNow/tactis)]
 
