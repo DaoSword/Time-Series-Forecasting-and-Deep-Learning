@@ -1,0 +1,69 @@
+name: Link check
+
+on:
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: link-check
+  cancel-in-progress: true
+
+env:
+  ISSUE_TITLE: Broken links report
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      # 403 and 429 are accepted because publishers and arXiv return them to
+      # automated clients for pages that load fine in a browser.
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --no-progress
+            --max-concurrency 16
+            --host-concurrency 2
+            --host-request-interval 500ms
+            --max-retries 3
+            --retry-wait-time 10
+            --timeout 30
+            --accept '100..=103,200..=299,403,429'
+            README.md CONTRIBUTING.md
+          output: lychee/out.md
+          fail: false
+
+      - name: Open, update or close the report issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LYCHEE_EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+        run: |
+          number=$(gh issue list --state open --limit 200 --json number,title \
+            --jq "[.[] | select(.title == \"$ISSUE_TITLE\")][0].number // empty")
+
+          if [ "$LYCHEE_EXIT_CODE" = "0" ]; then
+            if [ -n "$number" ]; then
+              gh issue close "$number" --comment "All links pass in run $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID."
+            fi
+            exit 0
+          fi
+
+          # GitHub rejects issue bodies longer than 65536 characters.
+          head -c 60000 lychee/out.md > report.md
+          printf '\n\nFull report: %s/%s/actions/runs/%s\n' \
+            "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> report.md
+
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file report.md
+          else
+            gh issue create --title "$ISSUE_TITLE" --body-file report.md
+          fi
