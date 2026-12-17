@@ -18,9 +18,10 @@ PAPERS_HEADING = "## Papers"
 SECTION_RE = re.compile(r"^##\s+")
 YEAR_RE = re.compile(r"^###\s+((?:19|20)\d{2})\s*$")
 STAR_MARKER_RE = re.compile(r"^\s*\*\s")
-TITLE_RE = re.compile(r"^- \[.+\]\(https?://\S+\)$")
+TITLE_RE = re.compile(r"^- \[(.+)\]\((https?://\S+)\)$")
 DATE_RE = re.compile(r"^  - (\d{2}) ([A-Z][a-z]{2}) (\d{4}), \S")
 LINKS_RE = re.compile(r"^  - \[\[[^\]]+\]\(https?://\S+\)\]( \[\[[^\]]+\]\(https?://\S+\)\])*$")
+ARXIV_RE = re.compile(r"^arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$")
 
 MONTHS = {
     name: number
@@ -45,6 +46,17 @@ def parse_date(day: str, month: str, year: str) -> datetime.date | None:
         return None
 
 
+def link_key(url: str) -> str:
+    """Normalize a paper link so that variants of the same page compare equal."""
+    key = re.sub(r"^https?://(?:www\.)?", "", url.lower()).rstrip("/")
+    arxiv_match = ARXIV_RE.match(key)
+    return f"arxiv:{arxiv_match.group(1)}" if arxiv_match else key
+
+
+def title_key(title: str) -> str:
+    return " ".join(title.casefold().split())
+
+
 def check_readme(readme: str) -> list[str]:
     """Return one message per formatting problem, prefixed with its line number."""
     errors: list[str] = []
@@ -61,6 +73,8 @@ def check_readme(readme: str) -> list[str]:
     # What the next non-blank line of the current paper entry must be.
     expected: str | None = None
     title_line = 0
+    seen_links: dict[str, int] = {}
+    seen_titles: dict[str, int] = {}
 
     def close_entry() -> None:
         if expected == "date":
@@ -111,8 +125,20 @@ def check_readme(readme: str) -> list[str]:
             close_entry()
             title_line = number
             expected = "date"
-            if not TITLE_RE.match(line):
+            title_match = TITLE_RE.match(line)
+            if not title_match:
                 errors.append(f"line {number}: malformed paper title; {TITLE_HINT}")
+                continue
+            for kind, key, seen in (
+                ("title", title_key(title_match.group(1)), seen_titles),
+                ("link", link_key(title_match.group(2)), seen_links),
+            ):
+                if key in seen:
+                    errors.append(
+                        f"line {number}: paper {kind} is already listed at line {seen[key]}"
+                    )
+                else:
+                    seen[key] = number
             continue
 
         if expected == "date":

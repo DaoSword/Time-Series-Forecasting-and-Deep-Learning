@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.check_readme_format import check_readme
+from scripts.check_readme_format import check_readme, link_key
 
 
 VALID_README = """# Example
@@ -114,6 +114,28 @@ class ReadmeFormatTests(unittest.TestCase):
         )
 
         self.assert_single_error(readme, 15, "unexpected line")
+
+    def test_rejects_duplicate_paper_link(self) -> None:
+        readme = VALID_README.replace(
+            "[Paper C](https://example.com/c)", "[Paper C](http://www.example.com/a/)"
+        )
+
+        self.assert_single_error(readme, 21, "paper link is already listed at line 9")
+
+    def test_rejects_duplicate_paper_title(self) -> None:
+        readme = VALID_README.replace("[Paper C]", "[paper  a]")
+
+        self.assert_single_error(readme, 21, "paper title is already listed at line 9")
+
+    def test_link_key_ignores_arxiv_version_and_format(self) -> None:
+        self.assertEqual(
+            link_key("https://www.arxiv.org/pdf/2403.00131v2"),
+            link_key("https://arxiv.org/abs/2403.00131"),
+        )
+        self.assertNotEqual(
+            link_key("https://arxiv.org/abs/2403.00131"),
+            link_key("https://arxiv.org/abs/2403.00132"),
+        )
 
     def test_rejects_missing_blank_line_inside_entry(self) -> None:
         readme = VALID_README.replace(

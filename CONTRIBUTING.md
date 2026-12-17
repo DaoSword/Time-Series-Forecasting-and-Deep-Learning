@@ -65,4 +65,4 @@ python3 scripts/check_readme_format.py
 python3 -m unittest discover -s tests
 ```
 
-`update_paper_stats.py` regenerates the paper count table under `## Papers`. Do not edit that table by hand. `check_readme_format.py` reports any entry that does not follow the format above, with its line number. The same checks run on every pull request that changes the list.
+`update_paper_stats.py` regenerates the paper count table under `## Papers`. Do not edit that table by hand. `check_readme_format.py` reports any entry that does not follow the format above, or that repeats the title or link of a paper already in the list, with its line number. The same checks run on every pull request that changes the list.
