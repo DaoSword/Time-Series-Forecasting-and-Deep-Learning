@@ -33,6 +33,7 @@ List of research papers focus on time series forecasting and deep learning, as w
 - [Repositories](#Repositories)
 - [Tutorials](#Tutorials)
 - [Contributing](#Contributing)
+- [License](#License)
 
 ## Scope
 
@@ -3996,6 +3997,10 @@ This collection primarily focuses on time series forecasting. It also covers adj
 ## Contributing
 
 Suggestions and corrections are welcome. Open an issue with the "Suggest a paper" or "Suggest a resource" form, or send a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for the scope and the entry format.
+
+## License
+
+The list is licensed under [CC BY 4.0](LICENSE): you may share and adapt it as long as you give credit and link back to this repository. The code in `scripts/` and `tests/` is licensed under the [MIT License](LICENSE-CODE).
 
 ## ⭐ Star History
 

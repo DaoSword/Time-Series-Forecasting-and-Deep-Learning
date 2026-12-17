@@ -66,3 +66,7 @@ python3 -m unittest discover -s tests
 ```
 
 `update_paper_stats.py` regenerates the paper count table under `## Papers`. Do not edit that table by hand. `check_readme_format.py` reports any entry that does not follow the format above, or that repeats the title or link of a paper already in the list, with its line number. The same checks run on every pull request that changes the list.
+
+## License
+
+By contributing, you agree that your changes to the list are licensed under [CC BY 4.0](LICENSE) and your changes to the code under the [MIT License](LICENSE-CODE).
