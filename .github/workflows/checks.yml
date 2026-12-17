@@ -1,0 +1,46 @@
+name: Checks
+
+on:
+  pull_request:
+    paths:
+      - README.md
+      - data/**
+      - scripts/**
+      - tests/**
+      - requirements.txt
+      - .github/workflows/checks.yml
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - data/**
+      - scripts/**
+      - tests/**
+      - requirements.txt
+      - .github/workflows/checks.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Verify paper data and README
+        run: python3 scripts/build_readme.py --check
+
+      - name: Run script tests
+        run: python3 -m unittest discover -s tests -v
