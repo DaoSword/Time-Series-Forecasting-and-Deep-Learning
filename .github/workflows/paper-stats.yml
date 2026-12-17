@@ -4,16 +4,16 @@ on:
   pull_request:
     paths:
       - README.md
-      - scripts/update_paper_stats.py
-      - tests/test_update_paper_stats.py
+      - scripts/**
+      - tests/**
       - .github/workflows/paper-stats.yml
   push:
     branches:
       - main
     paths:
       - README.md
-      - scripts/update_paper_stats.py
-      - tests/test_update_paper_stats.py
+      - scripts/**
+      - tests/**
       - .github/workflows/paper-stats.yml
 
 permissions:
@@ -26,8 +26,11 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v7
 
+      - name: Verify README format
+        run: python3 scripts/check_readme_format.py
+
       - name: Verify generated paper statistics
         run: python3 scripts/update_paper_stats.py --check
 
-      - name: Run paper statistics tests
+      - name: Run script tests
         run: python3 -m unittest discover -s tests -v
