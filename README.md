@@ -1913,7 +1913,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - 06 Feb 2024, Mononito Goswami, et al.
 
-  - [[Official Code - MOMENT](https://anonymous.4open.science/r/BETT-773F/README.md)]
+  - [[Official Code - MOMENT](https://github.com/moment-timeseries-foundation-model/moment)]
 
 - [DiffsFormer: A Diffusion Transformer on Stock Factor Augmentation](https://arxiv.org/abs/2402.06656)
 
@@ -2487,8 +2487,6 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - 25 May 2023, Wei Wang, et al.
 
-  - [[Official Code - TLNets](https://github.com/anonymity111222/tlnets)]
-
 - [A Joint Time-frequency Domain Transformer for Multivariate Time Series Forecasting](https://arxiv.org/abs/2305.14649)
 
   - 24 May 2023, Yushu Chen, et al.
@@ -2667,8 +2665,6 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - 28 Feb 2023, Luoxiao Yang, et al.
 
-  - [[Official Code - machine-vision-assisted-deep-time-series-analysis-MV-DTSA-](https://github.com/ikeyang/machine-vision-assisted-deep-time-series-analysis-mv-dtsa-)]
-
 - [LightCTS: A Lightweight Framework for Correlated Time Series Forecasting](https://arxiv.org/abs/2302.11974)
 
   - 23 Feb 2023, Zhichen Lai, et al.
@@ -2830,8 +2826,6 @@ This collection primarily focuses on time series forecasting. It also covers adj
 - [A K-variate Time Series Is Worth K Words: Evolution of the Vanilla Transformer Architecture for Long-term Multivariate Time Series Forecasting](https://arxiv.org/abs/2212.02789)
 
   - 06 Dec 2022, Zanwei Zhou, et al.
-
-  - [[Official Code](https://github.com/Zanue/MTSF_TVT)]
 
 - [DSTAGNN: Dynamic Spatial-Temporal Aware Graph Neural Network for Traffic Flow Forecasting](https://proceedings.mlr.press/v162/lan22a.html)
 
@@ -3804,7 +3798,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - `MM-TSFlib` is an open-source library for multimodal time-series forecasting based on [Time-MMD](https://github.com/AdityaLab/Time-MMD/) dataset.
 
-- [NeuralForecast](https://nixtla.github.io/neuralforecast/)
+- [NeuralForecast](https://github.com/Nixtla/neuralforecast)
 
   - `NeuralForecast` is a Python library for time series forecasting with deep learning models.
 
@@ -3824,7 +3818,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - PaddlePaddle-based Time Series Modeling in Python.
 
-- [Pandas TA](https://github.com/twopirllc/pandas-ta)
+- [Pandas TA](https://pypi.org/project/pandas-ta/)
 
   - Pandas Technical Analysis (`Pandas TA`) is an easy to use library that leverages the Pandas package with more than 130 Indicators and Utility functions and more than 60 TA Lib Candlestick Patterns.
 
@@ -3900,7 +3894,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - `Skforecast` is a Python library that eases using scikit-learn regressors as single and multi-step forecasters. It also works with any regressor compatible with the scikit-learn API (LightGBM, XGBoost, CatBoost, ...).
 
-- [sktime](https://www.sktime.org/en/stable/)
+- [sktime](https://www.sktime.net/)
 
   - `sktime` is a library for time series analysis in Python. It provides a unified interface for multiple time series learning tasks.
 
