@@ -17,34 +17,46 @@ Libraries, datasets, benchmarks, courses, books, blogs, tutorials, and competiti
 ## How to contribute
 
 - **Open an issue.** Use the "Suggest a paper" or "Suggest a resource" form. This is the quickest way if you do not want to edit the list yourself.
-- **Open a pull request.** Edit `README.md` following the format below, run the checks, and describe where the entry comes from.
+- **Open a pull request.** Follow the format below, run the build, and describe where the entry comes from.
 
 Corrections to existing entries, such as a broken link, a missing code repository, or a wrong date, can be sent the same way.
 
-## Paper entry format
+## Adding a paper
 
-Papers are listed under `## Papers`, grouped by year, newest first.
+Papers live in [`data/papers.yaml`](data/papers.yaml). The Papers section of `README.md` is generated from that file, so do not edit it by hand.
 
-```markdown
-- [Paper Title](https://arxiv.org/abs/0000.00000)
+Add an entry anywhere in `data/papers.yaml`:
 
-  - 05 Mar 2026, First Author, et al.
-
-  - [[Official Code - ModelName](https://github.com/owner/repo)]
-
+```yaml
+- title: "Paper Title"
+  url: "https://arxiv.org/abs/0000.00000"
+  date: 2026-03-05
+  authors: "First Author, et al."
+  links:
+    - label: "Official Code - ModelName"
+      url: "https://github.com/owner/repo"
 ```
 
-- **Title line.** The full paper title, linked to the paper. Prefer the arXiv abstract page (`https://arxiv.org/abs/...`, without a version suffix). When there is no arXiv version, link to the proceedings page or the DOI.
-- **Date line.** `DD Mon YYYY` with a two-digit day and a three-letter English month, followed by the first author and `et al.`
+- **`title`.** The full paper title.
+- **`url`.** Prefer the arXiv abstract page (`https://arxiv.org/abs/...`, without a version suffix). When there is no arXiv version, link to the proceedings page or the DOI.
+- **`date`.** Written as `YYYY-MM-DD`.
   - For a paper on arXiv, use the date of its latest arXiv version.
   - For a paper that is only in proceedings, use the first day of the conference, or the online publication date for a journal.
-- **Links line.** Optional. Add it when there is an official code repository, and omit the line otherwise. Use `[[Official Code - Name](url)]`, and separate several links with a single space.
-- **Position.** Place the entry under the year of its date, so that dates within a year run from newest to oldest.
-- **Spacing.** Keep one blank line between the lines of an entry and between entries. Use `-` for list items and two spaces to indent.
+- **`authors`.** The first author followed by `et al.`
+- **`links`.** Optional. Add it when there is an official code repository, and leave the key out otherwise. Use the label `Official Code - Name`.
+
+Then run the build:
+
+```bash
+pip install -r requirements.txt
+python3 scripts/build_readme.py
+```
+
+The build validates every entry and reports problems with their line numbers, including a paper whose title or link is already in the list. It then sorts `data/papers.yaml` newest first, rewrites it in a fixed layout, and regenerates the paper list, the paper counts and the year links in `README.md`. Commit both files.
 
 ## Other sections
 
-Entries in the other sections are a linked name, followed by an indented one-sentence description where the section uses one:
+The other sections are edited directly in `README.md`. An entry is a linked name, followed by an indented one-sentence description where the section uses one:
 
 ```markdown
 - [Name](https://example.com)
@@ -53,19 +65,16 @@ Entries in the other sections are a linked name, followed by an indented one-sen
 
 ```
 
-Keep each of these sections in alphabetical order.
+Keep each of these sections in alphabetical order. Use `-` for list items and two spaces to indent.
 
 ## Run the checks
 
-The checks need only Python 3 and no extra packages:
-
 ```bash
-python3 scripts/update_paper_stats.py
-python3 scripts/check_readme_format.py
+python3 scripts/build_readme.py --check
 python3 -m unittest discover -s tests
 ```
 
-`update_paper_stats.py` regenerates the paper count table under `## Papers`. Do not edit that table by hand. `check_readme_format.py` reports any entry that does not follow the format above, or that repeats the title or link of a paper already in the list, with its line number. The same checks run on every pull request that changes the list.
+`--check` writes nothing and fails when `data/papers.yaml` is invalid or unsorted, when `README.md` does not match it, or when `README.md` has formatting problems such as trailing whitespace or `*` list markers. The same checks run on every pull request that changes the list.
 
 ## License
 
