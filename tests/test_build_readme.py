@@ -44,6 +44,7 @@ PAPER_C = Paper(
     "https://example.com/c",
     datetime.date(2023, 12, 31),
     "Grace Hopper, et al.",
+    venue="ICLR 2024",
 )
 PAPERS = [PAPER_A, PAPER_B, PAPER_C]
 
@@ -67,6 +68,7 @@ VALID_DATA = DATA_HEADER + """
   url: "https://example.com/c"
   date: 2023-12-31
   authors: "Grace Hopper, et al."
+  venue: "ICLR 2024"
 """
 
 README_TEMPLATE = f"""# Example
@@ -123,7 +125,7 @@ EXPECTED_README = f"""# Example
 
 ### 2023
 
-- [Paper C](https://example.com/c)
+- [Paper C](https://example.com/c) `ICLR 2024`
 
   - 31 Dec 2023, Grace Hopper, et al.
 
@@ -199,6 +201,21 @@ class LoadPapersTests(unittest.TestCase):
             VALID_DATA.replace('"Paper C"', '"Paper\\nC"'), "`title` must be a single line"
         )
 
+    def test_rejects_venue_without_year(self) -> None:
+        self.assert_data_error(
+            VALID_DATA.replace('"ICLR 2024"', '"ICLR"'), "`venue` must name the venue and its year"
+        )
+
+    def test_rejects_venue_with_backtick(self) -> None:
+        self.assert_data_error(
+            VALID_DATA.replace('"ICLR 2024"', '"`ICLR 2024`"'), "`venue` must name the venue"
+        )
+
+    def test_accepts_venue_with_text_after_year(self) -> None:
+        papers = load_papers(VALID_DATA.replace('"ICLR 2024"', '"NeurIPS 2023 Workshop"'))
+
+        self.assertEqual(papers[2].venue, "NeurIPS 2023 Workshop")
+
     def test_rejects_empty_links(self) -> None:
         data = VALID_DATA.replace(
             '  authors: "Alan Turing, et al."\n', '  authors: "Alan Turing, et al."\n  links: []\n'
@@ -240,6 +257,7 @@ class DumpPapersTests(unittest.TestCase):
                 datetime.date(2025, 1, 1),
                 "Joni-Kristian Kämäräinen",
                 (Link("Code: 'unofficial'", "https://example.com/x"),),
+                "KDD '24: Research Track 2024",
             )
         ]
 

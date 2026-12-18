@@ -32,6 +32,7 @@ Add an entry anywhere in `data/papers.yaml`:
   url: "https://arxiv.org/abs/0000.00000"
   date: 2026-03-05
   authors: "First Author, et al."
+  venue: "ICLR 2026"
   links:
     - label: "Official Code - ModelName"
       url: "https://github.com/owner/repo"
@@ -43,6 +44,7 @@ Add an entry anywhere in `data/papers.yaml`:
   - For a paper on arXiv, use the date of its latest arXiv version.
   - For a paper that is only in proceedings, use the first day of the conference, or the online publication date for a journal.
 - **`authors`.** The first author followed by `et al.`
+- **`venue`.** Optional. Where the paper was published, as the common abbreviation and the year, such as `NeurIPS 2024`, `KDD 2025` or `TMLR 2025`. For a journal, use the year of the volume. For a paper outside the main track, add the track after the year, such as `NeurIPS 2024 Workshop` or `EMNLP 2025 Findings`. Add it only when the acceptance is confirmed by the proceedings, the venue's website, or the authors' note on arXiv, and leave the key out otherwise.
 - **`links`.** Optional. Add it when there is an official code repository, and leave the key out otherwise. Use the label `Official Code - Name`.
 
 Then run the build:
