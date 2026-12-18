@@ -28,6 +28,7 @@ A curated, searchable list of deep learning papers and resources for time series
 - **Papers from 2017 to today**, newest first. Each one has its first author and date, and where they exist its publication venue and official code.
 - **A [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** that searches the papers by keyword and filters them by year, venue and code availability.
 - **A [reading path](#Start-Here)** through the papers that shaped the field, for anyone new to it.
+- **A [comparison of time series foundation models](#Foundation-Models):** architecture, size, pretraining data, inputs, forecast type and license, each checked against the paper, the model card and the license file.
 - **More than papers:** [benchmarks](#Benchmarks), [libraries](#Libraries), [datasets](#Datasets), [courses](#Courses), [books](#Books), [competitions](#Competitions) and [tutorials](#Tutorials).
 - **Open data:** the paper list is one file, [`data/papers.yaml`](data/papers.yaml), also served as [JSON](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/papers.json). Duplicates are rejected when a paper is added, and every link is checked weekly.
 
@@ -37,6 +38,7 @@ If the list helps your work, a star helps other people find it.
 
 - [Scope](#Scope)
 - [Start Here](#Start-Here)
+- [Foundation Models](#Foundation-Models)
 - [Applications](#Applications)
 - [Benchmarks](#Benchmarks)
 - [Papers](#Papers)
@@ -194,6 +196,76 @@ A short reading path through the papers that shaped deep learning for time serie
 - [Deep Time Series Models: A Comprehensive Survey and Benchmark](https://arxiv.org/abs/2407.13278) `TPAMI 2026`
 
   - Reviews deep time series models by basic module and architecture, and benchmarks them across tasks with the Time Series Library (`TSLib`).
+
+## Foundation Models
+
+Pretrained models that forecast series they were not trained on, one row for each model generation, newest first. Every value comes from the paper, the model card or the license file of the model, as of December 2026. The table describes the models and does not rank their accuracy; for that, see the leaderboards under [Benchmarks](#Benchmarks).
+
+<!-- MODELS_START -->
+<!-- Generated from data/foundation_models.yaml by scripts/build_readme.py. Do not edit this section by hand. -->
+
+| Model | Released | Architecture | Parameters | Pretraining data | Inputs | Forecast | License | Links |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Chronos-3](https://huggingface.co/amazon/chronos-3-base)<br>Amazon | Dec 2026 | Encoder-only Transformer with time and group attention | 25M to 1.5B, 5 sizes | Real and synthetic series | Multivariate, covariates | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/amazon/chronos-3-base) · [Code](https://github.com/amazon-science/chronos-forecasting) |
+| [Timestral](https://arxiv.org/abs/2610.37585)<br>Mistral AI | Oct 2026 | Transformer with time and variate attention | 5M to 209M, 4 sizes | Synthetic series, then real and synthetic series | Multivariate, covariates | Quantiles | Modified MIT | [Weights](https://huggingface.co/mistralai/Timestral-209M) · [Code](https://github.com/mistralai/timestral) |
+| [TimesFM 3.0](https://huggingface.co/google/timesfm-3.0-pytorch)<br>Google | Aug 2026 | Stacked mixing Transformer with variate attention | 331M | GIFT-Eval Pretrain, Wikipedia page views, Google Trends, synthetic series | Multivariate, covariates | Quantiles | TimesFM Non-Commercial License v1.0 | [Weights](https://huggingface.co/google/timesfm-3.0-pytorch) · [Code](https://github.com/google-research/timesfm) |
+| [TiRex-2](https://arxiv.org/abs/2607.01204)<br>NXAI | Jun 2026 | xLSTM with a group-attention variate mixer | 83M | Chronos data, synthetic series, subset of GIFT-Eval Pretrain | Multivariate, covariates | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/NX-AI/TiRex-2) · [Code](https://github.com/NX-AI/tirex-2) |
+| [Toto 2.0](https://arxiv.org/abs/2605.20119)<br>Datadog | Apr 2026 | Decoder-only Transformer alternating time and variate attention | 4M to 2.5B, 5 sizes | Up to 5.04T points: Datadog telemetry, synthetic series | Multivariate | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/Datadog/Toto-2.0-313m) · [Code](https://github.com/DataDog/toto) |
+| [Timer-S1](https://arxiv.org/abs/2603.04791)<br>Tsinghua University, ByteDance | Mar 2026 | Decoder-only Transformer with a mixture of experts and serial-token prediction | 8.3B | TimeBench, 1 trillion time points | Univariate | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/bytedance-research/Timer-S1) |
+| [PatchTST-FM](https://arxiv.org/abs/2602.06909)<br>IBM, Rensselaer Polytechnic Institute | Feb 2026 | Encoder-only Transformer on patches | 258M, 385M | Subset of GIFT-Eval Pretrain, synthetic series | Univariate | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r2) · [Code](https://github.com/ibm-granite/granite-tsfm) |
+| [TTM r3](https://huggingface.co/ibm-granite/granite-timeseries-ttm-r3)<br>IBM | Feb 2026 | Mixture of MLP-Mixer experts with a router | 1M to 35M | Subsets of GIFT-Eval Pretrain and GIFT-Eval Train, synthetic series | Univariate | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/ibm-granite/granite-timeseries-ttm-r3) · [Code](https://github.com/ibm-granite/granite-tsfm) |
+| [Chronos-2](https://arxiv.org/abs/2510.15821)<br>Amazon | Oct 2025 | Encoder-only Transformer with time and group attention | 28M, 120M | Subsets of the Chronos data and GIFT-Eval Pretrain, synthetic series | Multivariate, covariates | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/amazon/chronos-2) · [Code](https://github.com/amazon-science/chronos-forecasting) |
+| [TempoPFN](https://arxiv.org/abs/2510.25502)<br>University of Freiburg | Oct 2025 | Linear RNN (GatedDeltaProduct) | 38M | Synthetic series only | Univariate | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/AutoML-org/TempoPFN) · [Code](https://github.com/automl/TempoPFN) |
+| [Kairos](https://arxiv.org/abs/2509.25826)<br>ShanghaiTech University, Ant Group | Sep 2025 | Transformer with mixed patch sizes and a multi-patch decoder | 10M, 23M, 50M | PreSTS, over 300B time points | Univariate | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/mldi-lab/Kairos_50m) · [Code](https://github.com/foundation-model-research/Kairos) |
+| [TimesFM 2.5](https://huggingface.co/google/timesfm-2.5-200m-pytorch)<br>Google | Sep 2025 | Decoder-only Transformer on patches | 200M, plus a 30M quantile head | GIFT-Eval Pretrain, Wikimedia page views, Google Trends, synthetic series | Univariate | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/google/timesfm-2.5-200m-pytorch) · [Code](https://github.com/google-research/timesfm) |
+| [FlowState](https://arxiv.org/abs/2508.05287)<br>IBM | Aug 2025 | State space model encoder with a functional basis decoder | 9.1M, 18.5M | GIFT-Eval Pretrain, Chronos data, synthetic series | Univariate | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1) · [Code](https://github.com/ibm-granite/granite-tsfm) |
+| [Moirai 2.0](https://arxiv.org/abs/2511.11698)<br>Salesforce | Aug 2025 | Decoder-only Transformer with multi-token prediction | 11M | 36M series: GIFT-Eval Pretrain, Chronos mixup, KernelSynth, internal Salesforce data | Univariate | Quantiles | CC BY-NC 4.0 | [Weights](https://huggingface.co/Salesforce/moirai-2.0-R-small) · [Code](https://github.com/SalesforceAIResearch/uni2ts) |
+| [TiRex](https://arxiv.org/abs/2505.23719)<br>NXAI | May 2025 | xLSTM | 35M | Chronos data with TSMixup, synthetic series, subset of GIFT-Eval Pretrain | Univariate | Quantiles | NXAI Community License | [Weights](https://huggingface.co/NX-AI/TiRex) · [Code](https://github.com/NX-AI/tirex) |
+| [Toto](https://arxiv.org/abs/2505.14766)<br>Datadog | May 2025 | Decoder-only Transformer with factorized time and variate attention | 151M | 2.36T points: Datadog metrics, GIFT-Eval Pretrain, Chronos data, synthetic series | Multivariate | Distribution | Apache-2.0 | [Weights](https://huggingface.co/Datadog/Toto-Open-Base-1.0) · [Code](https://github.com/DataDog/toto) |
+| [Sundial](https://arxiv.org/abs/2502.00816)<br>Tsinghua University | Feb 2025 | Decoder-only Transformer with a flow-matching head | 128M | TimeBench, 1 trillion time points | Univariate | Samples | Apache-2.0 | [Weights](https://huggingface.co/thuml/sundial-base-128m) · [Code](https://github.com/thuml/Sundial) |
+| [TabPFN-TS](https://arxiv.org/abs/2501.02945)<br>University of Freiburg, Prior Labs | Jan 2025 | Tabular Transformer (TabPFN-v2) on time features | 11M | Synthetic tables, no time series | Univariate, covariates | Quantiles | Prior Labs License | [Weights](https://huggingface.co/Prior-Labs/TabPFN-v2-reg) · [Code](https://github.com/PriorLabs/tabpfn-time-series) |
+| [TimesFM 2.0](https://huggingface.co/google/timesfm-2.0-500m-pytorch)<br>Google | Dec 2024 | Decoder-only Transformer on patches | 500M | TimesFM 1.0 data and a subset of LOTSA | Univariate | Point | Apache-2.0 | [Weights](https://huggingface.co/google/timesfm-2.0-500m-pytorch) · [Code](https://github.com/google-research/timesfm) |
+| [Chronos-Bolt](https://huggingface.co/amazon/chronos-bolt-base)<br>Amazon | Nov 2024 | T5 encoder-decoder on patches | 9M to 205M, 4 sizes | Nearly 100B observations | Univariate | Quantiles | Apache-2.0 | [Weights](https://huggingface.co/amazon/chronos-bolt-base) · [Code](https://github.com/amazon-science/chronos-forecasting) |
+| [Moirai-MoE](https://arxiv.org/abs/2410.10469)<br>Salesforce | Oct 2024 | Decoder-only Transformer with a sparse mixture of experts | 117M, 935M | LOTSA, over 27B observations | Multivariate, covariates | Distribution | CC BY-NC 4.0 | [Weights](https://huggingface.co/Salesforce/moirai-moe-1.0-R-base) · [Code](https://github.com/SalesforceAIResearch/uni2ts) |
+| [Time-MoE](https://arxiv.org/abs/2409.16040)<br>Xiaohongshu, Princeton University, Squirrel Ai Learning, Griffith University | Sep 2024 | Decoder-only Transformer with a sparse mixture of experts | 113M, 453M | Time-300B, over 300B time points | Univariate | Point | Apache-2.0 | [Weights](https://huggingface.co/Maple728/TimeMoE-200M) · [Code](https://github.com/Time-MoE/Time-MoE) |
+| [VisionTS](https://arxiv.org/abs/2408.17253)<br>Zhejiang University, State Street, Salesforce | Aug 2024 | Masked autoencoder for images, applied to series drawn as images | 112M | ImageNet images, no time series | Univariate | Point | CC BY-NC 4.0 | [Weights](https://github.com/facebookresearch/mae) · [Code](https://github.com/Keytoyze/VisionTS) |
+| [Chronos](https://arxiv.org/abs/2403.07815)<br>Amazon | Mar 2024 | T5 encoder-decoder on quantized values | 8M to 709M, 5 sizes | Public datasets with TSMixup, KernelSynth synthetic series | Univariate | Samples | Apache-2.0 | [Weights](https://huggingface.co/amazon/chronos-t5-large) · [Code](https://github.com/amazon-science/chronos-forecasting) |
+| [Moirai](https://arxiv.org/abs/2402.02592)<br>Salesforce | Feb 2024 | Masked encoder Transformer with any-variate attention | 14M, 91M, 311M | LOTSA, over 27B observations | Multivariate, covariates | Distribution | CC BY-NC 4.0 | [Weights](https://huggingface.co/Salesforce/moirai-1.1-R-large) · [Code](https://github.com/SalesforceAIResearch/uni2ts) |
+| [MOMENT](https://arxiv.org/abs/2402.03885)<br>Carnegie Mellon University | Feb 2024 | T5 encoder trained to reconstruct masked patches | 40M, 125M, 385M | Time Series Pile: 13M series, 1.23B timestamps | Univariate | Point | MIT | [Weights](https://huggingface.co/AutonLab/MOMENT-1-large) · [Code](https://github.com/moment-timeseries-foundation-model/moment) |
+| [Timer](https://arxiv.org/abs/2402.02368)<br>Tsinghua University | Feb 2024 | Decoder-only Transformer | 84M | 260B time points | Univariate | Point | Apache-2.0 | [Weights](https://huggingface.co/thuml/timer-base-84m) · [Code](https://github.com/thuml/Large-Time-Series-Model) |
+| [TTM](https://arxiv.org/abs/2401.03955)<br>IBM | Jan 2024 | MLP-Mixer with adaptive patching | 1M to 5M | Monash and LibCity datasets, up to 1B samples | Univariate | Point | Apache-2.0 | [Weights](https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2) · [Code](https://github.com/ibm-granite/granite-tsfm) |
+| [Lag-Llama](https://arxiv.org/abs/2310.08278)<br>ServiceNow, Morgan Stanley, Mila | Oct 2023 | Decoder-only Transformer on lagged values | 2.4M | 7,965 series, 352M data windows | Univariate | Distribution | Apache-2.0 | [Weights](https://huggingface.co/time-series-foundation-models/Lag-Llama) · [Code](https://github.com/time-series-foundation-models/lag-llama) |
+| [TimeGPT-1](https://arxiv.org/abs/2310.03589)<br>Nixtla | Oct 2023 | Encoder-decoder Transformer | Not disclosed | Over 100B data points from public series | Univariate, covariates | Intervals | Proprietary | [API](https://docs.nixtla.io/) |
+| [TimesFM 1.0](https://arxiv.org/abs/2310.10688)<br>Google | Oct 2023 | Decoder-only Transformer on patches | 200M | About 100B time points: Google Trends, Wikipedia page views, synthetic series | Univariate | Point | Apache-2.0 | [Weights](https://huggingface.co/google/timesfm-1.0-200m) · [Code](https://github.com/google-research/timesfm) |
+
+Notes:
+
+- **Timestral**: The license gives no rights to a company with more than 20 million US dollars of monthly revenue. Such a company needs a commercial license. The code is Apache-2.0.
+- **TimesFM 3.0**: The code is Apache-2.0. Commercial use of the model is offered through Google Cloud.
+- **Timer-S1**: 0.75B parameters are active for a token.
+- **PatchTST-FM**: The 385M model (r2) is under OpenMDW-1.0 or Apache-2.0. The first release, `ibm-research/patchtst-fm-r1`, is under CC BY-NC-SA 4.0.
+- **TTM r3**: The first release, `ibm-research/ttm-r3`, is under CC BY-NC-SA 4.0.
+- **TiRex**: A company with more than 100 million euros of annual revenue needs a commercial license to use it in a commercial product or service.
+- **TabPFN-TS**: The license is Apache-2.0 with an attribution requirement and covers the TabPFN-v2 weights of the paper. Since version 1.3.0 the package runs newer TabPFN models by default. The weights of TabPFN-3.5, its local default, are for non-commercial use.
+- **Moirai-MoE**: A token uses 2 of the 32 experts, so 11M and 86M parameters are active.
+- **Time-MoE**: 50M and 200M parameters are active for a token, which gives the checkpoints their names.
+- **VisionTS**: The weights are the MAE checkpoint of Meta, which is CC BY-NC 4.0. The VisionTS code is MIT.
+- **MOMENT**: Forecasting needs a linear head trained on the target data.
+- **Timer**: The numbers describe the released checkpoint. The paper pretrains on up to 1B time points.
+- **TTM**: Channel mixing and exogenous variables are available after fine-tuning.
+
+<!-- MODELS_END -->
+
+How to read the table:
+
+- **Released** is the month of the first arXiv version of the paper. For a model that has no paper, or whose weights came out before the paper, it is the month the weights were published.
+- **Parameters** are the total parameters of each released size.
+- **Pretraining data** is the corpus as the paper or the model card describes it.
+- **Inputs** are what the pretrained model reads without fine-tuning. A `Univariate` model forecasts each series on its own, and a `Multivariate` model forecasts related series together. With `covariates`, the model also reads other variables that help the forecast.
+- **Forecast** is the form of the output. `Point` is one value for each step. `Intervals` is a point forecast with prediction intervals from conformal prediction. `Quantiles`, `Samples` and `Distribution` are probabilistic forecasts, given as fixed quantile levels, as sample paths or as the parameters of a distribution.
+- **License** is the license of the released weights, which can differ from the license of the code. `Proprietary` means that no weights are released. Read the license text before you use a model in a product.
+
+The table lists general-purpose forecasting models that have a paper or a model card, and that anyone can use through released weights or a public API. It is a selection and not a complete list. To add a model or correct a value, edit [`data/foundation_models.yaml`](data/foundation_models.yaml) as [CONTRIBUTING.md](CONTRIBUTING.md) describes.
 
 ## Applications
 
