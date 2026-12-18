@@ -8,6 +8,8 @@
 
 List of research papers focus on time series forecasting and deep learning, as well as other resources like competitions, datasets, courses, blogs, code, etc.
 
+**[Search the papers on the website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** by keyword, year, venue and code availability.
+
 ## Table of Contents
 
 - [Scope](#Scope)
