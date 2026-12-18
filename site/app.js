@@ -299,7 +299,6 @@
     el.reset.addEventListener("click", () => {
       Object.assign(state, { q: "", year: "", venue: "", code: false });
       update(true);
-      el.q.focus();
     });
     el.more.addEventListener("click", () => {
       shown += PAGE_SIZE;

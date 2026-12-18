@@ -345,7 +345,10 @@ main {
   transition: height 0.2s ease;
 }
 
-.year:hover:not(:disabled) .year-bar,
+.year:hover:not(:disabled) .year-bar {
+  opacity: 0.8;
+}
+
 .year[aria-pressed="true"] .year-bar {
   opacity: 1;
 }
