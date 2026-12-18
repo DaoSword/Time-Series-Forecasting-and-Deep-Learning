@@ -223,13 +223,13 @@ A short reading path through the papers that shaped deep learning for time serie
 
 <!-- PAPERS_START -->
 <!-- Generated from data/papers.yaml by scripts/build_readme.py. Do not edit this section by hand. -->
-**Paper count:** **641**
+**Paper count:** **651**
 
 | Year | Papers |
 | --- | ---: |
-| 2026 | 40 |
+| 2026 | 49 |
 | 2025 | 132 |
-| 2024 | 180 |
+| 2024 | 181 |
 | 2023 | 136 |
 | 2022 | 72 |
 | 2021 | 44 |
@@ -237,9 +237,33 @@ A short reading path through the papers that shaped deep learning for time serie
 | 2019 | 17 |
 | 2018 | 5 |
 | 2017 | 5 |
-| **Total** | **641** |
+| **Total** | **651** |
 
 ### 2026
+
+- [From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting](https://arxiv.org/abs/2501.02945) `TMLR 2026`
+
+  - 23 Nov 2026, Shi Bin Hoo, et al.
+
+  - [[Official Code - tabpfn-time-series](https://github.com/PriorLabs/tabpfn-time-series)]
+
+- [TiRex-2: Generalizing TiRex to Multivariate Data and Streaming](https://arxiv.org/abs/2607.01204) `NeurIPS 2026`
+
+  - 23 Nov 2026, Patrick Podest, et al.
+
+  - [[Official Code - tirex-2](https://github.com/NX-AI/tirex-2)]
+
+- [Revisiting the Generic Transformer: Deconstructing a Strong Baseline for Time Series Foundation Models](https://arxiv.org/abs/2602.06909)
+
+  - 06 Nov 2026, Yunshi Wen, et al.
+
+  - [[Official Code - PatchTST-FM](https://github.com/ibm-granite/granite-tsfm)]
+
+- [Timestral](https://arxiv.org/abs/2610.37585)
+
+  - 27 Oct 2026, Adrien Petralia, et al.
+
+  - [[Official Code - timestral](https://github.com/mistralai/timestral)]
 
 - [TimePrune: Budgeted Temporal Pruning for Efficient Multimodal Time Series Analysis](https://aclanthology.org/2026.emnlp-main.805/) `EMNLP 2026`
 
@@ -265,6 +289,12 @@ A short reading path through the papers that shaped deep learning for time serie
 
   - [[Official Code - ORCA](https://github.com/Fifthky/ORCA)]
 
+- [Kairos: Toward Adaptive and Parameter-Efficient Time Series Foundation Models](https://arxiv.org/abs/2509.25826) `NeurIPS 2026`
+
+  - 28 Sep 2026, Kun Feng, et al.
+
+  - [[Official Code - Kairos](https://github.com/foundation-model-research/Kairos)]
+
 - [MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters](https://arxiv.org/abs/2608.23473) `EMNLP 2026`
 
   - 03 Sep 2026, ChengAo Shen, et al.
@@ -283,11 +313,23 @@ A short reading path through the papers that shaped deep learning for time serie
 
   - [[Official Code - DualTimesField](https://github.com/WisdomTogether/DualTimesField)]
 
+- [FlowState: Sampling-Rate-Equivariant Time-Series Forecasting](https://arxiv.org/abs/2508.05287) `ICML 2026`
+
+  - 15 Jun 2026, Lars Graf, et al.
+
+  - [[Official Code - FlowState](https://github.com/ibm-granite/granite-tsfm/tree/main/tsfm_public/models/flowstate)]
+
 - [Falcon-X: A Time Series Foundation Model for Heterogeneous Multivariate Modeling](https://arxiv.org/abs/2605.27286) `NeurIPS 2026`
 
   - 09 Jun 2026, Yiding Liu, et al.
 
   - [[Official Code - Falcon-TST](https://github.com/ant-intl/Falcon-TST)]
+
+- [Toto 2.0: Time Series Forecasting Enters the Scaling Era](https://arxiv.org/abs/2605.20119)
+
+  - 04 Jun 2026, Emaad Khwaja, et al.
+
+  - [[Official Code - toto](https://github.com/DataDog/toto)]
 
 - [Position: Current Benchmarking Hinders Real Progress in Deep Learning for Time Series Forecasting](https://arxiv.org/abs/2512.22702) `ICML 2026`
 
@@ -334,6 +376,12 @@ A short reading path through the papers that shaped deep learning for time serie
   - 10 Apr 2026, Xiaohan Zhang, et al.
 
   - [[Official Code - AlphaCast](https://github.com/echo01-ai/AlphaCast)]
+
+- [Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling](https://arxiv.org/abs/2603.04791)
+
+  - 09 Apr 2026, Yong Liu, et al.
+
+  - [[Official Code - Timer-S1](https://huggingface.co/bytedance-research/Timer-S1)]
 
 - [TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness](https://arxiv.org/abs/2506.06482) `ICLR 2026`
 
@@ -422,6 +470,12 @@ A short reading path through the papers that shaped deep learning for time serie
 - [StretchTime: Adaptive Time Series Forecasting via Symplectic Attention](https://arxiv.org/abs/2602.08983) `ICML 2026`
 
   - 09 Feb 2026, Yubin Kim, et al.
+
+- [Moirai 2.0: When Less Is More for Time Series Forecasting](https://arxiv.org/abs/2511.11698)
+
+  - 03 Feb 2026, Chenghao Liu, et al.
+
+  - [[Official Code - uni2ts](https://github.com/SalesforceAIResearch/uni2ts)]
 
 - [Position: The Inevitable End of One-Architecture-Fits-All-Domains in Time Series Forecasting](https://arxiv.org/abs/2602.01736)
 
@@ -554,6 +608,12 @@ A short reading path through the papers that shaped deep learning for time serie
   - 02 Nov 2025, Xiongxiao Xu, et al.
 
   - [[Official Code - SST](https://github.com/XiongxiaoXu/SST)]
+
+- [TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning](https://arxiv.org/abs/2505.23719) `NeurIPS 2025`
+
+  - 02 Nov 2025, Andreas Auer, et al.
+
+  - [[Official Code - tirex](https://github.com/NX-AI/tirex)]
 
 - [Multi-Modal View Enhanced Large Vision Models for Long-Term Time Series Forecasting](https://arxiv.org/abs/2505.24003) `NeurIPS 2025`
 
@@ -1161,12 +1221,6 @@ A short reading path through the papers that shaped deep learning for time serie
 
   - [[Official Code - TAFAS](https://github.com/kimanki/TAFAS)]
 
-- [The Tabular Foundation Model TabPFN Outperforms Specialized Time Series Forecasting Models Based on Simple Features](https://arxiv.org/abs/2501.02945) `TMLR 2026`
-
-  - 09 Jan 2025, Shi Bin Hoo, et al.
-
-  - [[Official Code - tabpfn-time-series](https://github.com/liam-sbhoo/tabpfn-time-series)]
-
 - [Context-Alignment: Activating and Enhancing LLM Capabilities in Time Series](https://arxiv.org/abs/2501.03747) `ICLR 2025`
 
   - 07 Jan 2025, Yuxiao Hu, et al.
@@ -1740,6 +1794,12 @@ A short reading path through the papers that shaped deep learning for time serie
 - [ForecastGrapher: Redefining Multivariate Time Series Forecasting with Graph Neural Networks](https://arxiv.org/abs/2405.18036)
 
   - 28 May 2024, Wanlin Cai, et al.
+
+- [TimeGPT-1](https://arxiv.org/abs/2310.03589)
+
+  - 27 May 2024, Azul Garza, et al.
+
+  - [[Official Code - nixtla](https://github.com/Nixtla/nixtla)]
 
 - [MambaTS: Improved Selective State Space Models for Long-term Time Series Forecasting](https://arxiv.org/abs/2405.16440) `Pattern Recognition 2026`
 
