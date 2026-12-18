@@ -69,6 +69,8 @@ The other sections are edited directly in `README.md`. An entry is a linked name
 
 Keep each of these sections in alphabetical order. Use `-` for list items and two spaces to indent.
 
+The Start Here section is a hand-picked reading path, kept short on purpose. Every paper in it must also be in `data/papers.yaml`, and its title, link and venue must be the same in both places; a test checks this. To propose a change to the selection, open an issue first.
+
 ## The website
 
 The [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/) is built from the same `data/papers.yaml` and is redeployed whenever the data changes on `main`, so a paper needs no extra step to appear there. Its page, styles and script are the static files in `site/`. To preview it locally:

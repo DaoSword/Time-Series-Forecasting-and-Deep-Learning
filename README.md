@@ -1,18 +1,42 @@
+<div align="center">
+
 # Time Series Forecasting and Deep Learning
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)
-![GitHub last commit](https://img.shields.io/github/last-commit/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)
-![GitHub closed issues](https://img.shields.io/github/issues-closed/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)
-![GitHub forks](https://img.shields.io/github/forks/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)
-![GitHub Repo stars](https://img.shields.io/github/stars/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)
+A curated, searchable list of deep learning papers and resources for time series forecasting.
 
-List of research papers focus on time series forecasting and deep learning, as well as other resources like competitions, datasets, courses, blogs, code, etc.
+[![GitHub Repo stars](https://img.shields.io/github/stars/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning/forks)
+[![Papers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdaosword.github.io%2FTime-Series-Forecasting-and-Deep-Learning%2Fpapers.json&query=%24.papers.length&label=papers&color=3157d5&style=flat-square)](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)
+[![GitHub last commit](https://img.shields.io/github/last-commit/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning/commits/main)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey?style=flat-square)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
-**[Search the papers on the website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** by keyword, year, venue and code availability.
+**[Search the papers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** · [Start here](#Start-Here) · [Papers](#Papers) · [Libraries](#Libraries) · [Datasets](#Datasets) · [Contribute](#Contributing)
+
+<a href="https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/website-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/website-light.png" />
+    <img alt="The website, searching the papers for foundation model" src="assets/website-light.png" width="860" />
+  </picture>
+</a>
+
+</div>
+
+## What Is Here
+
+- **Papers from 2017 to today**, newest first. Each one has its first author and date, and where they exist its publication venue and official code.
+- **A [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** that searches the papers by keyword and filters them by year, venue and code availability.
+- **A [reading path](#Start-Here)** through the papers that shaped the field, for anyone new to it.
+- **More than papers:** [benchmarks](#Benchmarks), [libraries](#Libraries), [datasets](#Datasets), [courses](#Courses), [books](#Books), [competitions](#Competitions) and [tutorials](#Tutorials).
+- **Open data:** the paper list is one file, [`data/papers.yaml`](data/papers.yaml), also served as [JSON](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/papers.json). Duplicates are rejected when a paper is added, and every link is checked weekly.
+
+If the list helps your work, a star helps other people find it.
 
 ## Table of Contents
 
 - [Scope](#Scope)
+- [Start Here](#Start-Here)
 - [Applications](#Applications)
 - [Benchmarks](#Benchmarks)
 - [Papers](#Papers)
@@ -40,6 +64,136 @@ List of research papers focus on time series forecasting and deep learning, as w
 ## Scope
 
 This collection primarily focuses on time series forecasting. It also covers adjacent time series tasks, including anomaly detection, classification, imputation, generation, and representation learning.
+
+## Start Here
+
+A short reading path through the papers that shaped deep learning for time series forecasting, oldest first within each group. All of them are in the [paper list](#Papers) below. The selection is a judgment call, so open an issue if something important is missing.
+
+### Foundations
+
+- [DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks](https://arxiv.org/abs/1704.04110) `IJF 2020`
+
+  - `DeepAR` is an autoregressive recurrent network, trained across many related series, that outputs a full predictive distribution instead of a point forecast.
+
+- [N-BEATS: Neural basis expansion analysis for interpretable time series forecasting](https://arxiv.org/abs/1905.10437) `ICLR 2020`
+
+  - `N-BEATS` is a deep stack of fully connected blocks with backward and forward residual links. It showed that a pure deep learning model with no time-series-specific components could beat the winner of the M4 competition.
+
+- [Temporal Fusion Transformers for Interpretable Multi-horizon Time Series Forecasting](https://arxiv.org/abs/1912.09363) `IJF 2021`
+
+  - `TFT` combines recurrent layers and attention for multi-horizon forecasting with static covariates and known future inputs, and shows which variables and time steps drive a forecast.
+
+### Transformers for long-horizon forecasting
+
+- [Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting](https://arxiv.org/abs/2012.07436) `AAAI 2021`
+
+  - `Informer` makes Transformers practical for long sequences with ProbSparse attention and a decoder that predicts the whole horizon in one pass. It also introduced the ETT datasets that most later papers evaluate on.
+
+- [Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting](https://arxiv.org/abs/2106.13008) `NeurIPS 2021`
+
+  - `Autoformer` builds trend-seasonal decomposition into the network and replaces self-attention with an Auto-Correlation mechanism that connects similar sub-series.
+
+- [A Time Series is Worth 64 Words: Long-term Forecasting with Transformers](https://arxiv.org/abs/2211.14730) `ICLR 2023`
+
+  - `PatchTST` uses patches of a series as tokens and processes every channel independently with shared weights. Both ideas became standard in later models, including foundation models.
+
+- [iTransformer: Inverted Transformers Are Effective for Time Series Forecasting](https://arxiv.org/abs/2310.06625) `ICLR 2024`
+
+  - `iTransformer` inverts the usual design: the whole series of each variate becomes one token, so attention models the relations between variates and a feed-forward network models each series.
+
+### Linear, MLP and convolutional models
+
+- [Are Transformers Effective for Time Series Forecasting?](https://arxiv.org/abs/2205.13504) `AAAI 2023`
+
+  - `DLinear`, a one-layer linear model with trend-seasonal decomposition, beat the Transformer forecasters of its time on the standard long-term benchmarks and reset what counts as a baseline.
+
+- [TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis](https://arxiv.org/abs/2210.02186) `ICLR 2023`
+
+  - `TimesNet` folds a series into 2D tensors along its main periods and applies 2D convolutions, as one backbone for forecasting, imputation, classification and anomaly detection.
+
+- [Long-term Forecasting with TiDE: Time-series Dense Encoder](https://arxiv.org/abs/2304.08424) `TMLR 2023`
+
+  - `TiDE` is an MLP encoder-decoder that handles covariates and matches Transformer models on long-term forecasting at a fraction of the cost.
+
+- [TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting](https://arxiv.org/abs/2405.14616) `ICLR 2024`
+
+  - `TimeMixer` is an all-MLP model that decomposes a series at several sampling scales and mixes the seasonal and trend parts across them.
+
+### Diffusion models
+
+- [Autoregressive Denoising Diffusion Models for Multivariate Probabilistic Time Series Forecasting](https://arxiv.org/abs/2101.12072) `ICML 2021`
+
+  - `TimeGrad` is an early diffusion model for forecasting: it samples each time step from a denoising diffusion process conditioned on the state of a recurrent network.
+
+- [CSDI: Conditional Score-based Diffusion Models for Probabilistic Time Series Imputation](https://arxiv.org/abs/2107.03502) `NeurIPS 2021`
+
+  - `CSDI` is a score-based diffusion model conditioned on the observed values, built for probabilistic imputation and also usable for forecasting.
+
+### Foundation models
+
+- [Lag-Llama: Towards Foundation Models for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2310.08278)
+
+  - `Lag-Llama` is a decoder-only Transformer that uses lagged values as covariates and is pretrained on a large corpus of series for zero-shot probabilistic forecasting.
+
+- [A decoder-only foundation model for time-series forecasting](https://arxiv.org/abs/2310.10688) `ICML 2024`
+
+  - `TimesFM` is a patched decoder-only model from Google, pretrained on real and synthetic series, whose zero-shot forecasts come close to models trained on each dataset.
+
+- [Unified Training of Universal Time Series Forecasting Transformers](https://arxiv.org/abs/2402.02592) `ICML 2024`
+
+  - `Moirai` is a masked encoder that handles any number of variates and any frequency in one model, trained on the LOTSA archive released with it.
+
+- [MOMENT: A Family of Open Time-series Foundation Models](https://arxiv.org/abs/2402.03885) `ICML 2024`
+
+  - `MOMENT` is a family of open pretrained models for forecasting, classification, anomaly detection and imputation, released with the Time Series Pile of public data they are trained on.
+
+- [Chronos: Learning the Language of Time Series](https://arxiv.org/abs/2403.07815) `TMLR 2024`
+
+  - `Chronos` turns values into tokens by scaling and quantization and trains T5 language model architectures on them, with synthetic series added to the training data.
+
+- [Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts](https://arxiv.org/abs/2409.16040) `ICLR 2025`
+
+  - `Time-MoE` is a decoder-only family with a sparse mixture of experts, pretrained on Time-300B, a corpus of more than 300 billion time points.
+
+- [Chronos-2: From Univariate to Universal Forecasting](https://arxiv.org/abs/2510.15821)
+
+  - `Chronos-2` extends Chronos from univariate series to multivariate series and covariates, which it handles zero-shot through in-context learning.
+
+### Language models for forecasting
+
+- [One Fits All:Power General Time Series Analysis by Pretrained LM](https://arxiv.org/abs/2302.11939) `NeurIPS 2023`
+
+  - `GPT4TS` keeps the self-attention and feed-forward layers of a pretrained GPT-2 frozen and fine-tunes the rest, as one backbone for the main time series tasks.
+
+- [Time-LLM: Time Series Forecasting by Reprogramming Large Language Models](https://arxiv.org/abs/2310.01728) `ICLR 2024`
+
+  - `Time-LLM` reprograms patches of a series into text prototypes and adds a prompt prefix, so that a frozen language model produces the forecast.
+
+- [Large Language Models Are Zero-Shot Time Series Forecasters](https://arxiv.org/abs/2310.07820) `NeurIPS 2023`
+
+  - `LLMTime` encodes numbers as strings of digits, so that GPT-3 and LLaMA-2 forecast zero-shot by continuing the text.
+
+- [Are Language Models Actually Useful for Time Series Forecasting?](https://arxiv.org/abs/2406.16964) `NeurIPS 2024`
+
+  - An ablation study of forecasters built on language models: removing the language model, or replacing it with a basic attention layer, does not hurt the results and often improves them.
+
+### Surveys and benchmarks
+
+- [Transformers in Time Series: A Survey](https://arxiv.org/abs/2202.07125) `IJCAI 2023`
+
+  - Reviews Transformer variants for time series, by how they change the network and by the task they are applied to.
+
+- [Foundation Models for Time Series Analysis: A Tutorial and Survey](https://arxiv.org/abs/2403.14735) `KDD 2024`
+
+  - Organizes foundation models for time series by architecture, pre-training, adaptation and data modality.
+
+- [TFB: Towards Comprehensive and Fair Benchmarking of Time Series Forecasting Methods](https://arxiv.org/abs/2403.20150) `VLDB 2024`
+
+  - `TFB` compares statistical, machine learning and deep learning methods on univariate and multivariate datasets in one pipeline built to avoid common evaluation pitfalls.
+
+- [Deep Time Series Models: A Comprehensive Survey and Benchmark](https://arxiv.org/abs/2407.13278) `TPAMI 2026`
+
+  - Reviews deep time series models by basic module and architecture, and benchmarks them across tasks with the Time Series Library (`TSLib`).
 
 ## Applications
 
