@@ -82,16 +82,14 @@ MODEL_REQUIRED_KEYS = (
 MODEL_OPTIONAL_KEYS = ("note", "links")
 MODEL_INPUTS = ("Univariate", "Univariate, covariates", "Multivariate", "Multivariate, covariates")
 MODEL_OUTPUTS = ("Point", "Intervals", "Quantiles", "Samples", "Distribution")
+# Nine columns do not fit the width of a README on GitHub, so related values share a cell.
 MODEL_COLUMNS = (
     "Model",
-    "Released",
     "Architecture",
     "Parameters",
     "Pretraining data",
-    "Inputs",
-    "Forecast",
-    "License",
-    "Links",
+    "Inputs and forecast",
+    "License and links",
 )
 
 URL_RE = re.compile(r"^https?://\S+$")
@@ -523,18 +521,17 @@ def render_models(models: Sequence[Model]) -> str:
         "|" + " --- |" * len(MODEL_COLUMNS),
     ]
     for model in models:
+        links = " · ".join(f"[{link.label}]({link.url})" for link in model.links)
         cells = (
-            f"[{model.name}]({model.url})<br>{model.organization}",
-            format_month(model.released),
+            f"[{model.name}]({model.url})<br>{model.organization}"
+            f"<br>{format_month(model.released)}",
             model.architecture,
             model.parameters,
             model.data,
-            model.inputs,
-            model.output,
-            model.license,
-            " · ".join(f"[{link.label}]({link.url})" for link in model.links),
+            f"{model.inputs}<br>{model.output}",
+            f"{model.license}<br>{links}" if links else model.license,
         )
-        lines.append(("| " + " | ".join(cells)).rstrip() + " |")
+        lines.append("| " + " | ".join(cells) + " |")
 
     notes = [f"- **{model.name}**: {model.note}" for model in models if model.note]
     if notes:

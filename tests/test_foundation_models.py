@@ -118,11 +118,11 @@ VALID_MODELS = MODELS_HEADER + """
 EXPECTED_BLOCK = f"""{MODELS_START}
 <!-- Generated from data/foundation_models.yaml by scripts/build_readme.py. Do not edit this section by hand. -->
 
-| Model | Released | Architecture | Parameters | Pretraining data | Inputs | Forecast | License | Links |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Model New](https://arxiv.org/abs/2603.00001)<br>Lab A, Lab B | Mar 2026 | Decoder-only Transformer | 10M, 100M | 1B time points | Multivariate, covariates | Quantiles | Apache-2.0 | [Weights](https://example.com/weights) · [Code](https://example.com/code) |
-| [API Model](https://example.com/api-model)<br>Company | Nov 2024 | Not disclosed | Not disclosed | Public series | Univariate | Point | Proprietary | |
-| [Older Model](https://example.com/older-model)<br>Lab C | Nov 2024 | MLP | 1M | Synthetic series only | Univariate | Samples | MIT | [Weights](https://example.com/older-weights) |
+| Model | Architecture | Parameters | Pretraining data | Inputs and forecast | License and links |
+| --- | --- | --- | --- | --- | --- |
+| [Model New](https://arxiv.org/abs/2603.00001)<br>Lab A, Lab B<br>Mar 2026 | Decoder-only Transformer | 10M, 100M | 1B time points | Multivariate, covariates<br>Quantiles | Apache-2.0<br>[Weights](https://example.com/weights) · [Code](https://example.com/code) |
+| [API Model](https://example.com/api-model)<br>Company<br>Nov 2024 | Not disclosed | Not disclosed | Public series | Univariate<br>Point | Proprietary |
+| [Older Model](https://example.com/older-model)<br>Lab C<br>Nov 2024 | MLP | 1M | Synthetic series only | Univariate<br>Samples | MIT<br>[Weights](https://example.com/older-weights) |
 
 Notes:
 
