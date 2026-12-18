@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Time Series Forecasting and Deep Learning: searchable paper list</title>
+  <meta name="description" content="Search a curated list of research papers on time series forecasting with deep learning. Filter by keyword, year, venue and code availability.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Time Series Forecasting and Deep Learning">
+  <meta property="og:description" content="Search a curated list of research papers on time series forecasting with deep learning. Filter by keyword, year, venue and code availability.">
+  <meta property="og:url" content="https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/">
+  <link rel="canonical" href="https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Curated paper list</p>
+      <h1>Time Series Forecasting and Deep Learning</h1>
+      <p class="lead">Research papers on time series forecasting with deep learning, and on adjacent tasks such as anomaly detection, imputation and representation learning. Search them by keyword, year and venue.</p>
+      <ul class="stats" id="stats" hidden>
+        <li><strong id="stat-papers"></strong> papers</li>
+        <li><strong id="stat-venues"></strong> with a venue</li>
+        <li><strong id="stat-code"></strong> with code</li>
+        <li><strong id="stat-years"></strong></li>
+      </ul>
+      <p class="actions">
+        <a class="button primary" href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
+          Star on GitHub
+        </a>
+        <a class="button" href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning/blob/main/CONTRIBUTING.md">Add a paper</a>
+        <a class="button" href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning#table-of-contents">Libraries, datasets and more</a>
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form class="filters" id="filters" role="search">
+      <label class="search">
+        <span class="visually-hidden">Search papers</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.68 11.74a6 6 0 1 1 1.06-1.06l3.04 3.04a.75.75 0 1 1-1.06 1.06l-3.04-3.04ZM11.5 7a4.5 4.5 0 1 0-9 0 4.5 4.5 0 0 0 9 0Z"/></svg>
+        <input type="search" id="q" placeholder="Search titles, authors and venues" autocomplete="off" spellcheck="false">
+        <kbd title="Press / to search">/</kbd>
+      </label>
+      <label class="field">
+        <span>Venue</span>
+        <select id="venue">
+          <option value="">All venues</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Sort</span>
+        <select id="sort">
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+          <option value="title">Title A to Z</option>
+        </select>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="code">
+        <span>With code</span>
+      </label>
+    </form>
+
+    <div class="years" id="years" role="group" aria-label="Filter by year"></div>
+
+    <div class="summary">
+      <p class="count" id="count" role="status">Loading papers…</p>
+      <button type="button" class="link-button" id="reset" hidden>Clear filters</button>
+    </div>
+
+    <ol class="papers" id="papers"></ol>
+
+    <p class="more-row">
+      <button type="button" class="button" id="more" hidden>Show more</button>
+    </p>
+
+    <noscript>
+      <p class="notice">This page needs JavaScript to search the papers. The full list is in the <a href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning#papers">README on GitHub</a>.</p>
+    </noscript>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        Maintained on <a href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning">GitHub</a>.
+        The list is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        and is available as <a href="papers.json">JSON</a>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
