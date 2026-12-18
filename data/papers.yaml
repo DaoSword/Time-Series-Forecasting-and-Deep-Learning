@@ -5,6 +5,40 @@
 # newest first, rewrites this file in a fixed layout and regenerates README.md.
 # Comments other than this header are not kept. See CONTRIBUTING.md.
 
+- title: "From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting"
+  url: "https://arxiv.org/abs/2501.02945"
+  date: 2026-11-23
+  authors: "Shi Bin Hoo, et al."
+  venue: "TMLR 2026"
+  links:
+    - label: "Official Code - tabpfn-time-series"
+      url: "https://github.com/PriorLabs/tabpfn-time-series"
+
+- title: "TiRex-2: Generalizing TiRex to Multivariate Data and Streaming"
+  url: "https://arxiv.org/abs/2607.01204"
+  date: 2026-11-23
+  authors: "Patrick Podest, et al."
+  venue: "NeurIPS 2026"
+  links:
+    - label: "Official Code - tirex-2"
+      url: "https://github.com/NX-AI/tirex-2"
+
+- title: "Revisiting the Generic Transformer: Deconstructing a Strong Baseline for Time Series Foundation Models"
+  url: "https://arxiv.org/abs/2602.06909"
+  date: 2026-11-06
+  authors: "Yunshi Wen, et al."
+  links:
+    - label: "Official Code - PatchTST-FM"
+      url: "https://github.com/ibm-granite/granite-tsfm"
+
+- title: "Timestral"
+  url: "https://arxiv.org/abs/2610.37585"
+  date: 2026-10-27
+  authors: "Adrien Petralia, et al."
+  links:
+    - label: "Official Code - timestral"
+      url: "https://github.com/mistralai/timestral"
+
 - title: "TimePrune: Budgeted Temporal Pruning for Efficient Multimodal Time Series Analysis"
   url: "https://aclanthology.org/2026.emnlp-main.805/"
   date: 2026-10-24
@@ -41,6 +75,15 @@
     - label: "Official Code - ORCA"
       url: "https://github.com/Fifthky/ORCA"
 
+- title: "Kairos: Toward Adaptive and Parameter-Efficient Time Series Foundation Models"
+  url: "https://arxiv.org/abs/2509.25826"
+  date: 2026-09-28
+  authors: "Kun Feng, et al."
+  venue: "NeurIPS 2026"
+  links:
+    - label: "Official Code - Kairos"
+      url: "https://github.com/foundation-model-research/Kairos"
+
 - title: "MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters"
   url: "https://arxiv.org/abs/2608.23473"
   date: 2026-09-03
@@ -68,6 +111,15 @@
     - label: "Official Code - DualTimesField"
       url: "https://github.com/WisdomTogether/DualTimesField"
 
+- title: "FlowState: Sampling-Rate-Equivariant Time-Series Forecasting"
+  url: "https://arxiv.org/abs/2508.05287"
+  date: 2026-06-15
+  authors: "Lars Graf, et al."
+  venue: "ICML 2026"
+  links:
+    - label: "Official Code - FlowState"
+      url: "https://github.com/ibm-granite/granite-tsfm/tree/main/tsfm_public/models/flowstate"
+
 - title: "Falcon-X: A Time Series Foundation Model for Heterogeneous Multivariate Modeling"
   url: "https://arxiv.org/abs/2605.27286"
   date: 2026-06-09
@@ -76,6 +128,14 @@
   links:
     - label: "Official Code - Falcon-TST"
       url: "https://github.com/ant-intl/Falcon-TST"
+
+- title: "Toto 2.0: Time Series Forecasting Enters the Scaling Era"
+  url: "https://arxiv.org/abs/2605.20119"
+  date: 2026-06-04
+  authors: "Emaad Khwaja, et al."
+  links:
+    - label: "Official Code - toto"
+      url: "https://github.com/DataDog/toto"
 
 - title: "Position: Current Benchmarking Hinders Real Progress in Deep Learning for Time Series Forecasting"
   url: "https://arxiv.org/abs/2512.22702"
@@ -145,6 +205,14 @@
   links:
     - label: "Official Code - AlphaCast"
       url: "https://github.com/echo01-ai/AlphaCast"
+
+- title: "Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling"
+  url: "https://arxiv.org/abs/2603.04791"
+  date: 2026-04-09
+  authors: "Yong Liu, et al."
+  links:
+    - label: "Official Code - Timer-S1"
+      url: "https://huggingface.co/bytedance-research/Timer-S1"
 
 - title: "TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness"
   url: "https://arxiv.org/abs/2506.06482"
@@ -275,6 +343,14 @@
   date: 2026-02-09
   authors: "Yubin Kim, et al."
   venue: "ICML 2026"
+
+- title: "Moirai 2.0: When Less Is More for Time Series Forecasting"
+  url: "https://arxiv.org/abs/2511.11698"
+  date: 2026-02-03
+  authors: "Chenghao Liu, et al."
+  links:
+    - label: "Official Code - uni2ts"
+      url: "https://github.com/SalesforceAIResearch/uni2ts"
 
 - title: "Position: The Inevitable End of One-Architecture-Fits-All-Domains in Time Series Forecasting"
   url: "https://arxiv.org/abs/2602.01736"
@@ -465,6 +541,15 @@
   links:
     - label: "Official Code - SST"
       url: "https://github.com/XiongxiaoXu/SST"
+
+- title: "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning"
+  url: "https://arxiv.org/abs/2505.23719"
+  date: 2025-11-02
+  authors: "Andreas Auer, et al."
+  venue: "NeurIPS 2025"
+  links:
+    - label: "Official Code - tirex"
+      url: "https://github.com/NX-AI/tirex"
 
 - title: "Multi-Modal View Enhanced Large Vision Models for Long-Term Time Series Forecasting"
   url: "https://arxiv.org/abs/2505.24003"
@@ -1354,15 +1439,6 @@
     - label: "Official Code - TAFAS"
       url: "https://github.com/kimanki/TAFAS"
 
-- title: "The Tabular Foundation Model TabPFN Outperforms Specialized Time Series Forecasting Models Based on Simple Features"
-  url: "https://arxiv.org/abs/2501.02945"
-  date: 2025-01-09
-  authors: "Shi Bin Hoo, et al."
-  venue: "TMLR 2026"
-  links:
-    - label: "Official Code - tabpfn-time-series"
-      url: "https://github.com/liam-sbhoo/tabpfn-time-series"
-
 - title: "Context-Alignment: Activating and Enhancing LLM Capabilities in Time Series"
   url: "https://arxiv.org/abs/2501.03747"
   date: 2025-01-07
@@ -2200,6 +2276,14 @@
   url: "https://arxiv.org/abs/2405.18036"
   date: 2024-05-28
   authors: "Wanlin Cai, et al."
+
+- title: "TimeGPT-1"
+  url: "https://arxiv.org/abs/2310.03589"
+  date: 2024-05-27
+  authors: "Azul Garza, et al."
+  links:
+    - label: "Official Code - nixtla"
+      url: "https://github.com/Nixtla/nixtla"
 
 - title: "MambaTS: Improved Selective State Space Models for Long-term Time Series Forecasting"
   url: "https://arxiv.org/abs/2405.16440"

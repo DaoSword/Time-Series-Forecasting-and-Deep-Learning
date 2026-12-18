@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Build README.md from data/papers.yaml.
+"""Build README.md from the data files.
 
-Validates the paper data, rewrites it in canonical form (newest first, one
-fixed layout) and regenerates the Papers section of README.md. With --check
-nothing is written, and the exit status says whether everything is up to date.
+Validates data/papers.yaml and data/foundation_models.yaml, rewrites each in
+canonical form (newest first, one fixed layout) and regenerates the Papers
+section and the foundation model table of README.md. With --check nothing is
+written, and the exit status says whether everything is up to date.
 """
 
 from __future__ import annotations
@@ -23,6 +24,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATA = ROOT / "data" / "papers.yaml"
+DEFAULT_MODELS = ROOT / "data" / "foundation_models.yaml"
 DEFAULT_README = ROOT / "README.md"
 
 BUILD_COMMAND = "python3 scripts/build_readme.py"
@@ -36,10 +38,25 @@ DATA_HEADER = f"""\
 # Comments other than this header are not kept. See CONTRIBUTING.md.
 """
 
+MODELS_HEADER = f"""\
+# Time series foundation models compared in README.md.
+#
+# To add a model or correct a value, edit this file and run
+# `{BUILD_COMMAND}`. The script validates the entries, sorts them
+# newest first, rewrites this file in a fixed layout and regenerates README.md.
+# Comments other than this header are not kept. See CONTRIBUTING.md.
+"""
+
 PAPERS_START = "<!-- PAPERS_START -->"
 PAPERS_END = "<!-- PAPERS_END -->"
 GENERATED_NOTE = (
     "<!-- Generated from data/papers.yaml by scripts/build_readme.py. "
+    "Do not edit this section by hand. -->"
+)
+MODELS_START = "<!-- MODELS_START -->"
+MODELS_END = "<!-- MODELS_END -->"
+MODELS_NOTE = (
+    "<!-- Generated from data/foundation_models.yaml by scripts/build_readme.py. "
     "Do not edit this section by hand. -->"
 )
 TOC_PAPERS_LINE = "- [Papers](#Papers)"
@@ -49,8 +66,35 @@ REQUIRED_KEYS = ("title", "url", "date", "authors")
 OPTIONAL_KEYS = ("venue", "links")
 LINK_KEYS = ("label", "url")
 
+MODEL_CELL_KEYS = ("organization", "architecture", "parameters", "data", "license")
+MODEL_REQUIRED_KEYS = (
+    "name",
+    "organization",
+    "released",
+    "url",
+    "architecture",
+    "parameters",
+    "data",
+    "inputs",
+    "output",
+    "license",
+)
+MODEL_OPTIONAL_KEYS = ("note", "links")
+MODEL_INPUTS = ("Univariate", "Univariate, covariates", "Multivariate", "Multivariate, covariates")
+MODEL_OUTPUTS = ("Point", "Intervals", "Quantiles", "Samples", "Distribution")
+# Nine columns do not fit the width of a README on GitHub, so related values share a cell.
+MODEL_COLUMNS = (
+    "Model",
+    "Architecture",
+    "Parameters",
+    "Pretraining data",
+    "Inputs and forecast",
+    "License and links",
+)
+
 URL_RE = re.compile(r"^https?://\S+$")
 VENUE_YEAR_RE = re.compile(r"(?<!\d)(?:19|20)\d{2}(?!\d)")
+RELEASED_RE = re.compile(r"^((?:19|20)\d{2})-(0[1-9]|1[0-2])$")
 ARXIV_RE = re.compile(r"^arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$")
 STAR_MARKER_RE = re.compile(r"^\s*\*\s")
 
@@ -73,8 +117,24 @@ class Paper:
     venue: str | None = None
 
 
+@dataclass(frozen=True)
+class Model:
+    name: str
+    organization: str
+    released: str
+    url: str
+    architecture: str
+    parameters: str
+    data: str
+    inputs: str
+    output: str
+    license: str
+    links: tuple[Link, ...] = ()
+    note: str | None = None
+
+
 class DataError(Exception):
-    """The paper data is invalid. Carries one message per problem."""
+    """A data file is invalid. Carries one message per problem."""
 
     def __init__(self, messages: Sequence[str]) -> None:
         super().__init__("; ".join(messages))
@@ -215,16 +275,71 @@ def _parse_paper(node: yaml.Node, value: object, errors: list[str]) -> Paper | N
     return Paper(value["title"], value["url"], date, value["authors"], links, value.get("venue"))
 
 
-def load_papers(text: str) -> list[Paper]:
-    """Parse and validate the paper data. Raises DataError listing every problem."""
-    errors: list[str] = []
-    parsed: list[tuple[int, Paper | None]] = []
+def _parse_model(node: yaml.Node, value: object, errors: list[str]) -> Model | None:
+    line = node.start_mark.line + 1
+    if not isinstance(node, yaml.MappingNode):
+        errors.append(
+            f"line {line}: each model must be a mapping with {', '.join(MODEL_REQUIRED_KEYS)}"
+        )
+        return None
+    if not _check_keys(node, MODEL_REQUIRED_KEYS, MODEL_OPTIONAL_KEYS, "model", errors):
+        return None
+
+    valid = _check_text(value["name"], "name", line, errors)
+    if valid and any(character in value["name"] for character in "[]|"):
+        errors.append(f"line {line}: `name` must not contain `[`, `]` or `|`")
+        valid = False
+    for key in MODEL_CELL_KEYS:
+        cell_ok = _check_text(value[key], key, line, errors)
+        if cell_ok and "|" in value[key]:
+            errors.append(f"line {line}: `{key}` must not contain `|`")
+            cell_ok = False
+        valid = valid and cell_ok
+    valid = _check_url(value["url"], "url", line, errors) and valid
+
+    if not isinstance(value["released"], str) or not RELEASED_RE.match(value["released"]):
+        errors.append(f'line {line}: `released` must be a month written as "YYYY-MM"')
+        valid = False
+    for key, allowed in (("inputs", MODEL_INPUTS), ("output", MODEL_OUTPUTS)):
+        if value[key] not in allowed:
+            choices = ", ".join(f"`{choice}`" for choice in allowed)
+            errors.append(f"line {line}: `{key}` must be one of {choices}")
+            valid = False
+    if "note" in value and not _check_text(value["note"], "note", line, errors):
+        valid = False
+
+    links: tuple[Link, ...] | None = ()
+    if "links" in value:
+        links_node = next(v for k, v in node.value if k.value == "links")
+        links = _parse_links(links_node, value["links"], errors)
+
+    if not valid or links is None:
+        return None
+    return Model(
+        value["name"],
+        value["organization"],
+        value["released"],
+        value["url"],
+        value["architecture"],
+        value["parameters"],
+        value["data"],
+        value["inputs"],
+        value["output"],
+        value["license"],
+        links,
+        value.get("note"),
+    )
+
+
+def _parse_entries(text: str, plural: str, parse, errors: list[str]) -> list[tuple[int, object]]:
+    """Parse a data file that holds one list. Returns each entry with its line number."""
+    parsed = []
 
     loader = yaml.SafeLoader(text)
     try:
         root = loader.get_single_node()
         if not isinstance(root, yaml.SequenceNode):
-            raise DataError(["the file must contain a list of papers"])
+            raise DataError([f"the file must contain a list of {plural}"])
         for node in root.value:
             line = node.start_mark.line + 1
             try:
@@ -233,11 +348,18 @@ def load_papers(text: str) -> list[Paper]:
                 # PyYAML raises ValueError for impossible dates such as 2026-02-31.
                 errors.append(f"line {line}: invalid value: {error}")
                 continue
-            parsed.append((line, _parse_paper(node, value, errors)))
+            parsed.append((line, parse(node, value, errors)))
     except yaml.YAMLError as error:
         raise DataError([f"invalid YAML: {' '.join(str(error).split())}"]) from error
     finally:
         loader.dispose()
+    return parsed
+
+
+def load_papers(text: str) -> list[Paper]:
+    """Parse and validate the paper data. Raises DataError listing every problem."""
+    errors: list[str] = []
+    parsed = _parse_entries(text, "papers", _parse_paper, errors)
 
     seen_titles: dict[str, int] = {}
     seen_links: dict[str, int] = {}
@@ -259,6 +381,29 @@ def load_papers(text: str) -> list[Paper]:
     if errors:
         raise DataError(errors)
     return [paper for _, paper in parsed if paper is not None]
+
+
+def load_models(text: str) -> list[Model]:
+    """Parse and validate the foundation model data. Raises DataError listing every problem."""
+    errors: list[str] = []
+    parsed = _parse_entries(text, "models", _parse_model, errors)
+
+    seen_names: dict[str, int] = {}
+    for line, model in parsed:
+        if model is None:
+            continue
+        key = title_key(model.name)
+        if key in seen_names:
+            errors.append(
+                f"line {line}: `name` repeats the model at line {seen_names[key]}; "
+                "each model is listed once"
+            )
+        else:
+            seen_names[key] = line
+
+    if errors:
+        raise DataError(errors)
+    return [model for _, model in parsed if model is not None]
 
 
 def sort_papers(papers: Sequence[Paper]) -> list[Paper]:
@@ -290,6 +435,31 @@ def dump_papers(papers: Sequence[Paper]) -> str:
                 lines.append(f"      url: {_quote(link.url)}")
         blocks.append("\n".join(lines))
     return DATA_HEADER + "\n" + "\n\n".join(blocks) + "\n"
+
+
+def sort_models(models: Sequence[Model]) -> list[Model]:
+    """Order models newest first, and by name within a month."""
+    by_name = sorted(models, key=lambda model: model.name.casefold())
+    return sorted(by_name, key=lambda model: model.released, reverse=True)
+
+
+def dump_models(models: Sequence[Model]) -> str:
+    """Serialize models in the canonical layout of data/foundation_models.yaml."""
+    blocks = []
+    for model in models:
+        lines = [f"- name: {_quote(model.name)}"]
+        lines.extend(
+            f"  {key}: {_quote(getattr(model, key))}" for key in MODEL_REQUIRED_KEYS[1:]
+        )
+        if model.note:
+            lines.append(f"  note: {_quote(model.note)}")
+        if model.links:
+            lines.append("  links:")
+            for link in model.links:
+                lines.append(f"    - label: {_quote(link.label)}")
+                lines.append(f"      url: {_quote(link.url)}")
+        blocks.append("\n".join(lines))
+    return MODELS_HEADER + "\n" + "\n\n".join(blocks) + "\n"
 
 
 def papers_by_year(papers: Sequence[Paper]) -> dict[int, list[Paper]]:
@@ -334,15 +504,61 @@ def render_papers(papers: Sequence[Paper]) -> str:
     return "\n".join(lines)
 
 
+def format_month(released: str) -> str:
+    year, month = RELEASED_RE.match(released).groups()
+    return f"{MONTHS[int(month) - 1]} {year}"
+
+
+def render_models(models: Sequence[Model]) -> str:
+    """Render the generated foundation model table, including its markers."""
+    models = sort_models(models)
+
+    lines = [
+        MODELS_START,
+        MODELS_NOTE,
+        "",
+        "| " + " | ".join(MODEL_COLUMNS) + " |",
+        "|" + " --- |" * len(MODEL_COLUMNS),
+    ]
+    for model in models:
+        links = " · ".join(f"[{link.label}]({link.url})" for link in model.links)
+        cells = (
+            f"[{model.name}]({model.url})<br>{model.organization}"
+            f"<br>{format_month(model.released)}",
+            model.architecture,
+            model.parameters,
+            model.data,
+            f"{model.inputs}<br>{model.output}",
+            f"{model.license}<br>{links}" if links else model.license,
+        )
+        lines.append("| " + " | ".join(cells) + " |")
+
+    notes = [f"- **{model.name}**: {model.note}" for model in models if model.note]
+    if notes:
+        lines.extend(("", "Notes:", "", *notes))
+
+    lines.extend(("", MODELS_END))
+    return "\n".join(lines)
+
+
+def _replace_block(readme: str, start_marker: str, end_marker: str, block: str) -> str:
+    if readme.count(start_marker) != 1 or readme.count(end_marker) != 1:
+        raise ValueError(f"README must contain exactly one {start_marker} ... {end_marker} block")
+    start = readme.index(start_marker)
+    end = readme.index(end_marker) + len(end_marker)
+    if end < start:
+        raise ValueError(f"{end_marker} must come after {start_marker}")
+    return readme[:start] + block + readme[end:]
+
+
+def update_models(readme: str, models: Sequence[Model]) -> str:
+    """Return the README with its foundation model table rebuilt from the models."""
+    return _replace_block(readme, MODELS_START, MODELS_END, render_models(models))
+
+
 def update_readme(readme: str, papers: Sequence[Paper]) -> str:
     """Return the README with its generated parts rebuilt from the papers."""
-    if readme.count(PAPERS_START) != 1 or readme.count(PAPERS_END) != 1:
-        raise ValueError(f"README must contain exactly one {PAPERS_START} ... {PAPERS_END} block")
-    start = readme.index(PAPERS_START)
-    end = readme.index(PAPERS_END) + len(PAPERS_END)
-    if end < start:
-        raise ValueError(f"{PAPERS_END} must come after {PAPERS_START}")
-    readme = readme[:start] + render_papers(papers) + readme[end:]
+    readme = _replace_block(readme, PAPERS_START, PAPERS_END, render_papers(papers))
 
     lines = readme.split("\n")
     if lines.count(TOC_PAPERS_LINE) != 1:
@@ -384,85 +600,109 @@ def display_path(path: Path) -> str:
         return str(path)
 
 
-def build(data_path: Path, readme_path: Path, check: bool) -> int:
-    data_name = display_path(data_path)
-    readme_name = display_path(readme_path)
+def _join_names(names: Sequence[str]) -> str:
+    return names[0] if len(names) == 1 else f"{', '.join(names[:-1])} and {names[-1]}"
+
+
+def build(
+    data_path: Path, readme_path: Path, check: bool, models_path: Path | None = None
+) -> int:
+    """Rebuild or check the data files and the README. Without models_path, only the papers."""
+    data_paths = [data_path] if models_path is None else [data_path, models_path]
+    names = {path: display_path(path) for path in (*data_paths, readme_path)}
+    readme_name = names[readme_path]
 
     try:
-        data_text = data_path.read_text(encoding="utf-8")
-        readme_text = readme_path.read_text(encoding="utf-8")
+        old = {path: path.read_text(encoding="utf-8") for path in names}
     except OSError as error:
         print(f"error: {error}", file=sys.stderr)
         return 2
 
-    try:
-        papers = sort_papers(load_papers(data_text))
-    except DataError as error:
-        for message in error.messages:
-            print(f"{data_name}: {message}", file=sys.stderr)
-        print(f"Found {len(error.messages)} problem(s) in {data_name}.", file=sys.stderr)
+    papers: list[Paper] = []
+    models: list[Model] = []
+    invalid = False
+    for path in data_paths:
+        try:
+            if path == data_path:
+                papers = sort_papers(load_papers(old[path]))
+            else:
+                models = sort_models(load_models(old[path]))
+        except DataError as error:
+            for message in error.messages:
+                print(f"{names[path]}: {message}", file=sys.stderr)
+            print(f"Found {len(error.messages)} problem(s) in {names[path]}.", file=sys.stderr)
+            invalid = True
+    if invalid:
         return 1
 
+    new = {data_path: dump_papers(papers)}
     try:
-        new_readme = update_readme(readme_text, papers)
+        new[readme_path] = update_readme(old[readme_path], papers)
+        if models_path is not None:
+            new[models_path] = dump_models(models)
+            new[readme_path] = update_models(new[readme_path], models)
     except ValueError as error:
         print(f"{readme_name}: {error}", file=sys.stderr)
         return 1
-    new_data = dump_papers(papers)
 
     status = 0
-    for message in lint_readme(new_readme):
+    for message in lint_readme(new[readme_path]):
         print(f"{readme_name}: {message}", file=sys.stderr)
         status = 1
 
     if check:
-        if new_data != data_text:
+        for path in data_paths:
+            if new[path] != old[path]:
+                print(
+                    f"{names[path]} is not sorted or not in the standard layout. "
+                    f"Run `{BUILD_COMMAND}` to rewrite it.",
+                    file=sys.stderr,
+                )
+                status = 1
+        if new[readme_path] != old[readme_path]:
+            data_names = _join_names([names[path] for path in data_paths])
             print(
-                f"{data_name} is not sorted or not in the standard layout. "
-                f"Run `{BUILD_COMMAND}` to rewrite it.",
-                file=sys.stderr,
-            )
-            status = 1
-        if new_readme != readme_text:
-            print(
-                f"{readme_name} does not match {data_name}. The Papers section is generated: "
-                f"edit {data_name} and run `{BUILD_COMMAND}`.",
+                f"{readme_name} does not match {data_names}. Its generated sections are "
+                f"built from the data: edit the data and run `{BUILD_COMMAND}`.",
                 file=sys.stderr,
             )
             status = 1
     else:
         try:
-            for path, name, old, new in (
-                (data_path, data_name, data_text, new_data),
-                (readme_path, readme_name, readme_text, new_readme),
-            ):
-                if new != old:
-                    path.write_text(new, encoding="utf-8")
-                    print(f"Updated {name}.")
+            for path in (*data_paths, readme_path):
+                if new[path] != old[path]:
+                    path.write_text(new[path], encoding="utf-8")
+                    print(f"Updated {names[path]}.")
         except OSError as error:
             print(f"error: {error}", file=sys.stderr)
             return 2
 
     if status == 0:
-        print(f"{len(papers)} papers. {data_name} and {readme_name} are up to date.")
+        counts = f"{len(papers)} papers"
+        if models_path is not None:
+            counts += f" and {len(models)} foundation models"
+        print(f"{counts}. {_join_names(list(names.values()))} are up to date.")
     return status
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Build README.md from data/papers.yaml.")
+    parser = argparse.ArgumentParser(description="Build README.md from the data files.")
     parser.add_argument(
         "--check",
         action="store_true",
         help="write nothing; fail when the data or the README is not up to date",
     )
     parser.add_argument("--data", type=Path, default=DEFAULT_DATA, help="paper data file")
+    parser.add_argument(
+        "--models", type=Path, default=DEFAULT_MODELS, help="foundation model data file"
+    )
     parser.add_argument("--readme", type=Path, default=DEFAULT_README, help="README file")
     return parser.parse_args()
 
 
 def main() -> int:
     args = parse_args()
-    return build(args.data.resolve(), args.readme.resolve(), args.check)
+    return build(args.data.resolve(), args.readme.resolve(), args.check, args.models.resolve())
 
 
 if __name__ == "__main__":

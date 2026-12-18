@@ -56,6 +56,44 @@ python3 scripts/build_readme.py
 
 The build validates every entry and reports problems with their line numbers, including a paper whose title or link is already in the list. It then sorts `data/papers.yaml` newest first, rewrites it in a fixed layout, and regenerates the paper list, the paper counts and the year links in `README.md`. Commit both files.
 
+## Adding or correcting a foundation model
+
+The table in the Foundation Model Comparison section of `README.md` is generated from [`data/foundation_models.yaml`](data/foundation_models.yaml), so do not edit it by hand. Each entry is one model generation:
+
+```yaml
+- name: "Model Name"
+  organization: "Organization"
+  released: "2026-03"
+  url: "https://arxiv.org/abs/0000.00000"
+  architecture: "Decoder-only Transformer"
+  parameters: "10M, 100M"
+  data: "Corpus name, 100B time points"
+  inputs: "Multivariate, covariates"
+  output: "Quantiles"
+  license: "Apache-2.0"
+  note: "One or two sentences about what a reader would otherwise get wrong."
+  links:
+    - label: "Weights"
+      url: "https://huggingface.co/owner/model"
+    - label: "Code"
+      url: "https://github.com/owner/repo"
+```
+
+- **`name`.** One entry for each generation, such as `Chronos` and `Chronos-2`. The sizes of one generation share an entry.
+- **`organization`.** The companies or universities that released the model.
+- **`released`.** The month of the first arXiv version of the paper, written as `"YYYY-MM"`. For a model that has no paper, or whose weights came out before the paper, use the month the weights were published.
+- **`url`.** The paper, or the model card when there is no paper. A paper linked here must also be in `data/papers.yaml`.
+- **`architecture`.** A few words, such as `Decoder-only Transformer on patches`.
+- **`parameters`.** The total parameters of each released size, such as `28M, 120M` or `8M to 709M, 5 sizes`. Write `Not disclosed` when the number is not public.
+- **`data`.** The pretraining corpus as the paper or the model card describes it.
+- **`inputs`.** What the pretrained model reads without fine-tuning: `Univariate`, `Univariate, covariates`, `Multivariate` or `Multivariate, covariates`.
+- **`output`.** The form of the forecast: `Point`, `Intervals`, `Quantiles`, `Samples` or `Distribution`. The Foundation Model Comparison section of `README.md` explains each value.
+- **`license`.** The license of the released weights, which can differ from the license of the code. Write `Proprietary` when no weights are released.
+- **`note`.** Optional. It is printed under the table. Use it for a restriction in the license or another fact that the cells cannot hold.
+- **`links`.** Optional. Use the labels `Weights`, `Code` and `API`.
+
+Take every value from the paper, the model card or the license file, and name these sources in the pull request. Leave a model out when a value cannot be checked. Then run `python3 scripts/build_readme.py` and commit `data/foundation_models.yaml` and `README.md`.
+
 ## Other sections
 
 The other sections are edited directly in `README.md`. An entry is a linked name, followed by an indented one-sentence description where the section uses one:
@@ -89,7 +127,7 @@ python3 scripts/build_readme.py --check
 python3 -m unittest discover -s tests
 ```
 
-`--check` writes nothing and fails when `data/papers.yaml` is invalid or unsorted, when `README.md` does not match it, or when `README.md` has formatting problems such as trailing whitespace or `*` list markers. The same checks run on every pull request that changes the list.
+`--check` writes nothing and fails when `data/papers.yaml` or `data/foundation_models.yaml` is invalid or unsorted, when `README.md` does not match them, or when `README.md` has formatting problems such as trailing whitespace or `*` list markers. The same checks run on every pull request that changes the list.
 
 ## License
 
