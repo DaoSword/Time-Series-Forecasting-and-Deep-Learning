@@ -1580,7 +1580,7 @@
   authors: "Xingyu Zhang, et al."
   venue: "ACM MM 2024"
   links:
-    - label: "Offcial Code - FreDF"
+    - label: "Official Code - FreDF"
       url: "https://github.com/Zh-XY22/FreDF"
 
 - title: "ElasTST: Towards Robust Varied-Horizon Forecasting with Elastic Time-Series Transformer"

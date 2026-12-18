@@ -1163,7 +1163,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - 05 Nov 2024, Xingyu Zhang, et al.
 
-  - [[Offcial Code - FreDF](https://github.com/Zh-XY22/FreDF)]
+  - [[Official Code - FreDF](https://github.com/Zh-XY22/FreDF)]
 
 - [ElasTST: Towards Robust Varied-Horizon Forecasting with Elastic Time-Series Transformer](https://arxiv.org/abs/2411.01842) `NeurIPS 2024`
 
