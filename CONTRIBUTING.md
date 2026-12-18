@@ -69,6 +69,17 @@ The other sections are edited directly in `README.md`. An entry is a linked name
 
 Keep each of these sections in alphabetical order. Use `-` for list items and two spaces to indent.
 
+## The website
+
+The [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/) is built from the same `data/papers.yaml` and is redeployed whenever the data changes on `main`, so a paper needs no extra step to appear there. Its page, styles and script are the static files in `site/`. To preview it locally:
+
+```bash
+python3 scripts/build_site.py
+python3 -m http.server 8000 --directory _site
+```
+
+Then open <http://localhost:8000>.
+
 ## Run the checks
 
 ```bash

@@ -8,6 +8,8 @@
 
 List of research papers focus on time series forecasting and deep learning, as well as other resources like competitions, datasets, courses, blogs, code, etc.
 
+**[Search the papers on the website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** by keyword, year, venue and code availability.
+
 ## Table of Contents
 
 - [Scope](#Scope)
@@ -1161,7 +1163,7 @@ This collection primarily focuses on time series forecasting. It also covers adj
 
   - 05 Nov 2024, Xingyu Zhang, et al.
 
-  - [[Offcial Code - FreDF](https://github.com/Zh-XY22/FreDF)]
+  - [[Official Code - FreDF](https://github.com/Zh-XY22/FreDF)]
 
 - [ElasTST: Towards Robust Varied-Horizon Forecasting with Elastic Time-Series Transformer](https://arxiv.org/abs/2411.01842) `NeurIPS 2024`
 

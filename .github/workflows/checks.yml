@@ -6,6 +6,7 @@ on:
       - README.md
       - data/**
       - scripts/**
+      - site/**
       - tests/**
       - requirements.txt
       - .github/workflows/checks.yml
@@ -16,6 +17,7 @@ on:
       - README.md
       - data/**
       - scripts/**
+      - site/**
       - tests/**
       - requirements.txt
       - .github/workflows/checks.yml
@@ -44,3 +46,6 @@ jobs:
 
       - name: Run script tests
         run: python3 -m unittest discover -s tests -v
+
+      - name: Build the site
+        run: python3 scripts/build_site.py --out "$RUNNER_TEMP/site"
