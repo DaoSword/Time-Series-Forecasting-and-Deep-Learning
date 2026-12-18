@@ -38,7 +38,7 @@ jobs:
             --retry-wait-time 10
             --timeout 30
             --accept '100..=103,200..=299,403,429'
-            README.md CONTRIBUTING.md
+            README.md CONTRIBUTING.md site/index.html
           output: lychee/out.md
           fail: false
 
