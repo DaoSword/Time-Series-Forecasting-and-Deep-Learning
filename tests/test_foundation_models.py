@@ -131,7 +131,7 @@ Notes:
 {MODELS_END}"""
 
 README_TEMPLATE = EXPECTED_README.replace(
-    "## Papers\n", f"## Foundation Models\n\n{MODELS_START}\nstale\n{MODELS_END}\n\n## Papers\n"
+    "## Papers\n", f"## Foundation Model Comparison\n\n{MODELS_START}\nstale\n{MODELS_END}\n\n## Papers\n"
 )
 EXPECTED_MODELS_README = README_TEMPLATE.replace(
     f"{MODELS_START}\nstale\n{MODELS_END}", EXPECTED_BLOCK

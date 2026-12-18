@@ -58,7 +58,7 @@ The build validates every entry and reports problems with their line numbers, in
 
 ## Adding or correcting a foundation model
 
-The table in the Foundation Models section of `README.md` is generated from [`data/foundation_models.yaml`](data/foundation_models.yaml), so do not edit it by hand. Each entry is one model generation:
+The table in the Foundation Model Comparison section of `README.md` is generated from [`data/foundation_models.yaml`](data/foundation_models.yaml), so do not edit it by hand. Each entry is one model generation:
 
 ```yaml
 - name: "Model Name"
@@ -87,7 +87,7 @@ The table in the Foundation Models section of `README.md` is generated from [`da
 - **`parameters`.** The total parameters of each released size, such as `28M, 120M` or `8M to 709M, 5 sizes`. Write `Not disclosed` when the number is not public.
 - **`data`.** The pretraining corpus as the paper or the model card describes it.
 - **`inputs`.** What the pretrained model reads without fine-tuning: `Univariate`, `Univariate, covariates`, `Multivariate` or `Multivariate, covariates`.
-- **`output`.** The form of the forecast: `Point`, `Intervals`, `Quantiles`, `Samples` or `Distribution`. The Foundation Models section of `README.md` explains each value.
+- **`output`.** The form of the forecast: `Point`, `Intervals`, `Quantiles`, `Samples` or `Distribution`. The Foundation Model Comparison section of `README.md` explains each value.
 - **`license`.** The license of the released weights, which can differ from the license of the code. Write `Proprietary` when no weights are released.
 - **`note`.** Optional. It is printed under the table. Use it for a restriction in the license or another fact that the cells cannot hold.
 - **`links`.** Optional. Use the labels `Weights`, `Code` and `API`.
