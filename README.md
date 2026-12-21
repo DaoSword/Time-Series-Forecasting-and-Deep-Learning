@@ -4,7 +4,7 @@
 
 A curated, searchable list of deep learning papers and resources for time series forecasting.
 
-[![GitHub Repo stars](https://img.shields.io/github/stars/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning/stargazers)
+[![GitHub Repo stars](https://img.shields.io/github/stars/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning)
 [![GitHub forks](https://img.shields.io/github/forks/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning/forks)
 [![Papers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdaosword.github.io%2FTime-Series-Forecasting-and-Deep-Learning%2Fpapers.json&query=%24.papers.length&label=papers&color=3157d5&style=flat-square)](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)
 [![GitHub last commit](https://img.shields.io/github/last-commit/DaoSword/Time-Series-Forecasting-and-Deep-Learning?style=flat-square)](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning/commits/main)
