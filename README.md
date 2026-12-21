@@ -339,12 +339,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
 <!-- PAPERS_START -->
 <!-- Generated from data/papers.yaml by scripts/build_readme.py. Do not edit this section by hand. -->
-**Paper count:** **831**
+**Paper count:** **877**
 
 | Year | Papers |
 | --- | ---: |
-| 2026 | 228 |
-| 2025 | 133 |
+| 2026 | 272 |
+| 2025 | 135 |
 | 2024 | 181 |
 | 2023 | 136 |
 | 2022 | 72 |
@@ -353,9 +353,9 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 | 2019 | 17 |
 | 2018 | 5 |
 | 2017 | 5 |
-| **Total** | **831** |
+| **Total** | **877** |
 
-**Papers by topic**, on the website: [Foundation models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=foundation-models) (121) · [Large language models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=llm) (81) · [Multimodal](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=multimodal) (43) · [Transformers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=transformers) (114) · [Linear and MLP models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=linear-mlp) (60) · [CNNs and RNNs](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=cnn-rnn) (55) · [Mamba and state space models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=state-space) (25) · [Graph neural networks](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=gnn) (43) · [Diffusion and generative models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=generative) (58) · [Probabilistic forecasting](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=probabilistic) (68) · [Cross-variable modeling](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=multivariate) (117) · [Decomposition and frequency](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=decomposition) (158) · [Distribution shift](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=distribution-shift) (68) · [Irregular and missing data](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=irregular) (54) · [Spatio-temporal](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=spatio-temporal) (35) · [Efficient models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=efficiency) (64) · [Training and loss functions](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=training) (71) · [Representation learning](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=representation-learning) (49) · [Interpretability and causality](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=interpretability) (41) · [AutoML and model selection](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=automl) (21) · [Anomaly detection](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=anomaly-detection) (19) · [Classification](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=classification) (17) · [Surveys and position papers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=survey) (35) · [Benchmarks and datasets](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=benchmark) (66) · [Finance](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=finance) (29)
+**Papers by topic**, on the website: [Foundation models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=foundation-models) (137) · [Large language models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=llm) (86) · [Multimodal](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=multimodal) (45) · [Transformers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=transformers) (120) · [Linear and MLP models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=linear-mlp) (62) · [CNNs and RNNs](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=cnn-rnn) (58) · [Mamba and state space models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=state-space) (25) · [Graph neural networks](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=gnn) (47) · [Diffusion and generative models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=generative) (66) · [Probabilistic forecasting](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=probabilistic) (76) · [Cross-variable modeling](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=multivariate) (125) · [Decomposition and frequency](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=decomposition) (165) · [Distribution shift](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=distribution-shift) (71) · [Irregular and missing data](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=irregular) (57) · [Spatio-temporal](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=spatio-temporal) (36) · [Efficient models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=efficiency) (66) · [Training and loss functions](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=training) (77) · [Representation learning](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=representation-learning) (52) · [Interpretability and causality](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=interpretability) (44) · [AutoML and model selection](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=automl) (21) · [Anomaly detection](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=anomaly-detection) (22) · [Classification](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=classification) (20) · [Surveys and position papers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=survey) (35) · [Benchmarks and datasets](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=benchmark) (70) · [Finance](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=finance) (30)
 
 **Papers by venue**, on the website. A year is listed when the list has at least 5 of its papers. The [venue page](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/) has every venue.
 
@@ -363,7 +363,7 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 | --- | ---: | --- |
 | ICML | 172 | [2026](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/icml-2026.html) (100) · [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/icml-2025.html) (23) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/icml-2024.html) (19) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/icml-2023.html) (15) · [2022](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/icml-2022.html) (11) |
 | NeurIPS | 172 | [2026](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2026.html) (95) · [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2025.html) (14) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2024.html) (24) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2023.html) (16) · [2022](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2022.html) (11) · [2019](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2019.html) (5) |
-| ICLR | 78 | [2026](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2026.html) (21) · [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2025.html) (11) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2024.html) (28) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2023.html) (10) · [2022](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2022.html) (5) |
+| ICLR | 124 | [2026](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2026.html) (67) · [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2025.html) (11) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2024.html) (28) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2023.html) (10) · [2022](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2022.html) (5) |
 | AAAI | 69 | [2026](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/aaai-2026.html) (12) · [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/aaai-2025.html) (22) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/aaai-2024.html) (14) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/aaai-2023.html) (10) · [2022](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/aaai-2022.html) (5) |
 | KDD | 31 | [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/kdd-2025.html) (8) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/kdd-2024.html) (9) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/kdd-2023.html) (5) |
 | TKDE | 9 | [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/tkde-2024.html) (5) |
@@ -1028,6 +1028,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 27 Jun 2026, Sirui Li, et al.
 
+- [PMDformer: Patch-Mean Decoupling Information Transformer for Long-term Forecasting](https://arxiv.org/abs/2606.26549) `ICLR 2026`
+
+  - 25 Jun 2026, Ao Hu, et al.
+
+  - [[Official Code - PMDformer](https://github.com/aohu1105/PMDformer)]
+
 - [Benchmarking Physics-Informed Time-Series Models for Operational Global Station Weather Forecasting](https://arxiv.org/abs/2406.14399) `ICML 2026`
 
   - 17 Jun 2026, Tao Han, et al.
@@ -1057,6 +1063,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 09 Jun 2026, Yiding Liu, et al.
 
   - [[Official Code - Falcon-TST](https://github.com/ant-intl/Falcon-TST)]
+
+- [Lost in the Non-convex Loss Landscape: How to Fine-tune the Large Time Series Model?](https://arxiv.org/abs/2606.08578) `ICLR 2026`
+
+  - 07 Jun 2026, Xu Zhang, et al.
+
+  - [[Official Code - SFF](https://github.com/Meteor-Stars/SFF)]
 
 - [Toto 2.0: Time Series Forecasting Enters the Scaling Era](https://arxiv.org/abs/2605.20119)
 
@@ -1252,6 +1264,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 11 May 2026, Hangchen Liu, et al.
 
+- [Semantic-Enhanced Time-Series Forecasting via Large Language Models](https://arxiv.org/abs/2508.07697) `ICLR 2026`
+
+  - 11 May 2026, Hao Liu, et al.
+
+  - [[Official Code - SE-LLM](https://github.com/LH325/SE-LLM)]
+
 - [EventTSF: Event-Aware Non-Stationary Time Series Forecasting](https://arxiv.org/abs/2508.13434) `IJCAI 2026`
 
   - 10 May 2026, Yunfeng Ge, et al.
@@ -1284,6 +1302,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 07 May 2026, Jiahui Zhou, et al.
 
+- [Decentralized Attention Fails Centralized Signals: Rethinking Transformers for Medical Time Series](https://arxiv.org/abs/2602.18473) `ICLR 2026`
+
+  - 07 May 2026, Guoqi Yu, et al.
+
+  - [[Official Code - TeCh](https://github.com/Levi-Ackman/TeCh)]
+
 - [Delving into Non-Exchangeability for Conformal Prediction in Graph-Structured Multivariate Time Series](https://arxiv.org/abs/2605.04957) `ICML 2026`
 
   - 06 May 2026, Ruichao Guo, et al.
@@ -1310,15 +1334,87 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - PAMod](https://github.com/ZYBOBO/PAMod_NeurIPS)]
 
+- [GCGNet: Graph-Consistent Generative Network for Time Series Forecasting with Exogenous Variables](https://arxiv.org/abs/2603.08032) `ICLR 2026`
+
+  - 01 May 2026, Zhengyu Li, et al.
+
 - [TEDM: Time Series Forecasting with Elucidated Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0ba40a7aaea28fb9b4fc4a2229fddb71-Abstract-Conference.html) `ICLR 2026`
 
   - 25 Apr 2026, Edgardo Solano Carrillo, et al.
 
   - [[Official Code - TEDM](https://gitlab.com/dlr-dw/tedm)]
 
+- [FACT: Fine-grained Across-variable Convolution for Multivariate Time Series Forecasting](https://openreview.net/forum?id=j3gNYqrHtl) `ICLR 2026`
+
+  - 23 Apr 2026, Huiqiang Wang, et al.
+
+- [PINFDiT: Energy-Based Physics-Informed Diffusion Transformers for General-purpose Time Series Tasks](https://openreview.net/forum?id=EphTlUJ4XN) `ICLR 2026`
+
+  - 23 Apr 2026, Defu Cao, et al.
+
+- [When Foundation Models are One-Liners: Limitations and Future Directions for Time Series Anomaly Detection](https://openreview.net/forum?id=H27kvyG4qf) `ICLR 2026`
+
+  - 23 Apr 2026, Xiaokun Zhu, et al.
+
+- [Reliable Probabilistic Forecasting of Irregular Time Series through Marginalization-Consistent Flows](https://openreview.net/forum?id=awWi4hJI7O) `ICLR 2026`
+
+  - 23 Apr 2026, Vijaya Krishna Yalavarthi, et al.
+
+  - [[Official Code - separable_flows](https://github.com/yalavarthivk/separable_flows)]
+
+- [MMPD: Diverse Time Series Forecasting via Multi-Mode Patch Diffusion Loss](https://openreview.net/forum?id=NEUgHT8dvH) `ICLR 2026`
+
+  - 23 Apr 2026, Yunhao Zhang, et al.
+
+  - [[Official Code - MMPD](https://github.com/Thinklab-SJTU/MMPD)]
+
+- [A General Spatio-Temporal Backbone with Scalable Contextual Pattern Bank for Urban Continual Forecasting](https://openreview.net/forum?id=LHSea6DI8U) `ICLR 2026`
+
+  - 23 Apr 2026, Aoyu Liu, et al.
+
+  - [[Official Code - STBP](https://github.com/Aoyu-Liu/STBP)]
+
+- [Understanding Transformers for Time Series Forecasting: A Case Study on Moirai](https://openreview.net/forum?id=iAPSx90gwJ) `ICLR 2026`
+
+  - 23 Apr 2026, Yu-Hsuan Wu, et al.
+
+- [Local Geometry Attention for Time Series Forecasting under Realistic Corruptions](https://openreview.net/forum?id=NCQPCxN7ds) `ICLR 2026`
+
+  - 23 Apr 2026, Dongbin Kim, et al.
+
+  - [[Official Code - LGA](https://github.com/dongbeank/LGA)]
+
+- [COSA: Context-aware Output-Space Adapter for Test-Time Adaptation in Time Series Forecasting](https://openreview.net/forum?id=L7Z5wBMPrW) `ICLR 2026`
+
+  - 23 Apr 2026, Jeonghwan Im, et al.
+
+  - [[Official Code - COSA](https://github.com/bigbases/COSA_ICLR2026)]
+
+- [Are Global Dependencies Necessary? Scalable Time Series Forecasting via Local Cross-Variate Modeling](https://openreview.net/forum?id=CNVL194fO5) `ICLR 2026`
+
+  - 23 Apr 2026, Kun Liu, et al.
+
+  - [[Official Code - VPNet](https://github.com/iuaku/VPNet)]
+
+- [Complexity- and Statistics-Guided Anomaly Detection in Time Series Foundation Models](https://openreview.net/forum?id=rBt9aW3Mx7) `ICLR 2026`
+
+  - 23 Apr 2026, Jongwon Kim, et al.
+
+- [Adaptive Conformal Anomaly Detection with Time Series Foundation Models for Signal Monitoring](https://arxiv.org/abs/2604.20122) `ICLR 2026`
+
+  - 22 Apr 2026, Natalia Martinez Gil, et al.
+
+  - [[Official Code - granite-tsfm](https://github.com/ibm-granite/granite-tsfm)]
+
 - [Re-Diffusion: Modeling Latent Residuals with Diffusion for Time-Series Forecasting](https://doi.org/10.1145/3774904.3792539) `WWW 2026`
 
   - 12 Apr 2026, Boning Zhang, et al.
+
+- [TimeSeriesExamAgent: Creating Time Series Reasoning Benchmarks at Scale](https://arxiv.org/abs/2604.10291) `ICLR 2026`
+
+  - 11 Apr 2026, Malgorzata Gwiazda, et al.
+
+  - [[Official Code - TimeSeriesExamAgent](https://github.com/magwiazda/TimeSeriesExamAgent)]
 
 - [AlphaCast: A Human Wisdom-LLM Intelligence Co-Reasoning Framework for Interactive Time Series Forecasting](https://arxiv.org/abs/2511.08947) `CIKM 2026`
 
@@ -1336,17 +1432,39 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 07 Apr 2026, Md Atik Ahamed, et al.
 
+- [Context parroting: A simple but tough-to-beat baseline for foundation models in scientific machine learning](https://arxiv.org/abs/2505.11349) `ICLR 2026`
+
+  - 29 Mar 2026, Yuanzhao Zhang, et al.
+
 - [TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness](https://arxiv.org/abs/2506.06482) `ICLR 2026`
 
   - 25 Mar 2026, Zhiyuan Zhao, et al.
 
   - [[Official Code - TimeRecipe](https://github.com/AdityaLab/TimeRecipe)]
 
+- [Bridging Past and Future: Distribution-Aware Alignment for Time Series Forecasting](https://arxiv.org/abs/2509.14181) `ICLR 2026`
+
+  - 25 Mar 2026, Yifan Hu, et al.
+
+  - [[Official Code - TimeAlign](https://github.com/TROUBADOUR000/TimeAlign)]
+
+- [UniCA: Unified Covariate Adaptation for Time Series Foundation Model](https://arxiv.org/abs/2506.22039) `ICLR 2026`
+
+  - 24 Mar 2026, Lu Han, et al.
+
+  - [[Official Code - UniCA](https://github.com/hanlu-nju/UniCA)]
+
 - [CoRA: Boosting Time Series Foundation Models for Multivariate Forecasting through Correlation-aware Adapter](https://arxiv.org/abs/2603.21828) `ICLR 2026`
 
   - 23 Mar 2026, Hanyin Cheng, et al.
 
   - [[Official Code - CoRA](https://github.com/decisionintelligence/CoRA)]
+
+- [Flow-based Conformal Prediction for Multi-dimensional Time Series](https://arxiv.org/abs/2502.05709) `ICLR 2026`
+
+  - 20 Mar 2026, Junghwan Lee, et al.
+
+  - [[Official Code - flow_cp](https://github.com/Jayaos/flow_cp)]
 
 - [Time Tracker: Mixture-of-Experts-Enhanced Foundation Time Series Forecasting Model with Decoupled Training Pipelines](https://arxiv.org/abs/2505.15151)
 
@@ -1366,6 +1484,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 16 Mar 2026, Lehui Li, et al.
 
+- [FeDaL: Federated Dataset Learning for General Time Series Foundation Models](https://arxiv.org/abs/2508.04045) `ICLR 2026`
+
+  - 15 Mar 2026, Shengchao Chen, et al.
+
+  - [[Official Code - FeDaL](https://github.com/shengchaochen82/FeDaL)]
+
 - [TimeCAP: A Channel-Aware Pre-Training Framework for Multivariate Time Series Forecasting](https://ojs.aaai.org/index.php/AAAI/article/view/39700) `AAAI 2026`
 
   - 14 Mar 2026, Chuanru Ren, et al.
@@ -1376,6 +1500,42 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 14 Mar 2026, Felix Parker, et al.
 
+- [Routing Channel-Patch Dependencies in Time Series Forecasting with Graph Spectral Decomposition](https://arxiv.org/abs/2603.13702) `ICLR 2026`
+
+  - 14 Mar 2026, Dongyuan Li, et al.
+
+  - [[Official Code - xCPD](https://github.com/Clearloveyuan/xCPD)]
+
+- [ASTGI: Adaptive Spatio-Temporal Graph Interactions for Irregular Multivariate Time Series Forecasting](https://arxiv.org/abs/2509.23313) `ICLR 2026`
+
+  - 12 Mar 2026, Xvyuan Liu, et al.
+
+- [GTM: A General Time-series Model for Enhanced Representation Learning of Time-Series Data](https://arxiv.org/abs/2502.03264) `ICLR 2026`
+
+  - 12 Mar 2026, Cheng He, et al.
+
+- [Panda: A pretrained forecast model for chaotic dynamics](https://arxiv.org/abs/2505.13755) `ICLR 2026`
+
+  - 11 Mar 2026, Jeffrey Lai, et al.
+
+- [Towards Robust Real-World Multivariate Time Series Forecasting: A Unified Framework for Dependency, Asynchrony, and Missingness](https://arxiv.org/abs/2506.08660) `ICLR 2026`
+
+  - 10 Mar 2026, Jinkwan Jang, et al.
+
+- [Rating Quality of Diverse Time Series Data by Meta-learning from LLM Judgment](https://arxiv.org/abs/2506.01290) `ICLR 2026`
+
+  - 10 Mar 2026, Shunyu Wu, et al.
+
+  - [[Official Code - TSRating](https://github.com/clsr1008/TSRating)]
+
+- [CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data](https://arxiv.org/abs/2508.02879) `ICLR 2026`
+
+  - 09 Mar 2026, Shifeng Xie, et al.
+
+- [Aurora: Towards Universal Generative Multimodal Time Series Forecasting](https://arxiv.org/abs/2509.22295) `ICLR 2026`
+
+  - 09 Mar 2026, Xingjian Wu, et al.
+
 - [From Tokenizer Bias to Backbone Capability: A Controlled Study of LLMs for Time Series Forecasting](https://arxiv.org/abs/2504.08818) `KDD 2026`
 
   - 06 Mar 2026, Xinyu Zhang, et al.
@@ -1383,6 +1543,36 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [Position: Beyond Model-Centric Prediction -- Agentic Time Series Forecasting](https://arxiv.org/abs/2602.01776)
 
   - 05 Mar 2026, Mingyue Cheng, et al.
+
+- [TSPulse: Tiny Pre-Trained Models with Disentangled Representations for Rapid Time-Series Analysis](https://arxiv.org/abs/2505.13033) `ICLR 2026`
+
+  - 04 Mar 2026, Vijay Ekambaram, et al.
+
+- [Multi-scale hypergraph meets LLMs: Aligning large language models for time series analysis](https://arxiv.org/abs/2602.04369) `ICLR 2026`
+
+  - 02 Mar 2026, Zongjiang Shang, et al.
+
+  - [[Official Code - MSH-LLM](https://github.com/shangzongjiang/MSH-LLM)]
+
+- [ResCP: Reservoir Conformal Prediction for Time Series Forecasting](https://arxiv.org/abs/2510.05060) `ICLR 2026`
+
+  - 02 Mar 2026, Roberto Neglia, et al.
+
+  - [[Official Code - ResCP](https://github.com/RobertoNeglia/reservoir-conformal-prediction)]
+
+- [PHAT: Modeling Period Heterogeneity for Multivariate Time Series Forecasting](https://arxiv.org/abs/2602.00654) `ICLR 2026`
+
+  - 02 Mar 2026, Jiaming Ma, et al.
+
+- [Reasoning on Time-Series for Financial Technical Analysis](https://arxiv.org/abs/2511.08616) `ICLR 2026`
+
+  - 02 Mar 2026, Kelvin J. L. Koa, et al.
+
+  - [[Official Code - VTA](https://github.com/chen-jan/VTA)]
+
+- [DoFlow: Flow-based Generative Models for Interventional and Counterfactual Forecasting on Time Series](https://arxiv.org/abs/2511.02137) `ICLR 2026`
+
+  - 01 Mar 2026, Dongze Wu, et al.
 
 - [Adapt Data to Model: Adaptive Transformation Optimization for Domain-shared Time Series Foundation Models](https://arxiv.org/abs/2603.00629) `ICLR 2026`
 
@@ -1395,6 +1585,18 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 27 Feb 2026, Jiyuan Xu, et al.
 
   - [[Official Code - CPiRi](https://github.com/JasonStraka/CPiRi)]
+
+- [ProtoTS: Learning Hierarchical Prototypes for Explainable Time Series Forecasting](https://arxiv.org/abs/2509.23159) `ICLR 2026`
+
+  - 27 Feb 2026, Ziheng Peng, et al.
+
+  - [[Official Code - ProtoTS](https://github.com/SKURA502/ProtoTS)]
+
+- [Online time series prediction using feature adjustment](https://arxiv.org/abs/2509.03810) `ICLR 2026`
+
+  - 26 Feb 2026, Xiannan Huang, et al.
+
+  - [[Official Code - ADAPT-Z](https://github.com/xiannanhuang/ADAPT-Z)]
 
 - [Learning Recursive Multi-Scale Representations for Irregular Multivariate Time Series Forecasting](https://arxiv.org/abs/2602.21498) `ICLR 2026`
 
@@ -1416,11 +1618,21 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - TimeOmni-1](https://github.com/AntonGuan/TimeOmni-1)]
 
+- [From Samples to Scenarios: A New Paradigm for Probabilistic Forecasting](https://arxiv.org/abs/2509.19975) `ICLR 2026`
+
+  - 24 Feb 2026, Xilin Dai, et al.
+
+  - [[Official Code - TimePrism](https://github.com/Fifthky/TimePrism)]
+
 - [SEMixer: Semantics Enhanced MLP-Mixer for Multiscale Mixing and Long-term Time Series Forecasting](https://arxiv.org/abs/2602.16220) `WWW 2026`
 
   - 18 Feb 2026, Xu Zhang, et al.
 
   - [[Official Code - SEMixer](https://github.com/Meteor-Stars/SEMixer)]
+
+- [Conditionally Whitened Generative Models for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2509.20928) `ICLR 2026`
+
+  - 17 Feb 2026, Yanfeng Yang, et al.
 
 - [MixLinear: Extreme Low Resource Multivariate Time Series Forecasting with 0.1K Parameters](https://arxiv.org/abs/2410.02081) `ICLR 2026`
 
@@ -1435,6 +1647,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting](https://arxiv.org/abs/2510.06419) `ICLR 2026`
 
   - 11 Feb 2026, Mert Kayaalp, et al.
+
+- [Enhancing Multivariate Time Series Forecasting with Global Temporal Retrieval](https://arxiv.org/abs/2602.10847) `ICLR 2026`
+
+  - 11 Feb 2026, Fanpu Cao, et al.
+
+  - [[Official Code - GTR](https://github.com/macovaseas/GTR)]
 
 - [StretchTime: Adaptive Time Series Forecasting via Symplectic Attention](https://arxiv.org/abs/2602.08983) `ICML 2026`
 
@@ -1480,6 +1698,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 30 Jan 2026, Andro Sabashvili, et al.
 
+- [The Forecast After the Forecast: A Post-Processing Shift in Time Series](https://arxiv.org/abs/2601.20280) `ICLR 2026`
+
+  - 28 Jan 2026, Daojun Liang, et al.
+
+  - [[Official Code - Adapter](https://github.com/Anoise/Adapter)]
+
 - [A Comprehensive Survey of Deep Learning for Multivariate Time Series Forecasting: A Channel Strategy Perspective](https://arxiv.org/abs/2502.10721) `IJCAI 2026`
 
   - 27 Jan 2026, Xiangfei Qiu, et al.
@@ -1507,6 +1731,10 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 07 Jan 2026, Juntong Ni, et al.
 
   - [[Official Code - TimeDistill](https://github.com/LingFengGold/TimeDistill)]
+
+- [Zero-shot Forecasting by Simulation Alone](https://arxiv.org/abs/2601.00970) `ICLR 2026`
+
+  - 02 Jan 2026, Boris N. Oreshkin, et al.
 
 ### 2025
 
@@ -1717,6 +1945,10 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 29 Sep 2025, Juntong Ni, et al.
 
   - [[Official Code - Time-HD-Lib](https://github.com/UnifiedTSAI/Time-HD-Lib)]
+
+- [Numerion: A Multi-Hypercomplex Model for Time Series Forecasting](https://arxiv.org/abs/2510.03251) `ICLR 2026`
+
+  - 26 Sep 2025, Hanzhong Cao, et al.
 
 - [Why Attention Fails: The Degeneration of Transformers into MLPs in Time Series Forecasting](https://arxiv.org/abs/2509.20942)
 
@@ -1983,6 +2215,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 19 May 2025, Shengsheng Lin, et al.
 
   - [[Official Code - TQNet](https://github.com/ACAT-SCUT/TQNet)]
+
+- [Repurposing Foundation Model for Generalizable Medical Time Series Classification](https://arxiv.org/abs/2410.03794) `ICLR 2026`
+
+  - 19 May 2025, Nan Huang, et al.
+
+  - [[Official Code - FORMED](https://github.com/DL4mHealth/FORMED)]
 
 - [Intervention-Aware Forecasting: Breaking Historical Limits from a System Perspective](https://arxiv.org/abs/2405.13522)
 
