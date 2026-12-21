@@ -3366,7 +3366,7 @@
 - title: "Time Series Forecasting via Reasoning: A Slow-Thinking Approach with Reinforcement Fine-Tuned LLMs"
   url: "https://arxiv.org/abs/2506.10630"
   date: 2025-06-12
-  authors: "Yucong Luo, et al."
+  authors: "Yitong Zhou, et al."
   venue: "CIKM 2026"
   topics: [llm, training]
   links:
@@ -4241,8 +4241,8 @@
   authors: "Gaoxiang Zhao, et al."
   topics: [multivariate]
   links:
-    - label: "Official Code - AverageLinear"
-      url: "https://github.com/UniqueoneZ/AverageLinear"
+    - label: "Official Code - AverageTime"
+      url: "https://github.com/UniqueoneZ/AverageTime"
 
 - title: "TimeRAF: Retrieval-Augmented Foundation model for Zero-shot Time Series Forecasting"
   url: "https://arxiv.org/abs/2412.20810"
@@ -7428,7 +7428,8 @@
 - title: "Mitigating Data Redundancy to Revitalize Transformer-based Long-Term Time Series Forecasting System"
   url: "https://arxiv.org/abs/2207.07827"
   date: 2022-07-16
-  authors: "Xiaoyun Zhao, et al."
+  authors: "Mingjie Li, et al."
+  venue: "TIST 2026"
   topics: [transformers, training]
   links:
     - label: "Official Code - CLMFormer"
@@ -8237,7 +8238,7 @@
   url: "https://arxiv.org/abs/2006.13448"
   date: 2020-06-24
   authors: "Anish Agarwal, et al."
-  venue: "SIGMETRICS 2022"
+  venue: "Operations Research 2026"
   topics: [multivariate, decomposition, irregular]
   links:
     - label: "Official Code - mSSA"

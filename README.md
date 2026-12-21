@@ -2366,7 +2366,7 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
 - [Time Series Forecasting via Reasoning: A Slow-Thinking Approach with Reinforcement Fine-Tuned LLMs](https://arxiv.org/abs/2506.10630) `CIKM 2026`
 
-  - 12 Jun 2025, Yucong Luo, et al.
+  - 12 Jun 2025, Yitong Zhou, et al.
 
   - [[Official Code - Time-R1](https://github.com/lqzxt/Time-R1)]
 
@@ -2894,7 +2894,7 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 30 Dec 2024, Gaoxiang Zhao, et al.
 
-  - [[Official Code - AverageLinear](https://github.com/UniqueoneZ/AverageLinear)]
+  - [[Official Code - AverageTime](https://github.com/UniqueoneZ/AverageTime)]
 
 - [TimeRAF: Retrieval-Augmented Foundation model for Zero-shot Time Series Forecasting](https://arxiv.org/abs/2412.20810) `TKDE 2025`
 
@@ -4822,9 +4822,9 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - gluonts](https://github.com/awslabs/gluonts)]
 
-- [Mitigating Data Redundancy to Revitalize Transformer-based Long-Term Time Series Forecasting System](https://arxiv.org/abs/2207.07827)
+- [Mitigating Data Redundancy to Revitalize Transformer-based Long-Term Time Series Forecasting System](https://arxiv.org/abs/2207.07827) `TIST 2026`
 
-  - 16 Jul 2022, Xiaoyun Zhao, et al.
+  - 16 Jul 2022, Mingjie Li, et al.
 
   - [[Official Code - CLMFormer](https://github.com/mlii0117/CLMFormer)]
 
@@ -5314,7 +5314,7 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 06 Jul 2020, Guansong Pang, et al.
 
-- [On Multivariate Singular Spectrum Analysis: Tensor and Matrix Variants](https://arxiv.org/abs/2006.13448) `SIGMETRICS 2022`
+- [On Multivariate Singular Spectrum Analysis: Tensor and Matrix Variants](https://arxiv.org/abs/2006.13448) `Operations Research 2026`
 
   - 24 Jun 2020, Anish Agarwal, et al.
 
