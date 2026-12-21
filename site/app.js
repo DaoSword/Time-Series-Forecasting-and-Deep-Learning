@@ -114,9 +114,11 @@
     return nodes;
   }
 
+  // After a click on a label far down the list, the new results start at the top of the list.
   function showFromTop() {
     update(true);
-    window.scrollTo({ top: document.querySelector("main").offsetTop });
+    const top = document.querySelector("main").offsetTop;
+    if (window.scrollY > top) window.scrollTo({ top });
   }
 
   function paperItem(paper, words) {
