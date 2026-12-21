@@ -12,6 +12,8 @@ from scripts.build_readme import (
     MODEL_COMMERCIAL_USE,
     MODEL_INPUTS,
     MODEL_OUTPUTS,
+    TOPIC_GROUPS,
+    TOPICS,
     Link,
     Model,
     Paper,
@@ -29,6 +31,7 @@ from scripts.build_site import (
     models_data,
     paper_record,
     site_data,
+    topic_records,
     venue_name,
 )
 
@@ -38,6 +41,7 @@ PAPER_FULL = Paper(
     "https://arxiv.org/abs/2403.00001",
     datetime.date(2024, 3, 5),
     "Ada Lovelace, et al.",
+    ("foundation-models", "probabilistic"),
     (Link("Official Code - A", "https://example.com/code-a"),),
     "NeurIPS 2024 Workshop",
 )
@@ -46,6 +50,7 @@ PAPER_PLAIN = Paper(
     "https://example.com/b",
     datetime.date(2023, 1, 2),
     "Alan Turing, et al.",
+    ("survey",),
 )
 
 
@@ -106,6 +111,7 @@ class PaperRecordTest(unittest.TestCase):
                 "url": "https://arxiv.org/abs/2403.00001",
                 "date": "2024-03-05",
                 "authors": "Ada Lovelace, et al.",
+                "topics": ["foundation-models", "probabilistic"],
                 "venue": "NeurIPS 2024 Workshop",
                 "venue_name": "NeurIPS",
                 "links": [{"label": "Official Code - A", "url": "https://example.com/code-a"}],
@@ -120,6 +126,7 @@ class PaperRecordTest(unittest.TestCase):
                 "url": "https://example.com/b",
                 "date": "2023-01-02",
                 "authors": "Alan Turing, et al.",
+                "topics": ["survey"],
             },
         )
 
@@ -129,6 +136,18 @@ class PaperRecordTest(unittest.TestCase):
         self.assertTrue(text.endswith("\n"))
         data = json.loads(text)
         self.assertEqual([paper["title"] for paper in data["papers"]], [PAPER_FULL.title, PAPER_PLAIN.title])
+
+    def test_site_data_lists_every_topic_with_its_label_and_group(self):
+        data = json.loads(site_data([PAPER_PLAIN]))
+
+        self.assertEqual(data["topics"], topic_records())
+        self.assertEqual([topic["key"] for topic in data["topics"]], list(TOPICS))
+        self.assertEqual(
+            data["topics"][0],
+            {"key": "foundation-models", "label": "Foundation models", "group": "Model families"},
+        )
+        groups = [topic["group"] for topic in data["topics"]]
+        self.assertEqual(list(dict.fromkeys(groups)), [group for group, _ in TOPIC_GROUPS])
 
 
 class ModelRecordTest(unittest.TestCase):
@@ -290,7 +309,7 @@ class SiteFilesTest(unittest.TestCase):
         generated = {data for _, _, data in self.PAGES}
         for page, script, data in self.PAGES:
             with self.subTest(page=page):
-                refs = re.findall(r'(?:href|src)="([^"#:]+)"', self.read(page))
+                refs = re.findall(r'(?:href|src)="([^"#:?]+)(?:\?[^"#:]*)?"', self.read(page))
                 self.assertIn(script, refs)
                 missing = sorted(
                     ref
@@ -307,6 +326,12 @@ class SiteFilesTest(unittest.TestCase):
                 nav = re.search(r'<nav class="site-nav".*?</nav>', self.read(page), re.DOTALL).group()
                 self.assertEqual(re.findall(r'href="([^"]+)"', nav), ["./", "models.html"])
                 self.assertEqual(nav.count('aria-current="page"'), 1)
+
+    def test_models_page_links_to_a_topic_that_exists(self):
+        topics = re.findall(r'href="\./\?topic=([^"]+)"', self.read("models.html"))
+
+        self.assertEqual(topics, ["foundation-models"])
+        self.assertIn(topics[0], TOPICS)
 
 
 class ModelsPageTest(unittest.TestCase):

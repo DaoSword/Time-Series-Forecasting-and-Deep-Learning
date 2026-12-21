@@ -17,7 +17,7 @@ A curated, searchable list of deep learning papers and resources for time series
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/website-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="assets/website-light.png" />
-    <img alt="The website, searching the papers for foundation model" src="assets/website-light.png" width="860" />
+    <img alt="The website, showing the papers on foundation models" src="assets/website-light.png" width="860" />
   </picture>
 </a>
 
@@ -26,7 +26,7 @@ A curated, searchable list of deep learning papers and resources for time series
 ## What Is Here
 
 - **Papers from 2017 to today**, newest first. Each one has its first author and date, and where they exist its publication venue and official code.
-- **A [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** that searches the papers by keyword and filters them by year, venue and code availability.
+- **A [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** that searches the papers by keyword and filters them by topic, year, venue and code availability.
 - **A [reading path](#Start-Here)** through the papers that shaped the field, for anyone new to it.
 - **A [comparison of time series foundation models](#Foundation-Model-Comparison):** architecture, size, pretraining data, inputs, forecast type and license, each checked against the paper, the model card and the license file. On the website it is a [table you can sort and filter](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/models.html).
 - **More than papers:** [benchmarks](#Benchmarks), [libraries](#Libraries), [datasets](#Datasets), [courses](#Courses), [books](#Books), [competitions](#Competitions) and [tutorials](#Tutorials).

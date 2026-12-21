@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Time Series Forecasting and Deep Learning: searchable paper list</title>
-  <meta name="description" content="Search a curated list of research papers on time series forecasting with deep learning. Filter by keyword, year, venue and code availability.">
+  <meta name="description" content="Search a curated list of research papers on time series forecasting with deep learning. Filter by keyword, topic, year, venue and code availability.">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Time Series Forecasting and Deep Learning">
-  <meta property="og:description" content="Search a curated list of research papers on time series forecasting with deep learning. Filter by keyword, year, venue and code availability.">
+  <meta property="og:description" content="Search a curated list of research papers on time series forecasting with deep learning. Filter by keyword, topic, year, venue and code availability.">
   <meta property="og:url" content="https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/">
   <link rel="canonical" href="https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -24,7 +24,7 @@
       </nav>
       <p class="eyebrow">Curated paper list</p>
       <h1>Time Series Forecasting and Deep Learning</h1>
-      <p class="lead">Research papers on time series forecasting with deep learning, and on adjacent tasks such as anomaly detection, imputation and representation learning. Search them by keyword, year and venue.</p>
+      <p class="lead">Research papers on time series forecasting with deep learning, and on adjacent tasks such as anomaly detection, imputation and representation learning. Search them by keyword, or filter them by topic, year and venue.</p>
       <ul class="stats" id="stats" hidden>
         <li><strong id="stat-papers"></strong> papers</li>
         <li><strong id="stat-venues"></strong> with a venue</li>
@@ -43,12 +43,18 @@
   </header>
 
   <main class="wrap">
-    <form class="filters" id="filters" role="search">
+    <form class="filters compact" id="filters" role="search">
       <label class="search">
         <span class="visually-hidden">Search papers</span>
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.68 11.74a6 6 0 1 1 1.06-1.06l3.04 3.04a.75.75 0 1 1-1.06 1.06l-3.04-3.04ZM11.5 7a4.5 4.5 0 1 0-9 0 4.5 4.5 0 0 0 9 0Z"/></svg>
         <input type="search" id="q" placeholder="Search titles, authors and venues" autocomplete="off" spellcheck="false">
         <kbd title="Press / to search">/</kbd>
+      </label>
+      <label class="field">
+        <span>Topic</span>
+        <select id="topic">
+          <option value="">All topics</option>
+        </select>
       </label>
       <label class="field">
         <span>Venue</span>

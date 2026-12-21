@@ -11,6 +11,7 @@
 
   const el = {
     q: document.getElementById("q"),
+    topic: document.getElementById("topic"),
     venue: document.getElementById("venue"),
     sort: document.getElementById("sort"),
     code: document.getElementById("code"),
@@ -22,9 +23,10 @@
     stats: document.getElementById("stats"),
   };
 
-  const state = { q: "", year: "", venue: "", code: false, sort: "newest" };
+  const state = { q: "", year: "", topic: "", venue: "", code: false, sort: "newest" };
   let papers = [];
   let years = [];
+  let topicLabels = new Map();
   let venueValues = new Set();
   let yearButtons = new Map();
   let shown = PAGE_SIZE;
@@ -48,10 +50,16 @@
   function prepare(paper) {
     const links = paper.links || [];
     paper.links = links;
+    paper.topics = (paper.topics || []).filter((topic) => topicLabels.has(topic));
     paper.year = paper.date.slice(0, 4);
     paper.hasCode = links.some((link) => CODE_LABEL.test(link.label));
     paper.search = normalize(
-      [paper.title, paper.authors, paper.venue || "", paper.year].concat(links.map((link) => link.label)).join(" ")
+      [paper.title, paper.authors, paper.venue || "", paper.year]
+        .concat(
+          links.map((link) => link.label),
+          paper.topics.map((topic) => topicLabels.get(topic))
+        )
+        .join(" ")
     );
     return paper;
   }
@@ -62,6 +70,7 @@
 
   function matches(paper, words) {
     if (state.code && !paper.hasCode) return false;
+    if (state.topic && !paper.topics.includes(state.topic)) return false;
     if (state.venue === NO_VENUE && paper.venue) return false;
     if (state.venue && state.venue !== NO_VENUE && paper.venue_name !== state.venue) return false;
     return words.every((word) => paper.search.includes(word));
@@ -105,6 +114,11 @@
     return nodes;
   }
 
+  function showFromTop() {
+    update(true);
+    window.scrollTo({ top: document.querySelector("main").offsetTop });
+  }
+
   function paperItem(paper, words) {
     const item = node("li", "paper");
 
@@ -126,12 +140,30 @@
       venue.title = `Show only ${paper.venue_name} papers`;
       venue.addEventListener("click", () => {
         state.venue = paper.venue_name;
-        update(true);
-        window.scrollTo({ top: document.querySelector("main").offsetTop });
+        showFromTop();
       });
       meta.append(venue);
     }
     item.append(meta);
+
+    if (paper.topics.length) {
+      const list = node("ul", "paper-topics");
+      for (const topic of paper.topics) {
+        const label = topicLabels.get(topic);
+        const button = node("button", "topic", label);
+        button.type = "button";
+        button.title = `Show only papers on this topic: ${label}`;
+        button.setAttribute("aria-pressed", String(state.topic === topic));
+        button.addEventListener("click", () => {
+          state.topic = state.topic === topic ? "" : topic;
+          showFromTop();
+        });
+        const entry = node("li");
+        entry.append(button);
+        list.append(entry);
+      }
+      item.append(list);
+    }
 
     if (paper.links.length) {
       const list = node("ul", "paper-links");
@@ -165,6 +197,7 @@
     const params = new URLSearchParams();
     if (state.q.trim()) params.set("q", state.q.trim());
     if (state.year) params.set("year", state.year);
+    if (state.topic) params.set("topic", state.topic);
     if (state.venue) params.set("venue", state.venue);
     if (state.code) params.set("code", "1");
     if (state.sort !== "newest") params.set("sort", state.sort);
@@ -175,10 +208,12 @@
   function readUrl() {
     const params = new URLSearchParams(location.search);
     const year = params.get("year") || "";
+    const topic = params.get("topic") || "";
     const venue = params.get("venue") || "";
     const sort = params.get("sort") || "";
     state.q = params.get("q") || "";
     state.year = years.includes(year) ? year : "";
+    state.topic = topicLabels.has(topic) ? topic : "";
     state.venue = venueValues.has(venue) ? venue : "";
     state.code = params.get("code") === "1";
     state.sort = SORTS.includes(sort) ? sort : "newest";
@@ -186,6 +221,7 @@
 
   function syncControls() {
     if (el.q.value !== state.q) el.q.value = state.q;
+    el.topic.value = state.topic;
     el.venue.value = state.venue;
     el.sort.value = state.sort;
     el.code.checked = state.code;
@@ -207,7 +243,7 @@
     const visible = list.slice(0, shown);
     el.papers.replaceChildren(...visible.map((paper) => paperItem(paper, words)));
 
-    const filtered = Boolean(words.length || state.year || state.venue || state.code);
+    const filtered = Boolean(words.length || state.year || state.topic || state.venue || state.code);
     if (!list.length) {
       el.count.textContent = "No papers match these filters.";
     } else if (filtered) {
@@ -222,6 +258,23 @@
     el.more.textContent = `Show ${Math.min(PAGE_SIZE, remaining)} more`;
 
     writeUrl();
+  }
+
+  function buildTopics(topics) {
+    const counts = new Map();
+    for (const paper of papers) {
+      for (const topic of paper.topics) counts.set(topic, (counts.get(topic) || 0) + 1);
+    }
+    let optgroup;
+    for (const topic of topics) {
+      if (!counts.has(topic.key)) continue;
+      if (!optgroup || optgroup.label !== topic.group) {
+        optgroup = document.createElement("optgroup");
+        optgroup.label = topic.group;
+        el.topic.append(optgroup);
+      }
+      optgroup.append(new Option(`${topic.label} (${counts.get(topic.key)})`, topic.key));
+    }
   }
 
   function buildVenues() {
@@ -284,6 +337,10 @@
       state.q = el.q.value;
       update(true);
     });
+    el.topic.addEventListener("change", () => {
+      state.topic = el.topic.value;
+      update(true);
+    });
     el.venue.addEventListener("change", () => {
       state.venue = el.venue.value;
       update(true);
@@ -297,7 +354,7 @@
       update(true);
     });
     el.reset.addEventListener("click", () => {
-      Object.assign(state, { q: "", year: "", venue: "", code: false });
+      Object.assign(state, { q: "", year: "", topic: "", venue: "", code: false });
       update(true);
     });
     el.more.addEventListener("click", () => {
@@ -339,7 +396,9 @@
       showLoadError();
       return;
     }
+    topicLabels = new Map((data.topics || []).map((topic) => [topic.key, topic.label]));
     papers = data.papers.map(prepare);
+    buildTopics(data.topics || []);
     buildVenues();
     buildYears();
     buildStats();
