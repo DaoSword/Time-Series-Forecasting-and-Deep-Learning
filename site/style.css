@@ -127,7 +127,8 @@ a:hover {
 }
 
 .site-nav a[aria-current="page"] {
-  background: var(--accent-soft);
+  background: var(--bg);
+  box-shadow: inset 0 0 0 1px var(--border);
   color: var(--accent);
 }
 
@@ -309,6 +310,10 @@ main {
   color: var(--text);
   font: inherit;
   font-size: 0.95rem;
+}
+
+.wide .field select {
+  max-width: 16rem;
 }
 
 .check {
@@ -881,6 +886,14 @@ footer p {
 
   .wide .field {
     flex-basis: 40%;
+  }
+
+  .wide .search + .field {
+    flex-basis: 100%;
+  }
+
+  .wide .field select {
+    max-width: none;
   }
 
   .checks {
