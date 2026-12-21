@@ -71,6 +71,7 @@ The table in the Foundation Model Comparison section of `README.md` is generated
   inputs: "Multivariate, covariates"
   output: "Quantiles"
   license: "Apache-2.0"
+  commercial_use: "Allowed"
   note: "One or two sentences about what a reader would otherwise get wrong."
   links:
     - label: "Weights"
@@ -89,6 +90,11 @@ The table in the Foundation Model Comparison section of `README.md` is generated
 - **`inputs`.** What the pretrained model reads without fine-tuning: `Univariate`, `Univariate, covariates`, `Multivariate` or `Multivariate, covariates`.
 - **`output`.** The form of the forecast: `Point`, `Intervals`, `Quantiles`, `Samples` or `Distribution`. The Foundation Model Comparison section of `README.md` explains each value.
 - **`license`.** The license of the released weights, which can differ from the license of the code. Write `Proprietary` when no weights are released.
+- **`commercial_use`.** What the license of the weights means for commercial use. The website shows it as a label and filters by it.
+  - `Allowed`: the license allows commercial use, as Apache-2.0 and MIT do.
+  - `Limited`: the license allows it only under a condition, such as a revenue limit. State the condition in `note`.
+  - `Not allowed`: the license is for non-commercial use.
+  - `API only`: no weights are released, so `license` is `Proprietary`.
 - **`note`.** Optional. It is printed under the table. Use it for a restriction in the license or another fact that the cells cannot hold.
 - **`links`.** Optional. Use the labels `Weights`, `Code` and `API`.
 
@@ -111,7 +117,7 @@ The Start Here section is a hand-picked reading path, kept short on purpose. Eve
 
 ## The website
 
-The [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/) is built from the same `data/papers.yaml` and is redeployed whenever the data changes on `main`, so a paper needs no extra step to appear there. Its page, styles and script are the static files in `site/`. To preview it locally:
+The [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/) is built from the same data files and is redeployed whenever they change on `main`, so a paper or a model needs no extra step to appear there. It has two pages: the paper search, built from `data/papers.yaml`, and the [foundation model comparison](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/models.html), built from `data/foundation_models.yaml`. Their pages, styles and scripts are the static files in `site/`. To preview it locally:
 
 ```bash
 python3 scripts/build_site.py

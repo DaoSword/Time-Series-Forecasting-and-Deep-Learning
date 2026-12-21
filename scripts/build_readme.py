@@ -78,10 +78,13 @@ MODEL_REQUIRED_KEYS = (
     "inputs",
     "output",
     "license",
+    "commercial_use",
 )
 MODEL_OPTIONAL_KEYS = ("note", "links")
 MODEL_INPUTS = ("Univariate", "Univariate, covariates", "Multivariate", "Multivariate, covariates")
 MODEL_OUTPUTS = ("Point", "Intervals", "Quantiles", "Samples", "Distribution")
+MODEL_COMMERCIAL_USE = ("Allowed", "Limited", "Not allowed", "API only")
+MODEL_NO_WEIGHTS_LICENSE = "Proprietary"
 # Nine columns do not fit the width of a README on GitHub, so related values share a cell.
 MODEL_COLUMNS = (
     "Model",
@@ -129,6 +132,7 @@ class Model:
     inputs: str
     output: str
     license: str
+    commercial_use: str
     links: tuple[Link, ...] = ()
     note: str | None = None
 
@@ -300,12 +304,28 @@ def _parse_model(node: yaml.Node, value: object, errors: list[str]) -> Model | N
     if not isinstance(value["released"], str) or not RELEASED_RE.match(value["released"]):
         errors.append(f'line {line}: `released` must be a month written as "YYYY-MM"')
         valid = False
-    for key, allowed in (("inputs", MODEL_INPUTS), ("output", MODEL_OUTPUTS)):
+    for key, allowed in (
+        ("inputs", MODEL_INPUTS),
+        ("output", MODEL_OUTPUTS),
+        ("commercial_use", MODEL_COMMERCIAL_USE),
+    ):
         if value[key] not in allowed:
             choices = ", ".join(f"`{choice}`" for choice in allowed)
             errors.append(f"line {line}: `{key}` must be one of {choices}")
             valid = False
+    if (value["license"] == MODEL_NO_WEIGHTS_LICENSE) != (value["commercial_use"] == "API only"):
+        errors.append(
+            f"line {line}: `commercial_use` must be `API only` when `license` is "
+            f"`{MODEL_NO_WEIGHTS_LICENSE}`, and only then"
+        )
+        valid = False
     if "note" in value and not _check_text(value["note"], "note", line, errors):
+        valid = False
+    if value["commercial_use"] == "Limited" and "note" not in value:
+        errors.append(
+            f"line {line}: a model with `commercial_use: Limited` needs a `note` that "
+            "states the limit"
+        )
         valid = False
 
     links: tuple[Link, ...] | None = ()
@@ -326,6 +346,7 @@ def _parse_model(node: yaml.Node, value: object, errors: list[str]) -> Model | N
         value["inputs"],
         value["output"],
         value["license"],
+        value["commercial_use"],
         links,
         value.get("note"),
     )

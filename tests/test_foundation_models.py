@@ -38,6 +38,7 @@ MODEL_NEW = Model(
     "Multivariate, covariates",
     "Quantiles",
     "Apache-2.0",
+    "Allowed",
     (
         Link("Weights", "https://example.com/weights"),
         Link("Code", "https://example.com/code"),
@@ -55,6 +56,7 @@ MODEL_API = Model(
     "Univariate",
     "Point",
     "Proprietary",
+    "API only",
 )
 MODEL_OLD = Model(
     "Older Model",
@@ -67,6 +69,7 @@ MODEL_OLD = Model(
     "Univariate",
     "Samples",
     "MIT",
+    "Allowed",
     (Link("Weights", "https://example.com/older-weights"),),
 )
 MODELS = [MODEL_NEW, MODEL_API, MODEL_OLD]
@@ -82,6 +85,7 @@ VALID_MODELS = MODELS_HEADER + """
   inputs: "Multivariate, covariates"
   output: "Quantiles"
   license: "Apache-2.0"
+  commercial_use: "Allowed"
   note: "The larger size is `Model-New-L`."
   links:
     - label: "Weights"
@@ -99,6 +103,7 @@ VALID_MODELS = MODELS_HEADER + """
   inputs: "Univariate"
   output: "Point"
   license: "Proprietary"
+  commercial_use: "API only"
 
 - name: "Older Model"
   organization: "Lab C"
@@ -110,6 +115,7 @@ VALID_MODELS = MODELS_HEADER + """
   inputs: "Univariate"
   output: "Samples"
   license: "MIT"
+  commercial_use: "Allowed"
   links:
     - label: "Weights"
       url: "https://example.com/older-weights"
@@ -173,6 +179,29 @@ class LoadModelsTests(unittest.TestCase):
 
         self.assert_data_error(
             data, "`inputs` must be one of `Univariate`", "`output` must be one of `Point`"
+        )
+
+    def test_rejects_commercial_use_outside_the_vocabulary(self) -> None:
+        data = VALID_MODELS.replace('commercial_use: "Allowed"\n  links', 'commercial_use: "Yes"\n  links')
+
+        self.assert_data_error(data, "`commercial_use` must be one of `Allowed`, `Limited`")
+
+    def test_api_only_goes_with_a_proprietary_license_and_only_with_it(self) -> None:
+        message = "`commercial_use` must be `API only` when `license` is `Proprietary`"
+        weights_as_api = VALID_MODELS.replace('"Allowed"\n  links', '"API only"\n  links')
+        proprietary_as_allowed = VALID_MODELS.replace('"API only"', '"Allowed"')
+
+        for data in (weights_as_api, proprietary_as_allowed):
+            self.assertNotEqual(data, VALID_MODELS)
+            self.assert_data_error(data, message)
+
+    def test_limited_commercial_use_needs_a_note(self) -> None:
+        data = VALID_MODELS.replace('commercial_use: "Allowed"\n  links', 'commercial_use: "Limited"\n  links')
+
+        self.assert_data_error(data, "`commercial_use: Limited` needs a `note`")
+        self.assertEqual(
+            load_models(VALID_MODELS.replace('"Allowed"\n  note', '"Limited"\n  note'))[0].commercial_use,
+            "Limited",
         )
 
     def test_rejects_text_that_breaks_the_table(self) -> None:
