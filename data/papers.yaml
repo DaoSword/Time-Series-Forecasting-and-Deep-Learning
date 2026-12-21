@@ -1821,7 +1821,7 @@
     - label: "Official Code - TimeSeriesExamAgent"
       url: "https://github.com/magwiazda/TimeSeriesExamAgent"
 
-- title: "AlphaCast: A Human Wisdom-LLM Intelligence Co-Reasoning Framework for Interactive Time Series Forecasting"
+- title: "AlphaCast: A Human Wisdom-LLM Intelligence Co-Reasoning Framework for Time Series Forecasting"
   url: "https://arxiv.org/abs/2511.08947"
   date: 2026-04-10
   authors: "Xiaohan Zhang, et al."
@@ -2668,7 +2668,7 @@
     - label: "Official Code - MDMLP-EIA"
       url: "https://github.com/zh1985csuccsu/MDMLP-EIA"
 
-- title: "CaReTS: A Multi-Task Framework Unifying Classification and Regression for Time Series Forecasting"
+- title: "Trend-Aware Multi-Task Learning for Short-Term Energy Forecasting"
   url: "https://arxiv.org/abs/2511.09789"
   date: 2025-11-12
   authors: "Fulong Yao, et al."
@@ -2938,7 +2938,7 @@
     - label: "Official Code - ShifTS"
       url: "https://github.com/AdityaLab/ShifTS"
 
-- title: "Time Series Foundation Models: Benchmarking Challenges and Requirements"
+- title: "Rethinking Evaluation in the Era of Time Series Foundation Models: (Un)known Information Leakage Challenges"
   url: "https://arxiv.org/abs/2510.13654"
   date: 2025-10-15
   authors: "Marcel Meyer, et al."
@@ -3053,7 +3053,7 @@
     - label: "Official Code - DPANet"
       url: "https://github.com/hit636/DPANet"
 
-- title: "DAG: A Dual Causal Network for Time Series Forecasting with Exogenous Variables"
+- title: "DAG: A Dual Correlation Network for Time Series Forecasting with Exogenous Variables"
   url: "https://arxiv.org/abs/2509.14933"
   date: 2025-09-18
   authors: "Xiangfei Qiu, et al."
@@ -3363,10 +3363,10 @@
     - label: "Official Code - SKOLR"
       url: "https://github.com/networkslab/SKOLR"
 
-- title: "Time Series Forecasting as Reasoning: A Slow-Thinking Approach with Reinforced LLMs"
+- title: "Time Series Forecasting via Reasoning: A Slow-Thinking Approach with Reinforcement Fine-Tuned LLMs"
   url: "https://arxiv.org/abs/2506.10630"
   date: 2025-06-12
-  authors: "Yucong Luo, et al."
+  authors: "Yitong Zhou, et al."
   venue: "CIKM 2026"
   topics: [llm, training]
   links:
@@ -3516,7 +3516,7 @@
     - label: "Official Code - VIMTS"
       url: "https://github.com/WHU-HZY/VIMTS"
 
-- title: "K2 VAE: A Koopman-Kalman Enhanced Variational AutoEncoder for Probabilistic Time Series Forecasting"
+- title: "K²VAE: A Koopman-Kalman Enhanced Variational AutoEncoder for Probabilistic Time Series Forecasting"
   url: "https://arxiv.org/abs/2505.23017"
   date: 2025-05-30
   authors: "Xingjian Wu, et al."
@@ -3553,7 +3553,7 @@
   venue: "NeurIPS 2025"
   topics: [foundation-models, efficiency]
 
-- title: "Explainable Multi-modal Time Series Prediction with LLM-in-the-Loop"
+- title: "TimeXL: Explainable Multi-modal Time Series Prediction with LLM-in-the-Loop"
   url: "https://arxiv.org/abs/2503.01013"
   date: 2025-05-27
   authors: "Yushan Jiang, et al."
@@ -4235,14 +4235,14 @@
   venue: "AAAI 2025"
   topics: [transformers]
 
-- title: "AverageLinear: Enhance Long-Term Time series forcasting with simple averaging"
+- title: "AverageTime: Enhance Long-Term Time Series Forecasting with Simple Averaging"
   url: "https://arxiv.org/abs/2412.20727"
   date: 2024-12-30
   authors: "Gaoxiang Zhao, et al."
   topics: [multivariate]
   links:
-    - label: "Official Code - AverageLinear"
-      url: "https://github.com/UniqueoneZ/AverageLinear"
+    - label: "Official Code - AverageTime"
+      url: "https://github.com/UniqueoneZ/AverageTime"
 
 - title: "TimeRAF: Retrieval-Augmented Foundation model for Zero-shot Time Series Forecasting"
   url: "https://arxiv.org/abs/2412.20810"
@@ -4361,7 +4361,7 @@
     - label: "Official Code - ARMD"
       url: "https://github.com/daxin007/ARMD"
 
-- title: "Rethinking Time Series Forecasting with LLMs via Nearest Neighbor Contrastive Learning"
+- title: "NeST: Neighborhood-aware semantic alignment and temporal modulation for LLM based time series forecasting"
   url: "https://arxiv.org/abs/2412.04806"
   date: 2024-12-06
   authors: "Jayanie Bogahawatte, et al."
@@ -4384,7 +4384,7 @@
     - label: "Official Code"
       url: "https://github.com/OrigamiSL/A2A"
 
-- title: "Disentangled Interpretable Representation for Efficient Long-term Time Series Forecasting"
+- title: "Disentangled Parameter-Efficient Linear Model for Long-Term Time Series Forecasting"
   url: "https://arxiv.org/abs/2411.17257"
   date: 2024-11-26
   authors: "Yuang Zhao, et al."
@@ -4503,7 +4503,7 @@
   venue: "ICML 2025"
   topics: [foundation-models]
 
-- title: "FlexTSF: A Universal Forecasting Model for Time Series with Variable Regularities"
+- title: "FlexTSF: A Flexible Forecasting Model for Time Series with Variable Regularities"
   url: "https://arxiv.org/abs/2410.23160"
   date: 2024-10-30
   authors: "Jingge Xiao, et al."
@@ -4636,7 +4636,7 @@
   venue: "ICLR 2025"
   topics: [foundation-models, transformers, multivariate]
 
-- title: "Autoregressive Moving-average Attention Mechanism for Time Series Forecasting"
+- title: "WAVE: Weighted Autoregressive Varying Gate for Time Series Forecasting"
   url: "https://arxiv.org/abs/2410.03159"
   date: 2024-10-04
   authors: "Jiecheng Lu, et al."
@@ -4790,7 +4790,7 @@
     - label: "Official Code - LIFT"
       url: "https://github.com/sjtu-dmtai/lift"
 
-- title: "Bidirectional Generative Pre-training for Improving Time Series Representation Learning"
+- title: "Bidirectional Generative Pre-training for Improving Healthcare Time-series Representation Learning"
   url: "https://arxiv.org/abs/2402.09558"
   date: 2024-08-11
   authors: "Ziyang Song, et al."
@@ -4905,7 +4905,7 @@
   venue: "ICML 2024"
   topics: [training]
 
-- title: "ViTime: A Visual Intelligence-Based Foundation Model for Time Series Forecasting"
+- title: "ViTime: Foundation Model for Time Series Forecasting Powered by Vision Intelligence"
   url: "https://arxiv.org/abs/2407.07311"
   date: 2024-07-10
   authors: "Luoxiao Yang, et al."
@@ -4991,7 +4991,7 @@
     - label: "Official Code - DeciMamba"
       url: "https://github.com/assafbk/decimamba"
 
-- title: "Understanding Different Design Choices in Training Large Time Series Models"
+- title: "LTSM-Bundle: A Toolbox and Benchmark on Large Language Models for Time Series Forecasting"
   url: "https://arxiv.org/abs/2406.14045"
   date: 2024-06-20
   authors: "Yu-Neng Chuang, et al."
@@ -5051,7 +5051,7 @@
     - label: "Official Code - SOFTS"
       url: "https://github.com/secilia-cxy/softs"
 
-- title: "Time-MMD: A New Multi-Domain Multimodal Dataset for Time Series Analysis"
+- title: "Time-MMD: Multi-Domain Multimodal Dataset for Time Series Analysis"
   url: "https://arxiv.org/abs/2406.08627"
   date: 2024-06-12
   authors: "Haoxin Liu, et al."
@@ -5081,7 +5081,7 @@
     - label: "Official Code - Calibration-CDS"
       url: "https://github.com/half111/calibration_cds"
 
-- title: "When and How: Learning Identifiable Latent States for Nonstationary Time Series Forecasting"
+- title: "Nonstationary Time Series Forecasting via Unknown Distribution Adaptation"
   url: "https://arxiv.org/abs/2402.12767"
   date: 2024-06-07
   authors: "Zijian Li, et al."
@@ -5153,7 +5153,7 @@
     - label: "Official Code - SeqSNN"
       url: "https://github.com/microsoft/seqsnn"
 
-- title: "UNITS: A Unified Multi-Task Time Series Model"
+- title: "UniTS: A Unified Multi-Task Time Series Model"
   url: "https://arxiv.org/abs/2403.00131"
   date: 2024-05-29
   authors: "Shanghua Gao, et al."
@@ -5279,7 +5279,7 @@
     - label: "Official Code - T-Rep"
       url: "https://github.com/let-it-care/t-rep"
 
-- title: "A Survey of Time Series Foundation Models: Generalizing Time Series Representation with Large Language Model"
+- title: "Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey"
   url: "https://arxiv.org/abs/2405.02358"
   date: 2024-05-07
   authors: "Jiexia Ye, et al."
@@ -5691,7 +5691,7 @@
   authors: "Yuan Gao, et al."
   topics: [generative, training, finance]
 
-- title: "Position Paper: What Can Large Language Models Tell Us about Time Series Analysis"
+- title: "Position: What Can Large Language Models Tell Us about Time Series Analysis"
   url: "https://arxiv.org/abs/2402.02713"
   date: 2024-02-05
   authors: "Ming Jin, et al."
@@ -6014,7 +6014,7 @@
     - label: "Official Code - Basisformer"
       url: "https://github.com/nzl5116190/basisformer"
 
-- title: "ProNet: Progressive Neural Network for Multi-Horizon Time Series Forecasting"
+- title: "Progressive Neural Network for Multi-Horizon Time Series Forecasting"
   url: "https://arxiv.org/abs/2310.19322"
   date: 2023-10-30
   authors: "Yang Lin"
@@ -6122,7 +6122,7 @@
     - label: "Official Code - Time-LLM"
       url: "https://github.com/kimmeen/time-llm"
 
-- title: "Modality-aware Transformer for Time series Forecasting"
+- title: "Modality-aware Transformer for Financial Time series Forecasting"
   url: "https://arxiv.org/abs/2310.01232"
   date: 2023-10-02
   authors: "Hajar Emami, et al."
@@ -6194,7 +6194,7 @@
     - label: "Official Code - TFDNet"
       url: "https://github.com/YuxiaoLuo0013/TFDNet"
 
-- title: "Easy attention: A simple self-attention mechanism for transformer-based time-series reconstruction and prediction"
+- title: "Easy attention: A simple attention mechanism for temporal predictions with transformers"
   url: "https://arxiv.org/abs/2308.12874"
   date: 2023-08-24
   authors: "Marcial Sanchis-Agudo, et al."
@@ -6389,7 +6389,7 @@
     - label: "Official Code - SAITS"
       url: "https://github.com/WenjieDu/SAITS"
 
-- title: "SageFormer: Series-Aware Graph-Enhanced Transformers for Multivariate Time Series Forecasting"
+- title: "SageFormer: Series-Aware Framework for Long-term Multivariate Time Series Forecasting"
   url: "https://arxiv.org/abs/2307.01616"
   date: 2023-07-04
   authors: "Zhenwei Zhang, et al."
@@ -6617,7 +6617,7 @@
     - label: "Official Code - GraFITi"
       url: "https://github.com/yalavarthivk/GraFITi"
 
-- title: "Learning Structured Components: Towards Modular and Interpretable Multivariate Time Series Forecasting"
+- title: "Disentangling Structured Components: Towards Adaptive, Interpretable and Scalable Time Series Forecasting"
   url: "https://arxiv.org/abs/2305.13036"
   date: 2023-05-22
   authors: "Jinliang Deng, et al."
@@ -6637,7 +6637,7 @@
     - label: "Official Code - RTSF"
       url: "https://github.com/plumprc/rtsf"
 
-- title: "How Expressive are Spectral-Temporal Graph Neural Networks for Time Series Forecasting?"
+- title: "Towards Expressive Spectral-Temporal Graph Neural Networks for Time Series Forecasting"
   url: "https://arxiv.org/abs/2305.06587"
   date: 2023-05-11
   authors: "Ming Jin, et al."
@@ -6781,7 +6781,7 @@
     - label: "Official Code - OneShotSTL"
       url: "https://github.com/xiao-he/oneshotstl"
 
-- title: "SimTS: Rethinking Contrastive Representation Learning for Time Series Forecasting"
+- title: "Simple Contrastive Representation Learning for Time Series Forecasting"
   url: "https://arxiv.org/abs/2303.18205"
   date: 2023-03-31
   authors: "Xiaochen Zheng, et al."
@@ -6798,7 +6798,7 @@
   venue: "ICASSP 2023"
   topics: [decomposition, training]
 
-- title: "UniTS: A Universal Time Series Analysis Framework with Self-supervised Representation Learning"
+- title: "UniTS: A Universal Time Series Analysis Framework Powered by Self-Supervised Representation Learning"
   url: "https://arxiv.org/abs/2303.13804"
   date: 2023-03-24
   authors: "Zhiyu Liang, et al."
@@ -7126,7 +7126,7 @@
     - label: "Code"
       url: "https://github.com/xiyuanzh/gluonts/tree/tdformer/src/gluonts/nursery/TDformer"
 
-- title: "Put Attention to Temporal Saliency Patterns of Multi-Horizon Time Series"
+- title: "Temporal Saliency Detection Towards Explainable Transformer-based Timeseries Forecasting"
   url: "https://arxiv.org/abs/2212.07771"
   date: 2022-12-15
   authors: "Nghia Duong-Trung, et al."
@@ -7172,7 +7172,7 @@
     - label: "Official Code"
       url: "https://github.com/hrna-ox/camelot-icml"
 
-- title: "CoTMix: Contrastive Domain Adaptation for Time-Series via Temporal Mixup"
+- title: "Contrastive Domain Adaptation for Time-Series via Temporal Mixup"
   url: "https://arxiv.org/abs/2212.01555"
   date: 2022-12-03
   authors: "Emadeldeen Eldele, et al."
@@ -7192,7 +7192,7 @@
     - label: "Official Code"
       url: "https://github.com/zero-coder/fecam"
 
-- title: "MHCCL: Masked Hierarchical Cluster-wise Contrastive Learning for Multivariate Time Series"
+- title: "MHCCL: Masked Hierarchical Cluster-Wise Contrastive Learning for Multivariate Time Series"
   url: "https://arxiv.org/abs/2212.01141"
   date: 2022-12-02
   authors: "Qianwen Meng, et al."
@@ -7202,7 +7202,7 @@
     - label: "Official Code"
       url: "https://github.com/mqwfrog/mhccl"
 
-- title: "CRU: A Novel Neural Architecture for Improving the Predictive Performance of Time-Series Data"
+- title: "Correlation recurrent units: A novel neural architecture for improving the predictive performance of time-series data"
   url: "https://arxiv.org/abs/2211.16653"
   date: 2022-11-30
   authors: "Sunghyun Sim, et al."
@@ -7425,10 +7425,11 @@
     - label: "Official Code - gluonts"
       url: "https://github.com/awslabs/gluonts"
 
-- title: "Generalizable Memory-driven Transformer for Multivariate Long Sequence Time-series Forecasting"
+- title: "Mitigating Data Redundancy to Revitalize Transformer-based Long-Term Time Series Forecasting System"
   url: "https://arxiv.org/abs/2207.07827"
   date: 2022-07-16
-  authors: "Xiaoyun Zhao, et al."
+  authors: "Mingjie Li, et al."
+  venue: "TIST 2026"
   topics: [transformers, training]
   links:
     - label: "Official Code - CLMFormer"
@@ -8233,11 +8234,11 @@
   venue: "ACM Computing Surveys 2021"
   topics: [anomaly-detection, survey]
 
-- title: "On Multivariate Singular Spectrum Analysis and its Variants"
+- title: "On Multivariate Singular Spectrum Analysis: Tensor and Matrix Variants"
   url: "https://arxiv.org/abs/2006.13448"
   date: 2020-06-24
   authors: "Anish Agarwal, et al."
-  venue: "SIGMETRICS 2022"
+  venue: "Operations Research 2026"
   topics: [multivariate, decomposition, irregular]
   links:
     - label: "Official Code - mSSA"
