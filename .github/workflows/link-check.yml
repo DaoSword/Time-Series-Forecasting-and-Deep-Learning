@@ -37,7 +37,8 @@ jobs:
         run: python3 scripts/build_site.py --out _site
 
       # 403 and 429 are accepted because publishers and arXiv return them to
-      # automated clients for pages that load fine in a browser.
+      # automated clients for pages that load fine in a browser. Loopback
+      # addresses are skipped because CONTRIBUTING.md names the local preview.
       - name: Check links
         id: lychee
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
@@ -51,6 +52,7 @@ jobs:
             --retry-wait-time 10
             --timeout 30
             --accept '100..=103,200..=299,403,429'
+            --exclude-loopback
             README.md CONTRIBUTING.md _site/index.html _site/models.html _site/venues/index.html
           output: lychee/out.md
           fail: false
