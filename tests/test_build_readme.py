@@ -8,13 +8,16 @@ from pathlib import Path
 
 from scripts.build_readme import (
     DATA_HEADER,
+    DEFAULT_DATA,
     MAX_TOPICS,
+    MIN_ROUNDUP_PAPERS,
     PAPERS_END,
     PAPERS_START,
     ROOT,
     SITE_URL,
     TOPIC_GROUPS,
     TOPICS,
+    VENUES_PATH,
     DataError,
     Link,
     Paper,
@@ -26,6 +29,9 @@ from scripts.build_readme import (
     render_papers,
     sort_papers,
     update_readme,
+    venue_counts,
+    venue_name,
+    venue_roundups,
 )
 
 
@@ -435,6 +441,111 @@ class BuildTests(unittest.TestCase):
         self.write(VALID_DATA, EXPECTED_README.replace("- [Not a paper]", "* [Not a paper]"))
 
         self.assertEqual(self.run_build(check=True), 1)
+
+
+def venue_paper(number: int, venue: str | None, day: int = 1) -> Paper:
+    return Paper(
+        f"Paper {number}",
+        f"https://example.com/{number}",
+        datetime.date(2024, 1, day),
+        "Ada Lovelace, et al.",
+        ("transformers",),
+        venue=venue,
+    )
+
+
+class VenueTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.big = [venue_paper(number, "Big 2024", day=number) for number in range(1, MIN_ROUNDUP_PAPERS)]
+        self.workshop = venue_paper(10, "Big 2024 Workshop", day=20)
+        self.old = venue_paper(11, "Big 2023")
+        self.small = [venue_paper(12, "Small 2024"), venue_paper(13, "Small 2025")]
+        self.papers = [*self.big, self.workshop, self.old, *self.small, venue_paper(14, None)]
+
+    def test_venue_name_drops_year_and_track(self) -> None:
+        cases = {
+            "ICLR 2026": "ICLR",
+            "NeurIPS 2024 Workshop": "NeurIPS",
+            "EMNLP 2025 Findings": "EMNLP",
+            "ACM Computing Surveys 2021": "ACM Computing Surveys",
+            "Machine Learning: Science and Technology 2025": "Machine Learning: Science and Technology",
+        }
+        for venue, expected in cases.items():
+            with self.subTest(venue=venue):
+                self.assertEqual(venue_name(venue), expected)
+
+    def test_venue_name_keeps_venue_without_a_name_before_the_year(self) -> None:
+        self.assertEqual(venue_name("2025 Symposium"), "2025 Symposium")
+        self.assertEqual(venue_name("Symposium"), "Symposium")
+
+    def test_counts_papers_of_each_venue_largest_first(self) -> None:
+        self.assertEqual(list(venue_counts(self.papers).items()), [("Big", MIN_ROUNDUP_PAPERS + 1), ("Small", 2)])
+
+    def test_equal_counts_are_ordered_by_name(self) -> None:
+        papers = [venue_paper(1, "b 2024"), venue_paper(2, "A 2024"), venue_paper(3, "C 2024")]
+
+        self.assertEqual(list(venue_counts(papers)), ["A", "b", "C"])
+
+    def test_roundup_needs_enough_papers_in_one_year(self) -> None:
+        roundups = venue_roundups(self.papers)
+
+        self.assertEqual(list(roundups), ["Big"])
+        (roundup,) = roundups["Big"]
+        self.assertEqual((roundup.name, roundup.year, roundup.label), ("Big", 2024, "Big 2024"))
+        self.assertEqual(len(roundup.papers), MIN_ROUNDUP_PAPERS)
+
+    def test_roundup_includes_other_tracks_and_is_newest_first(self) -> None:
+        (roundup,) = venue_roundups(self.papers)["Big"]
+
+        self.assertEqual(roundup.papers, (self.workshop, *reversed(self.big)))
+
+    def test_one_paper_fewer_gives_no_roundup(self) -> None:
+        self.assertEqual(venue_roundups(self.papers[1:]), {})
+
+    def test_roundups_of_a_venue_are_newest_year_first(self) -> None:
+        papers = [
+            venue_paper(number, f"Big {year}")
+            for year in (2023, 2025, 2024)
+            for number in range(year * 10, year * 10 + MIN_ROUNDUP_PAPERS)
+        ]
+
+        self.assertEqual([roundup.year for roundup in venue_roundups(papers)["Big"]], [2025, 2024, 2023])
+
+    def test_roundup_path_is_lower_case_with_hyphens(self) -> None:
+        cases = {
+            "NeurIPS 2024": "neurips-2024.html",
+            "ACM Computing Surveys 2021": "acm-computing-surveys-2021.html",
+            "Machine Learning: Science and Technology 2025": "machine-learning-science-and-technology-2025.html",
+        }
+        for venue, expected in cases.items():
+            with self.subTest(venue=venue):
+                papers = [venue_paper(number, venue) for number in range(MIN_ROUNDUP_PAPERS)]
+                ((roundup,),) = venue_roundups(papers).values()
+                self.assertEqual(roundup.path, VENUES_PATH + expected)
+
+    def test_readme_lists_the_roundups_of_each_venue(self) -> None:
+        more = [venue_paper(number, "Big 2025") for number in range(20, 20 + MIN_ROUNDUP_PAPERS)]
+        block = render_papers([*self.papers, *more])
+
+        self.assertIn(f"[venue page]({SITE_URL}{VENUES_PATH})", block)
+        self.assertIn(
+            "\n| Venue | Papers | By year |\n| --- | ---: | --- |\n"
+            f"| Big | {2 * MIN_ROUNDUP_PAPERS + 1} | "
+            f"[2025]({SITE_URL}{VENUES_PATH}big-2025.html) ({MIN_ROUNDUP_PAPERS}) · "
+            f"[2024]({SITE_URL}{VENUES_PATH}big-2024.html) ({MIN_ROUNDUP_PAPERS}) |\n\n### 2024",
+            block,
+        )
+        self.assertNotIn("| Small |", block)
+
+    def test_readme_has_no_venue_table_without_roundups(self) -> None:
+        self.assertNotIn("Papers by venue", render_papers(PAPERS))
+
+    def test_roundups_of_the_list_have_distinct_paths(self) -> None:
+        papers = load_papers(DEFAULT_DATA.read_text(encoding="utf-8"))
+        paths = [roundup.path for roundups in venue_roundups(papers).values() for roundup in roundups]
+
+        self.assertTrue(paths)
+        self.assertEqual(len(set(paths)), len(paths))
 
 
 if __name__ == "__main__":

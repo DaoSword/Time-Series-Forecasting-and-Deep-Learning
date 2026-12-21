@@ -60,6 +60,9 @@ MODELS_NOTE = (
     "Do not edit this section by hand. -->"
 )
 SITE_URL = "https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/"
+VENUES_PATH = "venues/"
+# A venue and year get a roundup page on the website when the list has this many of their papers.
+MIN_ROUNDUP_PAPERS = 5
 TOC_PAPERS_LINE = "- [Papers](#Papers)"
 TOC_YEAR_RE = re.compile(r"^  - \[\d{4}\]\(#\d{4}\)$")
 
@@ -190,6 +193,25 @@ class Model:
     commercial_use: str
     links: tuple[Link, ...] = ()
     note: str | None = None
+
+
+@dataclass(frozen=True)
+class Roundup:
+    """The papers of one venue in one year, such as NeurIPS 2024 with its workshops."""
+
+    name: str
+    year: int
+    papers: tuple[Paper, ...]
+
+    @property
+    def label(self) -> str:
+        return f"{self.name} {self.year}"
+
+    @property
+    def path(self) -> str:
+        """The page of the roundup, from the root of the website."""
+        slug = re.sub(r"[^a-z0-9]+", "-", self.label.lower()).strip("-")
+        return f"{VENUES_PATH}{slug}.html"
 
 
 class DataError(Exception):
@@ -571,6 +593,44 @@ def papers_by_year(papers: Sequence[Paper]) -> dict[int, list[Paper]]:
     return grouped
 
 
+def venue_name(venue: str) -> str:
+    """Return the venue without its year and track: `NeurIPS 2024 Workshop` gives `NeurIPS`."""
+    match = VENUE_YEAR_RE.search(venue)
+    name = venue[: match.start()].strip() if match else ""
+    return name or venue
+
+
+def venue_counts(papers: Sequence[Paper]) -> dict[str, int]:
+    """Count the papers of each venue, largest venue first and then by name."""
+    counts = Counter(venue_name(paper.venue) for paper in papers if paper.venue)
+    return dict(sorted(counts.items(), key=lambda item: (-item[1], item[0].lower())))
+
+
+def venue_roundups(papers: Sequence[Paper]) -> dict[str, list[Roundup]]:
+    """Group the papers of each venue by the year of the venue.
+
+    Keeps the years with at least MIN_ROUNDUP_PAPERS papers, newest first, and
+    the venues that have such a year, in the order of venue_counts.
+    """
+    editions: dict[tuple[str, int], list[Paper]] = {}
+    for paper in sort_papers(papers):
+        if paper.venue:
+            year = int(VENUE_YEAR_RE.search(paper.venue).group())
+            editions.setdefault((venue_name(paper.venue), year), []).append(paper)
+
+    roundups: dict[str, list[Roundup]] = {}
+    for name in venue_counts(papers):
+        years = sorted((year for venue, year in editions if venue == name), reverse=True)
+        kept = [
+            Roundup(name, year, tuple(editions[name, year]))
+            for year in years
+            if len(editions[name, year]) >= MIN_ROUNDUP_PAPERS
+        ]
+        if kept:
+            roundups[name] = kept
+    return roundups
+
+
 def format_date(date: datetime.date) -> str:
     return f"{date.day:02d} {MONTHS[date.month - 1]} {date.year}"
 
@@ -599,6 +659,27 @@ def render_papers(papers: Sequence[Paper]) -> str:
     ]
     if topic_links:
         lines.extend(("", "**Papers by topic**, on the website: " + " · ".join(topic_links)))
+
+    roundups = venue_roundups(papers)
+    if roundups:
+        totals = venue_counts(papers)
+        lines.extend(
+            (
+                "",
+                f"**Papers by venue**, on the website. A year is listed when the list has at least "
+                f"{MIN_ROUNDUP_PAPERS} of its papers. The [venue page]({SITE_URL}{VENUES_PATH}) "
+                "has every venue.",
+                "",
+                "| Venue | Papers | By year |",
+                "| --- | ---: | --- |",
+            )
+        )
+        for name, editions in roundups.items():
+            years = " · ".join(
+                f"[{edition.year}]({SITE_URL}{edition.path}) ({len(edition.papers)})"
+                for edition in editions
+            )
+            lines.append(f"| {name} | {totals[name]} | {years} |")
 
     for year, entries in grouped.items():
         lines.extend(("", f"### {year}"))
@@ -710,7 +791,7 @@ def display_path(path: Path) -> str:
         return str(path)
 
 
-def _join_names(names: Sequence[str]) -> str:
+def join_names(names: Sequence[str]) -> str:
     return names[0] if len(names) == 1 else f"{', '.join(names[:-1])} and {names[-1]}"
 
 
@@ -770,7 +851,7 @@ def build(
                 )
                 status = 1
         if new[readme_path] != old[readme_path]:
-            data_names = _join_names([names[path] for path in data_paths])
+            data_names = join_names([names[path] for path in data_paths])
             print(
                 f"{readme_name} does not match {data_names}. Its generated sections are "
                 f"built from the data: edit the data and run `{BUILD_COMMAND}`.",
@@ -791,7 +872,7 @@ def build(
         counts = f"{len(papers)} papers"
         if models_path is not None:
             counts += f" and {len(models)} foundation models"
-        print(f"{counts}. {_join_names(list(names.values()))} are up to date.")
+        print(f"{counts}. {join_names(list(names.values()))} are up to date.")
     return status
 
 
