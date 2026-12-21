@@ -11,7 +11,7 @@ A curated, searchable list of deep learning papers and resources for time series
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
-**[Search the papers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** · [Compare foundation models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/models.html) · [Start here](#Start-Here) · [Papers](#Papers) · [Libraries](#Libraries) · [Datasets](#Datasets) · [Contribute](#Contributing)
+**[Search the papers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** · [Compare foundation models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/models.html) · [Papers by venue](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/) · [Start here](#Start-Here) · [Papers](#Papers) · [Libraries](#Libraries) · [Datasets](#Datasets) · [Contribute](#Contributing)
 
 <a href="https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/">
   <picture>
@@ -27,6 +27,7 @@ A curated, searchable list of deep learning papers and resources for time series
 
 - **Papers from 2017 to today**, newest first. Each one has its first author and date, and where they exist its publication venue and official code.
 - **A [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/)** that searches the papers by keyword and filters them by topic, year, venue and code availability.
+- **[Venue roundups](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/):** the papers from NeurIPS, ICML, ICLR, AAAI and KDD, one page for each year, grouped by topic.
 - **A [reading path](#Start-Here)** through the papers that shaped the field, for anyone new to it.
 - **A [comparison of time series foundation models](#Foundation-Model-Comparison):** architecture, size, pretraining data, inputs, forecast type and license, each checked against the paper, the model card and the license file. On the website it is a [table you can sort and filter](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/models.html).
 - **More than papers:** [benchmarks](#Benchmarks), [libraries](#Libraries), [datasets](#Datasets), [courses](#Courses), [books](#Books), [competitions](#Competitions) and [tutorials](#Tutorials).

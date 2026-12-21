@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="$heading">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$url">
+  <link rel="canonical" href="$url">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav class="site-nav" aria-label="Pages">
+        <a href="../">Papers</a>
+        <a href="../models.html">Foundation models</a>
+        <a href="./" aria-current="$current">Venues</a>
+      </nav>
+      <p class="eyebrow">$eyebrow</p>
+      <h1>$heading</h1>
+      <p class="lead">$lead</p>
+      <ul class="stats">
+$stats
+      </ul>
+      <p class="actions">
+        <a class="button primary" href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
+          Star on GitHub
+        </a>
+$actions
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap">
+$main
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        Maintained on <a href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning">GitHub</a>.
+        The list is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        and is available as <a href="../papers.json">JSON</a>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

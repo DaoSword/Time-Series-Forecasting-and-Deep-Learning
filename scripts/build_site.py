@@ -3,7 +3,8 @@
 
 Copies the static files in site/ to the output directory and writes the data
 next to them, as papers.json and models.json, which the pages load in the
-browser.
+browser. Also writes the venue pages, which are built from the papers and the
+page template in site/templates/.
 """
 
 from __future__ import annotations
@@ -23,32 +24,31 @@ from build_readme import (  # noqa: E402
     DEFAULT_MODELS,
     ROOT,
     TOPIC_GROUPS,
-    VENUE_YEAR_RE,
+    VENUES_PATH,
     DataError,
     Model,
     Paper,
     display_path,
+    join_names,
     load_models,
     load_papers,
     sort_models,
     sort_papers,
+    venue_name,
 )
+from venue_pages import venue_pages  # noqa: E402
 
 
 DEFAULT_SITE = ROOT / "site"
 DEFAULT_OUT = ROOT / "_site"
 DATA_FILE = "papers.json"
 MODELS_FILE = "models.json"
+# Page templates are filled in by the build and are not pages themselves.
+TEMPLATES_DIR = "templates"
+VENUES_TEMPLATE = "venues.html"
 
 PARAMETER_COUNT_RE = re.compile(r"(?<![\w.])(\d+(?:\.\d+)?)([KMB])\b")
 PARAMETER_UNITS = {"K": 10**3, "M": 10**6, "B": 10**9}
-
-
-def venue_name(venue: str) -> str:
-    """Return the venue without its year and track: `NeurIPS 2024 Workshop` gives `NeurIPS`."""
-    match = VENUE_YEAR_RE.search(venue)
-    name = venue[: match.start()].strip() if match else ""
-    return name or venue
 
 
 def paper_record(paper: Paper) -> dict[str, object]:
@@ -132,8 +132,9 @@ def build(
         return 2
 
     data_paths = [data_path] if models_path is None else [data_path, models_path]
+    template_path = site_path / TEMPLATES_DIR / VENUES_TEMPLATE
     try:
-        texts = {path: path.read_text(encoding="utf-8") for path in data_paths}
+        texts = {path: path.read_text(encoding="utf-8") for path in (*data_paths, template_path)}
     except OSError as error:
         print(f"error: {error}", file=sys.stderr)
         return 2
@@ -157,18 +158,32 @@ def build(
         return 1
 
     try:
-        shutil.copytree(site_path, out_path, dirs_exist_ok=True)
+        pages = venue_pages(texts[template_path], papers)
+    except (KeyError, ValueError) as error:
+        print(f"{display_path(template_path)}: unknown or invalid placeholder: {error}", file=sys.stderr)
+        return 1
+
+    try:
+        shutil.copytree(
+            site_path, out_path, dirs_exist_ok=True, ignore=shutil.ignore_patterns(TEMPLATES_DIR)
+        )
         (out_path / DATA_FILE).write_text(site_data(papers), encoding="utf-8")
         if models_path is not None:
             (out_path / MODELS_FILE).write_text(models_data(models), encoding="utf-8")
+        # Start the venue pages again, so that a page that is no longer built does not stay.
+        shutil.rmtree(out_path / VENUES_PATH, ignore_errors=True)
+        (out_path / VENUES_PATH).mkdir()
+        for name, page in pages.items():
+            (out_path / name).write_text(page, encoding="utf-8")
     except OSError as error:
         print(f"error: {error}", file=sys.stderr)
         return 2
 
-    counts = f"{len(papers)} papers"
+    counts = [f"{len(papers)} papers"]
     if models_path is not None:
-        counts += f" and {len(models)} foundation models"
-    print(f"Built the site with {counts} in {display_path(out_path)}.")
+        counts.append(f"{len(models)} foundation models")
+    counts.append(f"{len(pages)} venue pages")
+    print(f"Built the site with {join_names(counts)} in {display_path(out_path)}.")
     return 0
 
 
