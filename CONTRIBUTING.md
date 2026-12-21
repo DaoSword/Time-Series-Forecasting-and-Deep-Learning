@@ -157,7 +157,13 @@ The Start Here section is a hand-picked reading path, kept short on purpose. Eve
 
 ## The website
 
-The [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/) is built from the same data files and is redeployed whenever they change on `main`, so a paper or a model needs no extra step to appear there. It has two pages: the paper search, built from `data/papers.yaml`, and the [foundation model comparison](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/models.html), built from `data/foundation_models.yaml`. Their pages, styles and scripts are the static files in `site/`. To preview it locally:
+The [website](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/) is built from the same data files and is redeployed whenever they change on `main`, so a paper or a model needs no extra step to appear there. It has:
+
+- the paper search, built from `data/papers.yaml`,
+- the [foundation model comparison](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/models.html), built from `data/foundation_models.yaml`, and
+- the [venue pages](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/), built from the `venue` of each paper. A venue and year, such as NeurIPS 2024, get their own page once the list has 5 of their papers, and a workshop paper is on the page of its conference.
+
+The pages, styles and scripts are the static files in `site/`. The venue pages are written by the build from the template in `site/templates/`. To preview the website locally:
 
 ```bash
 python3 scripts/build_site.py

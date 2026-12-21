@@ -14,6 +14,7 @@ from scripts.build_readme import (
     MODEL_OUTPUTS,
     TOPIC_GROUPS,
     TOPICS,
+    VENUES_PATH,
     Link,
     Model,
     Paper,
@@ -25,6 +26,8 @@ from scripts.build_site import (
     DATA_FILE,
     DEFAULT_SITE,
     MODELS_FILE,
+    TEMPLATES_DIR,
+    VENUES_TEMPLATE,
     build,
     largest_parameter_count,
     model_record,
@@ -32,7 +35,6 @@ from scripts.build_site import (
     paper_record,
     site_data,
     topic_records,
-    venue_name,
 )
 
 
@@ -84,22 +86,7 @@ MODEL_PLAIN = Model(
 )
 
 
-class VenueNameTest(unittest.TestCase):
-    def test_drops_year_and_track(self):
-        cases = {
-            "ICLR 2026": "ICLR",
-            "NeurIPS 2024 Workshop": "NeurIPS",
-            "EMNLP 2025 Findings": "EMNLP",
-            "ACM Computing Surveys 2021": "ACM Computing Surveys",
-            "Machine Learning: Science and Technology 2025": "Machine Learning: Science and Technology",
-        }
-        for venue, expected in cases.items():
-            with self.subTest(venue=venue):
-                self.assertEqual(venue_name(venue), expected)
-
-    def test_keeps_venue_without_a_name_before_the_year(self):
-        self.assertEqual(venue_name("2025 Symposium"), "2025 Symposium")
-        self.assertEqual(venue_name("Symposium"), "Symposium")
+TEMPLATE = "<title>$title</title>$description $url $current $eyebrow $heading $lead $stats $actions\n$main\n"
 
 
 class PaperRecordTest(unittest.TestCase):
@@ -214,7 +201,9 @@ class BuildTest(unittest.TestCase):
         self.data = root / "papers.yaml"
         self.site = root / "site"
         self.out = root / "out"
-        self.site.mkdir()
+        self.template = self.site / TEMPLATES_DIR / VENUES_TEMPLATE
+        self.template.parent.mkdir(parents=True)
+        self.template.write_text(TEMPLATE, encoding="utf-8")
         (self.site / "index.html").write_text("<!doctype html>\n", encoding="utf-8")
 
     def run_build(self, out=None, models=None):
@@ -238,7 +227,7 @@ class BuildTest(unittest.TestCase):
         models.write_text(dump_models([MODEL_PLAIN, MODEL_FULL]), encoding="utf-8")
         status, stdout, stderr = self.run_build(models=models)
         self.assertEqual((status, stderr), (0, ""))
-        self.assertIn("1 papers and 2 foundation models", stdout)
+        self.assertIn("1 papers, 2 foundation models and 1 venue pages", stdout)
         data = json.loads((self.out / MODELS_FILE).read_text(encoding="utf-8"))
         self.assertEqual([model["released"] for model in data["models"]], ["2026-03", "2024-11"])
 
@@ -283,7 +272,49 @@ class BuildTest(unittest.TestCase):
                 status, _, stderr = self.run_build(out)
                 self.assertEqual(status, 2)
                 self.assertIn("must be separate", stderr)
-        self.assertEqual([path.name for path in self.site.iterdir()], ["index.html"])
+        self.assertEqual(sorted(path.name for path in self.site.iterdir()), ["index.html", TEMPLATES_DIR])
+
+    def venue_papers(self, venue, count=5):
+        date = datetime.date(2024, 1, 1)
+        return [
+            Paper(f"Paper {number}", f"https://example.com/{number}", date, "A, et al.", ("survey",), venue=venue)
+            for number in range(count)
+        ]
+
+    def test_writes_the_venue_pages_and_not_the_template(self):
+        self.data.write_text(dump_papers(self.venue_papers("Big 2024")), encoding="utf-8")
+        status, stdout, stderr = self.run_build()
+        self.assertEqual((status, stderr), (0, ""))
+        self.assertIn("5 papers and 2 venue pages", stdout)
+        self.assertEqual(
+            sorted(path.name for path in (self.out / VENUES_PATH).iterdir()), ["big-2024.html", "index.html"]
+        )
+        page = (self.out / VENUES_PATH / "big-2024.html").read_text(encoding="utf-8")
+        self.assertIn("<title>Time series papers from Big 2024 |", page)
+        self.assertFalse((self.out / TEMPLATES_DIR).exists())
+
+    def test_rebuilding_removes_a_venue_page_that_is_no_longer_built(self):
+        self.data.write_text(dump_papers(self.venue_papers("Big 2024")), encoding="utf-8")
+        self.assertEqual(self.run_build()[0], 0)
+        self.data.write_text(dump_papers(self.venue_papers("Big 2024", count=4)), encoding="utf-8")
+        self.assertEqual(self.run_build()[0], 0)
+        self.assertEqual([path.name for path in (self.out / VENUES_PATH).iterdir()], ["index.html"])
+
+    def test_missing_template_fails_and_writes_nothing(self):
+        self.data.write_text(dump_papers([PAPER_FULL]), encoding="utf-8")
+        self.template.unlink()
+        status, _, stderr = self.run_build()
+        self.assertEqual(status, 2)
+        self.assertIn("error:", stderr)
+        self.assertFalse(self.out.exists())
+
+    def test_template_with_an_unknown_placeholder_fails_and_writes_nothing(self):
+        self.data.write_text(dump_papers([PAPER_FULL]), encoding="utf-8")
+        self.template.write_text(TEMPLATE + "$other\n", encoding="utf-8")
+        status, _, stderr = self.run_build()
+        self.assertEqual(status, 1)
+        self.assertIn(f"{VENUES_TEMPLATE}: unknown or invalid placeholder: 'other'", stderr)
+        self.assertFalse(self.out.exists())
 
 
 class SiteFilesTest(unittest.TestCase):
@@ -306,7 +337,7 @@ class SiteFilesTest(unittest.TestCase):
                 self.assertEqual(missing, [])
 
     def test_local_files_the_page_refers_to_exist(self):
-        generated = {data for _, _, data in self.PAGES}
+        generated = {VENUES_PATH, *(data for _, _, data in self.PAGES)}
         for page, script, data in self.PAGES:
             with self.subTest(page=page):
                 refs = re.findall(r'(?:href|src)="([^"#:?]+)(?:\?[^"#:]*)?"', self.read(page))
@@ -321,11 +352,15 @@ class SiteFilesTest(unittest.TestCase):
                 self.assertIn(f'fetch("{data}")', self.read(script))
 
     def test_every_page_links_to_every_page(self):
-        for page, _, _ in self.PAGES:
+        links = ["./", "models.html", VENUES_PATH]
+        # The venue pages are one directory down.
+        pages = {page: links for page, _, _ in self.PAGES}
+        pages[f"{TEMPLATES_DIR}/{VENUES_TEMPLATE}"] = ["../", "../models.html", "./"]
+        for page, expected in pages.items():
             with self.subTest(page=page):
                 nav = re.search(r'<nav class="site-nav".*?</nav>', self.read(page), re.DOTALL).group()
-                self.assertEqual(re.findall(r'href="([^"]+)"', nav), ["./", "models.html"])
-                self.assertEqual(nav.count('aria-current="page"'), 1)
+                self.assertEqual(re.findall(r'href="([^"]+)"', nav), expected)
+                self.assertEqual(nav.count("aria-current="), 1)
 
     def test_models_page_links_to_a_topic_that_exists(self):
         topics = re.findall(r'href="\./\?topic=([^"]+)"', self.read("models.html"))

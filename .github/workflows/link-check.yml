@@ -32,7 +32,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      # The pages link to papers.json and models.json, which exist only in the built site.
+      # The pages link to papers.json, models.json and the venue pages, which exist only in the built site.
       - name: Build the site
         run: python3 scripts/build_site.py --out _site
 
@@ -51,7 +51,7 @@ jobs:
             --retry-wait-time 10
             --timeout 30
             --accept '100..=103,200..=299,403,429'
-            README.md CONTRIBUTING.md _site/index.html _site/models.html
+            README.md CONTRIBUTING.md _site/index.html _site/models.html _site/venues/index.html
           output: lychee/out.md
           fail: false
 
