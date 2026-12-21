@@ -57,6 +57,9 @@ If the list helps your work, a star helps other people find it.
 - [Courses](#Courses)
 - [Libraries](#Libraries)
 - [Datasets](#Datasets)
+  - [Pretraining corpora](#Pretraining-corpora)
+  - [Forecasting datasets](#Forecasting-datasets)
+  - [Classification, anomaly detection and irregular data](#Classification-anomaly-detection-and-irregular-data)
 - [Books](#Books)
 - [Repositories](#Repositories)
 - [Tutorials](#Tutorials)
@@ -277,21 +280,59 @@ The table lists general-purpose forecasting models that have a paper or a model 
 
 ## Benchmarks
 
-- [FinTSB: A Comprehensive and Practical Benchmark for Financial Time Series Forecasting](https://github.com/TongjiFinLab/FinTSB)
+Public benchmarks for forecasting and for the adjacent tasks, in alphabetical order. Each number comes from the paper, the repository or the dataset card, as of December 2026.
 
-  - `FinTSB` is a comprehensive and practical financial time series benchmark.
+- [BOOM](https://huggingface.co/datasets/Datadog/BOOM)
 
-- [GIFT-Eval Time Series Forecasting Leaderboard](https://huggingface.co/spaces/Salesforce/GIFT-Eval)
+  - `BOOM` is a benchmark of observability metrics from Datadog's own systems: 2,807 series with 32,887 variates and about 350 million points. [Leaderboard](https://huggingface.co/spaces/Datadog/BOOM) · [Paper](https://arxiv.org/abs/2505.14766)
 
-  -  `GIFT-Eval` is a pioneering benchmark aimed at promoting evaluation across diverse datasets.
+- [BuildingsBench](https://github.com/NatLabRockies/BuildingsBench)
 
-- [It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks](https://github.com/zqiao11/TIME)
+  - `BuildingsBench` tests short-term load forecasting on more than 1,900 real buildings, zero-shot and after fine-tuning, and comes with Buildings-900K, a pretraining set of 900,000 simulated buildings. [Paper](https://arxiv.org/abs/2307.00142)
 
-  - `TIME` is a task-centric time series forecasting benchmark comprising various fresh datasets, tailored for zero-shot TSFM evaluation.
+- [Context is Key](https://github.com/ServiceNow/context-is-key-forecasting)
 
-- [QuitoBench — A High-Quality Open Time Series Forecasting Benchmark](https://hq-bench.github.io/quito/)
+  - `Context is Key` pairs numerical series with written context, and every task needs the text to be solved. [Website](https://servicenow.github.io/context-is-key-forecasting/) · [Data](https://huggingface.co/datasets/ServiceNow/context-is-key) · [Paper](https://arxiv.org/abs/2410.18959)
 
-  - `QuitoBench` is an evaluation benchmark with balanced coverage across eight trend×seasonality×forecastability (TSF) regimes—a difficulty-centric design that captures forecasting-relevant properties rather than application-defined domain labels.
+- [fev-bench](https://huggingface.co/spaces/autogluon/fev-bench)
+
+  - `fev-bench` has 100 forecasting tasks in seven domains, 46 of them with covariates, and reports win rates and skill scores with bootstrapped confidence intervals. [Code](https://github.com/autogluon/fev) · [Paper](https://arxiv.org/abs/2509.26468)
+
+- [FinTSB](https://github.com/TongjiFinLab/FinTSB)
+
+  - `FinTSB` is a benchmark for stock forecasting that sorts the data into four movement patterns and evaluates with trading constraints such as transaction fees. [Paper](https://arxiv.org/abs/2502.18834)
+
+- [GIFT-Eval](https://huggingface.co/spaces/Salesforce/GIFT-Eval)
+
+  - `GIFT-Eval` is a leaderboard for general forecasting models over 23 datasets with more than 144,000 series and 177 million points, in seven domains and 10 frequencies. [Code](https://github.com/SalesforceAIResearch/gift-eval) · [Paper](https://arxiv.org/abs/2410.10393)
+
+- [ProbTS](https://github.com/microsoft/ProbTS)
+
+  - `ProbTS` evaluates point and distributional forecasts over short and long horizons in one pipeline, for models trained on one dataset and for foundation models. [Paper](https://arxiv.org/abs/2310.07446)
+
+- [QuitoBench](https://hq-bench.github.io/quito/)
+
+  - `QuitoBench` balances its test data over eight regimes of trend, seasonality and forecastability, and is built on Quito, a corpus of application traffic from Alipay. [Code](https://github.com/alipay/quito) · [Paper](https://arxiv.org/abs/2603.26017)
+
+- [TFB](https://github.com/decisionintelligence/TFB)
+
+  - `TFB` compares statistical, machine learning and deep learning methods on 8,068 univariate series and 25 multivariate datasets from 10 domains. [Leaderboard](https://decisionintelligence.github.io/OpenTS/leaderboards/) · [Paper](https://arxiv.org/abs/2403.20150)
+
+- [TIME](https://github.com/zqiao11/TIME)
+
+  - `TIME` tests foundation models zero-shot on 98 forecasting tasks from 50 new datasets, chosen so that no test data leaks from pretraining. [Leaderboard](https://huggingface.co/spaces/Real-TSF/TIME-leaderboard) · [Paper](https://arxiv.org/abs/2602.12147)
+
+- [TSB-AD](https://github.com/TheDatumOrg/TSB-AD)
+
+  - `TSB-AD` is an anomaly detection benchmark of 1,070 curated series from 40 datasets. [Leaderboard](https://thedatumorg.github.io/TSB-AD/)
+
+- [TSI-Bench](https://github.com/WenjieDu/Awesome_Imputation)
+
+  - `TSI-Bench` compares 28 imputation algorithms on 8 datasets under different missing rates and patterns. [Paper](https://arxiv.org/abs/2406.12747)
+
+- [WeatherBench 2](https://sites.research.google/weatherbench)
+
+  - `WeatherBench 2` is a benchmark for global weather forecasts 1 to 14 days ahead, with an evaluation framework, ground truth and baseline data, and a website with the scores of current models. [Code](https://github.com/google-research/weatherbench2) · [Paper](https://arxiv.org/abs/2308.15560)
 
 ## Papers
 
@@ -4222,18 +4263,87 @@ The table lists general-purpose forecasting models that have a paper or a model 
 
 ## Datasets
 
-- [ADRepository: Real-world anomaly detection datasets](https://github.com/GuansongPang/ADRepository-Anomaly-detection-datasets)
+Public data, in alphabetical order within each group. Each number comes from the paper, the repository or the dataset card, as of December 2026. For code that loads many of these datasets, see [Libraries](#Libraries).
 
-- [Electricity Transformer Dataset (ETDataset)](https://github.com/zhouhaoyi/ETDataset)
+### Pretraining corpora
+
+Large collections released to pretrain foundation models.
+
+- [Chronos datasets](https://huggingface.co/datasets/autogluon/chronos_datasets)
+
+  - `Chronos datasets` are the datasets used to train and evaluate the Chronos models, in one format. [Paper](https://arxiv.org/abs/2403.07815)
+
+- [GiftEvalPretrain](https://huggingface.co/datasets/Salesforce/GiftEvalPretrain)
+
+  - `GiftEvalPretrain` has 71 univariate and 17 multivariate datasets with 4.5 million series and 230 billion points, and does not overlap with the GIFT-Eval test data. [Paper](https://arxiv.org/abs/2410.10393)
+
+- [LOTSA](https://huggingface.co/datasets/Salesforce/lotsa_data)
+
+  - `LOTSA` is the Large-scale Open Time Series Archive, with more than 27 billion observations in nine domains, collected to pretrain Moirai. [Paper](https://arxiv.org/abs/2402.02592)
+
+- [Time Series Pile](https://huggingface.co/datasets/AutonLab/Timeseries-PILE)
+
+  - `Time Series Pile` gathers 13 million series with 1.23 billion timestamps in 13 domains from public archives, and was used to pretrain MOMENT. [Paper](https://arxiv.org/abs/2402.03885)
+
+- [Time-300B](https://huggingface.co/datasets/Maple728/Time-300B)
+
+  - `Time-300B` has more than 300 billion time points in nine domains, and was used to pretrain Time-MoE. [Paper](https://arxiv.org/abs/2409.16040)
+
+- [UTSD](https://huggingface.co/datasets/thuml/UTSD)
+
+  - `UTSD` is the Unified Time Series Dataset, with up to 1 billion time points in seven domains, released in four volumes, and was used to pretrain Timer. [Paper](https://arxiv.org/abs/2402.02368)
+
+### Forecasting datasets
+
+- [ElectricityLoadDiagrams20112014](https://archive.ics.uci.edu/dataset/321/electricityloaddiagrams20112014)
+
+  - `ElectricityLoadDiagrams20112014` records the electricity use of 370 clients every 15 minutes from 2011 to 2014, and is the source of the Electricity dataset in long-term forecasting benchmarks.
+
+- [ETDataset](https://github.com/zhouhaoyi/ETDataset)
+
+  - `ETDataset` (ETT) has two years of load and oil temperature readings from two electricity transformers in China, at 15-minute and hourly steps.
+
+- [LargeST](https://github.com/liuxu77/LargeST)
+
+  - `LargeST` has traffic flow from 8,600 sensors in California from 2017 to 2021, with metadata for every sensor. [Paper](https://arxiv.org/abs/2306.08259)
+
 - [Monash Time Series Forecasting Repository](https://forecastingdata.org/)
+
+  - `Monash Time Series Forecasting Repository` has 30 datasets from varied domains, or 58 counting the versions with different frequencies and missing values, and the results of baseline methods on them. [Paper](https://arxiv.org/abs/2105.06643)
 
 - [Open Source Asset Pricing](https://www.openassetpricing.com/)
 
-- [Subseasonal Climate Forecasting - Microsoft Research](https://www.microsoft.com/en-us/research/project/subseasonal-climate-forecasting/)
+  - `Open Source Asset Pricing` provides test asset returns and signals replicated from the academic asset pricing literature.
+
+- [Subseasonal Climate Forecasting](https://www.microsoft.com/en-us/research/project/subseasonal-climate-forecasting/)
+
+  - `Subseasonal Climate Forecasting` is a Microsoft Research project on forecasting temperature and precipitation two to six weeks ahead, with the SubseasonalRodeo and SubseasonalClimateUSA datasets.
+
+- [Time-MMD](https://github.com/AdityaLab/Time-MMD)
+
+  - `Time-MMD` pairs numerical series with text from reports and web search in nine domains. [Paper](https://arxiv.org/abs/2406.08627)
+
+- [TSLib datasets](https://huggingface.co/datasets/thuml/Time-Series-Library)
+
+  - `TSLib datasets` are the datasets of Time-Series-Library in one place: ETT, Electricity, Traffic, Weather, Exchange, ILI and M4 for forecasting, and the sets it uses for classification and anomaly detection.
+
+### Classification, anomaly detection and irregular data
+
+- [ADBenchmarks](https://github.com/mala-lab/ADBenchmarks-anomaly-detection-datasets)
+
+  - `ADBenchmarks` (formerly ADRepository) collects real-world datasets used for anomaly detection in the literature, with a section on time series.
+
+- [PhysioNet Challenge 2012](https://physionet.org/content/challenge-2012/1.0.0/)
+
+  - `PhysioNet Challenge 2012` has records of 12,000 stays in intensive care, with up to 42 variables recorded at regular or irregular intervals during the first 48 hours.
 
 - [UCR Time Series Classification Archive](https://www.cs.ucr.edu/~eamonn/time_series_data_2018/)
 
+  - `UCR Time Series Classification Archive` has 128 univariate classification datasets.
+
 - [UEA & UCR Time Series Classification Repository](https://www.timeseriesclassification.com/)
+
+  - `UEA & UCR Time Series Classification Repository` hosts the 128 univariate UCR datasets, the 30 multivariate UEA datasets and a regression archive, with reference results.
 
 ## Books
 
