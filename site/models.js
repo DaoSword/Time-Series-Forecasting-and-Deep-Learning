@@ -192,7 +192,7 @@
     const params = new URLSearchParams();
     if (state.q.trim()) params.set("q", state.q.trim());
     if (state.use) params.set("use", state.use);
-    if (state.forecast) params.set("forecast", state.forecast);
+    if (state.forecast) params.set("forecast", state.forecast.toLowerCase());
     if (state.multivariate) params.set("multivariate", "1");
     if (state.covariates) params.set("covariates", "1");
     if (state.sort !== "newest") params.set("sort", state.sort);
@@ -203,11 +203,11 @@
   function readUrl() {
     const params = new URLSearchParams(location.search);
     const use = params.get("use") || "";
-    const forecast = params.get("forecast") || "";
+    const forecast = (params.get("forecast") || "").toLowerCase();
     const sort = params.get("sort") || "";
     state.q = params.get("q") || "";
     state.use = USES.some((entry) => entry.key === use) ? use : "";
-    state.forecast = FORECASTS.includes(forecast) ? forecast : "";
+    state.forecast = FORECASTS.find((value) => value.toLowerCase() === forecast) || "";
     state.multivariate = params.get("multivariate") === "1";
     state.covariates = params.get("covariates") === "1";
     state.sort = SORTS.includes(sort) ? sort : "newest";
