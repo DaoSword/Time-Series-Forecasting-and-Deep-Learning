@@ -27,6 +27,12 @@ body:
       description: The conference or journal and year, if the paper has been accepted.
       placeholder: ICLR 2026
   - type: input
+    id: topics
+    attributes:
+      label: Topics
+      description: One to three topics from the [list in CONTRIBUTING.md](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning/blob/main/CONTRIBUTING.md#topics), if you know which fit. A maintainer sets them otherwise.
+      placeholder: transformers, multivariate
+  - type: input
     id: code
     attributes:
       label: Official code

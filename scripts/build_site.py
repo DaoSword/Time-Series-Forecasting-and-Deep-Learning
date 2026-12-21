@@ -22,6 +22,7 @@ from build_readme import (  # noqa: E402
     DEFAULT_DATA,
     DEFAULT_MODELS,
     ROOT,
+    TOPIC_GROUPS,
     VENUE_YEAR_RE,
     DataError,
     Model,
@@ -56,6 +57,7 @@ def paper_record(paper: Paper) -> dict[str, object]:
         "url": paper.url,
         "date": paper.date.isoformat(),
         "authors": paper.authors,
+        "topics": list(paper.topics),
     }
     if paper.venue:
         record["venue"] = paper.venue
@@ -65,8 +67,17 @@ def paper_record(paper: Paper) -> dict[str, object]:
     return record
 
 
+def topic_records() -> list[dict[str, str]]:
+    """Return every topic with its label and group, in the order the page shows them."""
+    return [
+        {"key": key, "label": label, "group": group}
+        for group, topics in TOPIC_GROUPS
+        for key, label in topics
+    ]
+
+
 def site_data(papers: Sequence[Paper]) -> str:
-    data = {"papers": [paper_record(paper) for paper in papers]}
+    data = {"topics": topic_records(), "papers": [paper_record(paper) for paper in papers]}
     return json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 

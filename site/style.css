@@ -302,7 +302,7 @@ main {
 }
 
 .field select {
-  max-width: 13rem;
+  max-width: var(--select-max, 13rem);
   padding: 9px 10px;
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -312,8 +312,22 @@ main {
   font-size: 0.95rem;
 }
 
-.wide .field select {
-  max-width: 16rem;
+.wide .field,
+.compact .search + .field {
+  --select-max: 16rem;
+}
+
+/* The paper search has a row for the search box and a row for the menus. The menus name themselves ("All topics"), so their labels are for screen readers only. */
+.compact .search {
+  flex-basis: 100%;
+}
+
+.compact .field span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 
 .check {
@@ -507,6 +521,36 @@ mark {
 .venue:hover {
   background: var(--accent);
   color: var(--on-accent);
+}
+
+.paper-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.topic {
+  padding: 2px 9px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.topic:hover,
+.topic[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.topic[aria-pressed="true"] {
+  background: var(--accent-soft);
 }
 
 .paper-links {
@@ -888,12 +932,8 @@ footer p {
     flex-basis: 40%;
   }
 
-  .wide .search + .field {
+  .search + .field {
     flex-basis: 100%;
-  }
-
-  .wide .field select {
-    max-width: none;
   }
 
   .checks {
