@@ -33,6 +33,7 @@ Add an entry anywhere in `data/papers.yaml`:
   date: 2026-03-05
   authors: "First Author, et al."
   venue: "ICLR 2026"
+  topics: [transformers, multivariate]
   links:
     - label: "Official Code - ModelName"
       url: "https://github.com/owner/repo"
@@ -45,6 +46,7 @@ Add an entry anywhere in `data/papers.yaml`:
   - For a paper that is only in proceedings, use the first day of the conference, or the online publication date for a journal.
 - **`authors`.** The first author followed by `et al.`
 - **`venue`.** Optional. Where the paper was published, as the common abbreviation and the year, such as `NeurIPS 2024`, `KDD 2025` or `TMLR 2025`. For a journal, use the year of the volume. For a paper outside the main track, add the track after the year, such as `NeurIPS 2024 Workshop` or `EMNLP 2025 Findings`. Add it only when the acceptance is confirmed by the proceedings, the venue's website, or the authors' note on arXiv, and leave the key out otherwise.
+- **`topics`.** One to three keys from the [list of topics](#topics), in any order. The website filters the papers by them.
 - **`links`.** Optional. Add it when there is an official code repository, and leave the key out otherwise. Use the label `Official Code - Name`.
 
 Then run the build:
@@ -54,7 +56,45 @@ pip install -r requirements.txt
 python3 scripts/build_readme.py
 ```
 
-The build validates every entry and reports problems with their line numbers, including a paper whose title or link is already in the list. It then sorts `data/papers.yaml` newest first, rewrites it in a fixed layout, and regenerates the paper list, the paper counts and the year links in `README.md`. Commit both files.
+The build validates every entry and reports problems with their line numbers, including a paper whose title or link is already in the list and a topic that is not in the list of topics. It then sorts `data/papers.yaml` newest first, rewrites it in a fixed layout, and regenerates the paper list, the paper counts, the year links and the topic links in `README.md`. Commit both files.
+
+### Topics
+
+Give a paper a topic when a reader who filters by that topic would expect to find the paper. Decide from the abstract, and choose what the paper is mainly about: one or two topics is usual, and three is the limit.
+
+- A paper that introduces a general deep learning method, such as Mamba or the Kolmogorov-Arnold network, gets the topic of its model family only.
+- A model that handles several tasks at once gets topics for its method, not one topic for each task.
+- A survey, position paper or benchmark gets `survey` or `benchmark`, plus the topic it is about.
+
+| Key | Name on the website | What it covers |
+| --- | --- | --- |
+| `foundation-models` | Foundation models | Pretrained models that forecast series from data sets they were not trained on, and work that adapts, evaluates or analyses such models or builds their pretraining data. Pre-training on the data set that the model is then tested on is `representation-learning`. |
+| `llm` | Large language models | A pretrained language model as the forecaster, as a backbone that is aligned or fine-tuned, for reasoning or question answering about series, or as an agent. |
+| `multimodal` | Multimodal | Series combined with text, images or another modality, and series turned into images for a vision model. |
+| `transformers` | Transformers | An attention-based architecture for time series as the main contribution, or an analysis of Transformers for time series. Not for a foundation model or a language model method that only has a Transformer backbone. |
+| `linear-mlp` | Linear and MLP models | Linear models, MLPs, MLP-Mixers, Kolmogorov-Arnold networks and fully connected stacks such as N-BEATS. |
+| `cnn-rnn` | CNNs and RNNs | Convolutional and recurrent architectures, such as TCN, LSTM, GRU, xLSTM, RWKV and spiking networks. |
+| `state-space` | Mamba and state space models | Mamba and other state space models as the architecture. |
+| `gnn` | Graph neural networks | Graph and hypergraph neural networks. |
+| `generative` | Diffusion and generative models | Diffusion models, flow matching, VAEs, GANs and normalizing flows, and time series generation. |
+| `probabilistic` | Probabilistic forecasting | Forecasts as distributions, quantiles, samples or intervals, conformal prediction, calibration and uncertainty quantification. Not for a model whose output only happens to be quantiles. |
+| `multivariate` | Cross-variable modeling | How the variables depend on each other: channel-independent and channel-dependent strategies, exogenous variables and covariates, and high-dimensional series. Not for a paper that only uses multivariate data sets. |
+| `decomposition` | Decomposition and frequency | Seasonal-trend decomposition, frequency-domain and wavelet methods, periodicity, and multi-scale modeling. |
+| `distribution-shift` | Distribution shift | Non-stationarity, normalization against shift, concept drift, and online, test-time and domain adaptation. |
+| `irregular` | Irregular and missing data | Irregularly sampled series, missing values, imputation, and continuous-time models such as neural ODEs. |
+| `spatio-temporal` | Spatio-temporal | Series tied to locations or a sensor network, such as traffic, weather, air quality and urban flow. |
+| `efficiency` | Efficient models | Lightweight models, distillation, pruning and low-cost inference, when small size or low cost is the point of the paper. |
+| `training` | Training and loss functions | Loss functions, training objectives and strategies, data augmentation, meta-learning, and robustness to noisy training data. |
+| `representation-learning` | Representation learning | Self-supervised and contrastive learning, masked modeling, and pre-training within a data set. |
+| `interpretability` | Interpretability and causality | Explanations of forecasts, models built to be interpretable, and causal discovery and inference. |
+| `automl` | AutoML and model selection | AutoML, architecture search, hyperparameter optimization, model selection, ensembles of forecasters, and forecasting tools. |
+| `anomaly-detection` | Anomaly detection | Anomaly detection as a main task of the paper. |
+| `classification` | Classification | Classification as a main task of the paper, and segmentation and alignment of series. |
+| `survey` | Surveys and position papers | Surveys, reviews, tutorials and position papers. |
+| `benchmark` | Benchmarks and datasets | Benchmarks, data sets, evaluation methods and large empirical comparisons. |
+| `finance` | Finance | Stock prices, returns, volatility and other financial series. |
+
+The list of topics is fixed so that the filter stays useful. To propose a new topic, open an issue and name the papers in the list that it would cover.
 
 ## Adding or correcting a foundation model
 

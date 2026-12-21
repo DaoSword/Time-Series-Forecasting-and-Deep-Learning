@@ -59,12 +59,66 @@ MODELS_NOTE = (
     "<!-- Generated from data/foundation_models.yaml by scripts/build_readme.py. "
     "Do not edit this section by hand. -->"
 )
+SITE_URL = "https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/"
 TOC_PAPERS_LINE = "- [Papers](#Papers)"
 TOC_YEAR_RE = re.compile(r"^  - \[\d{4}\]\(#\d{4}\)$")
 
-REQUIRED_KEYS = ("title", "url", "date", "authors")
+REQUIRED_KEYS = ("title", "url", "date", "authors", "topics")
 OPTIONAL_KEYS = ("venue", "links")
 LINK_KEYS = ("label", "url")
+
+# The topics a paper can have, as groups of (key, label). A paper has the keys
+# in `topics`. This order is the order in which topics are written and shown.
+# CONTRIBUTING.md says what each topic covers.
+TOPIC_GROUPS = (
+    (
+        "Model families",
+        (
+            ("foundation-models", "Foundation models"),
+            ("llm", "Large language models"),
+            ("multimodal", "Multimodal"),
+            ("transformers", "Transformers"),
+            ("linear-mlp", "Linear and MLP models"),
+            ("cnn-rnn", "CNNs and RNNs"),
+            ("state-space", "Mamba and state space models"),
+            ("gnn", "Graph neural networks"),
+            ("generative", "Diffusion and generative models"),
+        ),
+    ),
+    (
+        "Problems and techniques",
+        (
+            ("probabilistic", "Probabilistic forecasting"),
+            ("multivariate", "Cross-variable modeling"),
+            ("decomposition", "Decomposition and frequency"),
+            ("distribution-shift", "Distribution shift"),
+            ("irregular", "Irregular and missing data"),
+            ("spatio-temporal", "Spatio-temporal"),
+            ("efficiency", "Efficient models"),
+            ("training", "Training and loss functions"),
+            ("representation-learning", "Representation learning"),
+            ("interpretability", "Interpretability and causality"),
+            ("automl", "AutoML and model selection"),
+        ),
+    ),
+    (
+        "Other tasks",
+        (
+            ("anomaly-detection", "Anomaly detection"),
+            ("classification", "Classification"),
+        ),
+    ),
+    (
+        "Paper types and domains",
+        (
+            ("survey", "Surveys and position papers"),
+            ("benchmark", "Benchmarks and datasets"),
+            ("finance", "Finance"),
+        ),
+    ),
+)
+TOPICS = {key: label for _, topics in TOPIC_GROUPS for key, label in topics}
+MAX_TOPICS = 3
 
 MODEL_CELL_KEYS = ("organization", "architecture", "parameters", "data", "license")
 MODEL_REQUIRED_KEYS = (
@@ -116,6 +170,7 @@ class Paper:
     url: str
     date: datetime.date
     authors: str
+    topics: tuple[str, ...]
     links: tuple[Link, ...] = ()
     venue: str | None = None
 
@@ -223,6 +278,26 @@ def _check_venue(value: object, line: int, errors: list[str]) -> bool:
     return True
 
 
+def _parse_topics(value: object, line: int, errors: list[str]) -> tuple[str, ...] | None:
+    if (
+        not isinstance(value, list)
+        or not 1 <= len(value) <= MAX_TOPICS
+        or len(set(map(str, value))) != len(value)
+    ):
+        errors.append(
+            f"line {line}: `topics` must be a list of one to {MAX_TOPICS} different topics, "
+            "such as `[transformers, multivariate]`"
+        )
+        return None
+    unknown = [str(topic) for topic in value if not isinstance(topic, str) or topic not in TOPICS]
+    if unknown:
+        names = ", ".join(f"`{topic}`" for topic in unknown)
+        choices = ", ".join(f"`{topic}`" for topic in TOPICS)
+        errors.append(f"line {line}: `topics` has {names}, but a topic must be one of {choices}")
+        return None
+    return tuple(topic for topic in TOPICS if topic in value)
+
+
 def _parse_links(
     node: yaml.Node, value: object, errors: list[str]
 ) -> tuple[Link, ...] | None:
@@ -266,6 +341,7 @@ def _parse_paper(node: yaml.Node, value: object, errors: list[str]) -> Paper | N
     url_ok = _check_url(value["url"], "url", line, errors)
     date = _parse_date(value["date"], line, errors)
     authors_ok = _check_text(value["authors"], "authors", line, errors)
+    topics = _parse_topics(value["topics"], line, errors)
 
     venue_ok = "venue" not in value or _check_venue(value["venue"], line, errors)
 
@@ -274,9 +350,12 @@ def _parse_paper(node: yaml.Node, value: object, errors: list[str]) -> Paper | N
         links_node = next(v for k, v in node.value if k.value == "links")
         links = _parse_links(links_node, value["links"], errors)
 
-    if not (title_ok and url_ok and authors_ok and venue_ok) or date is None or links is None:
+    valid = title_ok and url_ok and authors_ok and venue_ok
+    if not valid or date is None or topics is None or links is None:
         return None
-    return Paper(value["title"], value["url"], date, value["authors"], links, value.get("venue"))
+    return Paper(
+        value["title"], value["url"], date, value["authors"], topics, links, value.get("venue")
+    )
 
 
 def _parse_model(node: yaml.Node, value: object, errors: list[str]) -> Model | None:
@@ -449,6 +528,7 @@ def dump_papers(papers: Sequence[Paper]) -> str:
         ]
         if paper.venue:
             lines.append(f"  venue: {_quote(paper.venue)}")
+        lines.append(f"  topics: [{', '.join(paper.topics)}]")
         if paper.links:
             lines.append("  links:")
             for link in paper.links:
@@ -510,6 +590,15 @@ def render_papers(papers: Sequence[Paper]) -> str:
     ]
     lines.extend(f"| {year} | {len(entries)} |" for year, entries in grouped.items())
     lines.append(f"| **Total** | **{total}** |")
+
+    counts = Counter(topic for paper in papers for topic in paper.topics)
+    topic_links = [
+        f"[{label}]({SITE_URL}?topic={key}) ({counts[key]})"
+        for key, label in TOPICS.items()
+        if counts[key]
+    ]
+    if topic_links:
+        lines.extend(("", "**Papers by topic**, on the website: " + " · ".join(topic_links)))
 
     for year, entries in grouped.items():
         lines.extend(("", f"### {year}"))
