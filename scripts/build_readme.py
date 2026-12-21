@@ -366,6 +366,15 @@ def _parse_paper(node: yaml.Node, value: object, errors: list[str]) -> Paper | N
     topics = _parse_topics(value["topics"], line, errors)
 
     venue_ok = "venue" not in value or _check_venue(value["venue"], line, errors)
+    if venue_ok and "venue" in value and date is not None:
+        venue_year = int(VENUE_YEAR_RE.search(value["venue"]).group())
+        if date.year > venue_year:
+            errors.append(
+                f"line {line}: `date` is in {date.year}, after the venue `{value['venue']}`; "
+                "use the date of the venue: the first day of the conference, or the online "
+                "publication date for a journal"
+            )
+            venue_ok = False
 
     links: tuple[Link, ...] | None = ()
     if "links" in value:

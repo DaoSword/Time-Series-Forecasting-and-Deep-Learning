@@ -242,6 +242,17 @@ class LoadPapersTests(unittest.TestCase):
             VALID_DATA.replace('"ICLR 2024"', '"`ICLR 2024`"'), "`venue` must name the venue"
         )
 
+    def test_rejects_date_after_the_venue_year(self) -> None:
+        self.assert_data_error(
+            VALID_DATA.replace("date: 2023-12-31", "date: 2025-01-01"),
+            "`date` is in 2025, after the venue `ICLR 2024`",
+        )
+
+    def test_accepts_date_in_the_venue_year(self) -> None:
+        papers = load_papers(VALID_DATA.replace("date: 2023-12-31", "date: 2024-12-31"))
+
+        self.assertEqual(papers[2].date, datetime.date(2024, 12, 31))
+
     def test_accepts_venue_with_text_after_year(self) -> None:
         papers = load_papers(VALID_DATA.replace('"ICLR 2024"', '"NeurIPS 2023 Workshop"'))
 
@@ -326,7 +337,7 @@ class DumpPapersTests(unittest.TestCase):
             Paper(
                 'Quotes "inside", a colon: a backslash \\ and a # hash',
                 "https://example.com/?q=a&b=c#fragment",
-                datetime.date(2025, 1, 1),
+                datetime.date(2024, 1, 1),
                 "Joni-Kristian Kämäräinen",
                 ("training",),
                 (Link("Code: 'unofficial'", "https://example.com/x"),),
