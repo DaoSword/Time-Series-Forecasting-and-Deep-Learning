@@ -8322,7 +8322,7 @@
   topics: [probabilistic, multivariate]
   links:
     - label: "Code"
-      url: "https://github.com/awslabs/gluon-ts/tree/dev/src/gluonts/mx/model/gpvar"
+      url: "https://github.com/awslabs/gluon-ts/tree/v0.17.0/src/gluonts/mx/model/gpvar"
 
 - title: "Shape and Time Distortion Loss for Training Deep Time Series Forecasting Models"
   url: "https://arxiv.org/abs/1909.09020"

@@ -5368,7 +5368,7 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 07 Oct 2019, David Salinas, et al.
 
-  - [[Code](https://github.com/awslabs/gluon-ts/tree/dev/src/gluonts/mx/model/gpvar)]
+  - [[Code](https://github.com/awslabs/gluon-ts/tree/v0.17.0/src/gluonts/mx/model/gpvar)]
 
 - [Shape and Time Distortion Loss for Training Deep Time Series Forecasting Models](https://arxiv.org/abs/1909.09020) `NeurIPS 2019`
 
