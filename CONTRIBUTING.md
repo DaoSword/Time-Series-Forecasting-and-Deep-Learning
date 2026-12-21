@@ -153,6 +153,17 @@ The other sections are edited directly in `README.md`. An entry is a linked name
 
 Keep each of these sections in alphabetical order. Use `-` for list items and two spaces to indent.
 
+In Benchmarks and Datasets, every entry has a description, and a test checks this and the order. Link the name to the place where the benchmark or the data can be used: the leaderboard, the repository or the dataset page. Say in the description what it contains, such as the number of datasets, series or tasks and the domains, and take every number from the paper, the repository or the dataset card. Links to the paper, the code or the leaderboard can follow the description:
+
+```markdown
+- [Name](https://example.com)
+
+  - `Name` has 100 forecasting tasks in seven domains. [Code](https://example.com/code) · [Paper](https://arxiv.org/abs/0000.00000)
+
+```
+
+Datasets has three groups: pretraining corpora, forecasting datasets, and data for classification, anomaly detection and irregular series. Add a dataset to the group it fits and keep the group in alphabetical order. A library that loads datasets belongs in Libraries.
+
 The Start Here section is a hand-picked reading path, kept short on purpose. Every paper in it must also be in `data/papers.yaml`, and its title, link and venue must be the same in both places; a test checks this. To propose a change to the selection, open an issue first.
 
 ## The website
