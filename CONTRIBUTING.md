@@ -44,6 +44,7 @@ Add an entry anywhere in `data/papers.yaml`:
 - **`date`.** Written as `YYYY-MM-DD`.
   - For a paper on arXiv, use the date of its first arXiv version (v1), so that the year is the year the paper first came out. Do not change it when the paper is revised.
   - For a paper that is only in proceedings, use the first day of the conference, or the online publication date for a journal.
+  - For a paper that reached arXiv in a later year than its venue, use the date of the venue in the same way, so that the paper is not listed after the year it was published. The build rejects a date in a later year than the venue.
 - **`authors`.** The first author followed by `et al.`
 - **`venue`.** Optional. Where the paper was published, as the common abbreviation and the year, such as `NeurIPS 2024`, `KDD 2025` or `TMLR 2025`. For a journal, use the year of the volume. For a paper outside the main track, add the track after the year, such as `NeurIPS 2024 Workshop` or `EMNLP 2025 Findings`. Add it only when the acceptance is confirmed by the proceedings, the venue's website, or the authors' note on arXiv, and leave the key out otherwise.
 - **`topics`.** One to three keys from the [list of topics](#topics), in any order. The website filters the papers by them.
