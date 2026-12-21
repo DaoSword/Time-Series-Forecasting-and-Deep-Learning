@@ -339,12 +339,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
 <!-- PAPERS_START -->
 <!-- Generated from data/papers.yaml by scripts/build_readme.py. Do not edit this section by hand. -->
-**Paper count:** **651**
+**Paper count:** **739**
 
 | Year | Papers |
 | --- | ---: |
-| 2026 | 49 |
-| 2025 | 132 |
+| 2026 | 136 |
+| 2025 | 133 |
 | 2024 | 181 |
 | 2023 | 136 |
 | 2022 | 72 |
@@ -353,15 +353,15 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 | 2019 | 17 |
 | 2018 | 5 |
 | 2017 | 5 |
-| **Total** | **651** |
+| **Total** | **739** |
 
-**Papers by topic**, on the website: [Foundation models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=foundation-models) (81) · [Large language models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=llm) (55) · [Multimodal](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=multimodal) (26) · [Transformers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=transformers) (104) · [Linear and MLP models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=linear-mlp) (53) · [CNNs and RNNs](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=cnn-rnn) (52) · [Mamba and state space models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=state-space) (23) · [Graph neural networks](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=gnn) (36) · [Diffusion and generative models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=generative) (43) · [Probabilistic forecasting](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=probabilistic) (46) · [Cross-variable modeling](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=multivariate) (97) · [Decomposition and frequency](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=decomposition) (121) · [Distribution shift](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=distribution-shift) (45) · [Irregular and missing data](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=irregular) (41) · [Spatio-temporal](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=spatio-temporal) (19) · [Efficient models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=efficiency) (51) · [Training and loss functions](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=training) (48) · [Representation learning](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=representation-learning) (47) · [Interpretability and causality](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=interpretability) (35) · [AutoML and model selection](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=automl) (18) · [Anomaly detection](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=anomaly-detection) (13) · [Classification](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=classification) (14) · [Surveys and position papers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=survey) (32) · [Benchmarks and datasets](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=benchmark) (40) · [Finance](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=finance) (27)
+**Papers by topic**, on the website: [Foundation models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=foundation-models) (104) · [Large language models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=llm) (63) · [Multimodal](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=multimodal) (32) · [Transformers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=transformers) (108) · [Linear and MLP models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=linear-mlp) (57) · [CNNs and RNNs](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=cnn-rnn) (54) · [Mamba and state space models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=state-space) (24) · [Graph neural networks](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=gnn) (41) · [Diffusion and generative models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=generative) (49) · [Probabilistic forecasting](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=probabilistic) (61) · [Cross-variable modeling](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=multivariate) (105) · [Decomposition and frequency](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=decomposition) (138) · [Distribution shift](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=distribution-shift) (57) · [Irregular and missing data](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=irregular) (49) · [Spatio-temporal](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=spatio-temporal) (28) · [Efficient models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=efficiency) (57) · [Training and loss functions](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=training) (58) · [Representation learning](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=representation-learning) (48) · [Interpretability and causality](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=interpretability) (36) · [AutoML and model selection](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=automl) (20) · [Anomaly detection](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=anomaly-detection) (17) · [Classification](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=classification) (15) · [Surveys and position papers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=survey) (32) · [Benchmarks and datasets](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=benchmark) (52) · [Finance](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=finance) (28)
 
 **Papers by venue**, on the website. A year is listed when the list has at least 5 of its papers. The [venue page](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/) has every venue.
 
 | Venue | Papers | By year |
 | --- | ---: | --- |
-| NeurIPS | 83 | [2026](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2026.html) (6) · [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2025.html) (14) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2024.html) (24) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2023.html) (16) · [2022](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2022.html) (11) · [2019](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2019.html) (5) |
+| NeurIPS | 172 | [2026](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2026.html) (95) · [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2025.html) (14) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2024.html) (24) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2023.html) (16) · [2022](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2022.html) (11) · [2019](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/neurips-2019.html) (5) |
 | ICML | 80 | [2026](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/icml-2026.html) (8) · [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/icml-2025.html) (23) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/icml-2024.html) (19) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/icml-2023.html) (15) · [2022](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/icml-2022.html) (11) |
 | ICLR | 78 | [2026](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2026.html) (21) · [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2025.html) (11) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2024.html) (28) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2023.html) (10) · [2022](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/iclr-2022.html) (5) |
 | AAAI | 69 | [2026](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/aaai-2026.html) (12) · [2025](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/aaai-2025.html) (22) · [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/aaai-2024.html) (14) · [2023](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/aaai-2023.html) (10) · [2022](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/aaai-2022.html) (5) |
@@ -369,6 +369,182 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 | TKDE | 9 | [2024](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/venues/tkde-2024.html) (5) |
 
 ### 2026
+
+- [Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting](https://arxiv.org/abs/2612.27960) `NeurIPS 2026`
+
+  - 17 Dec 2026, Zhimin Mei, et al.
+
+- [DynaPFN: Zero-Shot Dynamical System Forecasting with Tabular Prior-Fitted Networks](https://openreview.net/forum?id=m581slK2rD) `NeurIPS 2026`
+
+  - 06 Dec 2026, Chiara Roverato, et al.
+
+- [Learning Continuously Evolving Spatio-Temporal Explanations for Traffic Flow Forecasting](https://openreview.net/forum?id=FTEcriFiDS) `NeurIPS 2026`
+
+  - 06 Dec 2026, Cuiying Huo, et al.
+
+- [Knowing When Multivariate Forecasts Are Wrong](https://openreview.net/forum?id=B9zr3wpMiV) `NeurIPS 2026`
+
+  - 06 Dec 2026, Binli Luo, et al.
+
+- [Beyond Linear Decoders: Dynamic Expert-Coupled Optimal Decoding for Time Series Forecasting](https://openreview.net/forum?id=IVoznSuKtE) `NeurIPS 2026`
+
+  - 06 Dec 2026, Binwu Wang, et al.
+
+- [CREF: Forecasting Benchmarks for the Age of Agents](https://openreview.net/forum?id=QrrgR9gtNJ) `NeurIPS 2026`
+
+  - 06 Dec 2026, Andreas Auer, et al.
+
+- [Forecasting Microbial Dynamics: Evaluation Protocol and Prior-Spectrum Benchmark](https://openreview.net/forum?id=BxpHKQSVDH) `NeurIPS 2026`
+
+  - 06 Dec 2026, Fedor Sergeev, et al.
+
+- [Stability-Constrained Regime-Aware Forecasting for Heterogeneous Panel Time Series](https://openreview.net/forum?id=IJ0jP4TvfO) `NeurIPS 2026`
+
+  - 06 Dec 2026, Dmitry Zaytsev, et al.
+
+  - [[Official Code - PANAR-X](https://github.com/vkuskova/NeurIPS-18877)]
+
+- [PAS²: Physics-Anchored Spectral Reasoning for Air Quality Forecasting](https://openreview.net/forum?id=vqRvL96UZ4) `NeurIPS 2026`
+
+  - 06 Dec 2026, Haofeng Ying, et al.
+
+- [Filter Banks: from Low-Rank Representations to Deep Models for Efficient Time Series Forecasting](https://openreview.net/forum?id=VuOChaTi6n) `NeurIPS 2026`
+
+  - 06 Dec 2026, Ashutosh Vaishnav, et al.
+
+  - [[Official Code - FilterBanks](https://github.com/ashutoshvai1/FilterBanks)]
+
+- [WILD: Widely Linear Conditioning for Time Series Forecasting](https://openreview.net/forum?id=uQqn3Dq2Xm) `NeurIPS 2026`
+
+  - 06 Dec 2026, Binli Luo, et al.
+
+- [GAPS: Gradient-Aware Adaptation-Gap Scoring for Time-Series Anomaly Detection with Foundation Models](https://openreview.net/forum?id=ewNIO4p75i) `NeurIPS 2026`
+
+  - 06 Dec 2026, Jongwon Kim, et al.
+
+- [Understanding and Mitigating Structural Forgetting in Fine-Tuned Time Series Foundation Models](https://openreview.net/forum?id=xOIgmApw6e) `NeurIPS 2026`
+
+  - 06 Dec 2026, ZEYU SHI, et al.
+
+- [Visual Anchoring for Scenario-Guided Forecasting](https://openreview.net/forum?id=cINiv4G0rX) `NeurIPS 2026`
+
+  - 06 Dec 2026, Patara Trirat, et al.
+
+- [SDHilb: Schrödinger Dynamics-Guided Neural Network with Adaptive Multi-Scale Hilbert Transform for Time Series Forecasting](https://openreview.net/forum?id=QhvWgfIvTX) `NeurIPS 2026`
+
+  - 06 Dec 2026, Caihua He, et al.
+
+- [Online Change-point Detection using Foundation Probabilistic Forecasting Models](https://openreview.net/forum?id=xIyD2dHHEW) `NeurIPS 2026`
+
+  - 06 Dec 2026, Alan Moore, et al.
+
+- [Beyond Isolation: Neighbor-Consistent Data Pruning for Multivariate Time Series Forecasting](https://openreview.net/forum?id=B5ACjqvQ2x) `NeurIPS 2026`
+
+  - 06 Dec 2026, Zi Yang, et al.
+
+- [FISC: Time-Series Forecasting via First-Layer Statistical Calibration Constraints](https://openreview.net/forum?id=pAAOZakP4Y) `NeurIPS 2026`
+
+  - 06 Dec 2026, Hua Wang, et al.
+
+- [HAMSTAR: Hamiltonian Structured Inter-Period Refinement for Long-Term Time Series Forecasting](https://openreview.net/forum?id=eEsQ0do6ZT) `NeurIPS 2026`
+
+  - 06 Dec 2026, Jaeyo Chang, et al.
+
+- [BucpTSF: Breaking the Uniform Computation Paradigm in Time-Series Forecasting](https://openreview.net/forum?id=zMcy2fY2hW) `NeurIPS 2026`
+
+  - 06 Dec 2026, Hua Wang, et al.
+
+  - [[Official Code - BucpTSF](https://github.com/SIXLJH/BucpTSF)]
+
+- [TailFix: Mitigating Error Accumulation and Correcting Tail Deterioration in Long-Horizon Forecasting](https://openreview.net/forum?id=As8bch5HUh) `NeurIPS 2026`
+
+  - 06 Dec 2026, Hua Wang, et al.
+
+- [DSR-TSF: Spectrum-Driven Dynamic Routing for Efficient Long-Horizon Time Series Forecasting](https://openreview.net/forum?id=PwJVOO6ibd) `NeurIPS 2026`
+
+  - 06 Dec 2026, Hua Wang, et al.
+
+  - [[Official Code - DSR-TSF](https://github.com/leyiice/DSR-TSF)]
+
+- [Volatility-Whitened Probabilistic Residual Modeling for Long-Term Time Series Forecasting](https://openreview.net/forum?id=6UKbpYP6hi) `NeurIPS 2026`
+
+  - 06 Dec 2026, Fan Zhang, et al.
+
+- [QWaveNet: Quantum-Enhanced Wavelet Network for Time Series Forecasting](https://openreview.net/forum?id=Q75FP4Lcsi) `NeurIPS 2026`
+
+  - 06 Dec 2026, Fan Zhang, et al.
+
+- [ToLD: Efficient Time Series Forecasting via Tokenized Truncated Latent Diffusion](https://openreview.net/forum?id=0Gm2nx7nXH) `NeurIPS 2026`
+
+  - 06 Dec 2026, Jiayi Tian, et al.
+
+- [MDK-MoE: Multi-view Decomposed Kalman Mixture of Experts Framework for Non-stationary Time Series Forecasting](https://openreview.net/forum?id=cj2uMjP8zE) `NeurIPS 2026`
+
+  - 06 Dec 2026, Rui Hou, et al.
+
+  - [[Official Code - MDK-MoE](https://github.com/HRFarsighted/MDK-MOE)]
+
+- [IMTS-Tokenizer: Time-Aware Tokenization for Irregular Multivariate Time Series Forecasting](https://openreview.net/forum?id=ByB7qk2CMI) `NeurIPS 2026`
+
+  - 06 Dec 2026, Bin Xu, et al.
+
+  - [[Official Code - IMTS-Tokenizer](https://github.com/baimao00001/IMTS-Tokenizer)]
+
+- [REACT: A Lightweight Reliability-Aware Framework for Spatio-Temporal Out-of-Distribution Prediction](https://openreview.net/forum?id=QhZRZ8Fqcc) `NeurIPS 2026`
+
+  - 06 Dec 2026, Yongfeng Su, et al.
+
+- [Time–Frequency Non-Stationary Modeling for Multivariate Time Series Forecasting](https://openreview.net/forum?id=ToQ5pSsGvK) `NeurIPS 2026`
+
+  - 06 Dec 2026, Haoyi Zhao, et al.
+
+  - [[Official Code - TFNS](https://github.com/Yoon1230/TFNS)]
+
+- [FedCAG: Federated Causality-Aware Graph Learning for Multi-Cloud Workload Forecasting](https://openreview.net/forum?id=IvCj0BCLBL) `NeurIPS 2026`
+
+  - 06 Dec 2026, Yongcan Luo, et al.
+
+- [DSSNet: Deep Spectral Structure Profiling Network for Traffic Flow Prediction](https://openreview.net/forum?id=GLEaq95PAw) `NeurIPS 2026`
+
+  - 06 Dec 2026, Tao Wang, et al.
+
+- [Decomposing Temporal and Job-Induced Dynamics for Probabilistic Computing Workload Forecasting via Graph-Conditioned Dual-Branch Diffusion](https://openreview.net/forum?id=PQGRbKCkdM) `NeurIPS 2026`
+
+  - 06 Dec 2026, Baozhen Luo, et al.
+
+  - [[Official Code - GD-Diff](https://github.com/linb21/GD-Diff)]
+
+- [Rubato: Signature Attention for Irregular Multivariate Time Series Forecasting](https://openreview.net/forum?id=O1QyK9MzL5) `NeurIPS 2026`
+
+  - 06 Dec 2026, Jintao Yang, et al.
+
+- [OTformer: Non-Stationarity-Aware Adaptive Optimal Transport Attention for Time Series Forecasting](https://openreview.net/forum?id=vNR0rYjfuq) `NeurIPS 2026`
+
+  - 06 Dec 2026, Zhaowei Liu, et al.
+
+- [Nuwa: Evaluation-Grounded Agentic Construction of Time Series Forecasting Systems](https://openreview.net/forum?id=M7a9vo8Nj6) `NeurIPS 2026`
+
+  - 06 Dec 2026, Fanda Fan, et al.
+
+- [TimeOperator: A Function-to-Function Approach to Time Series Modeling](https://openreview.net/forum?id=5xJlZgQDqJ) `NeurIPS 2026`
+
+  - 06 Dec 2026, SheoYon Jhin, et al.
+
+- [CVTA: Cross-Variable Temporal Attention for Multivariate Irregular Time Series Prediction](https://arxiv.org/abs/2610.25584) `NeurIPS 2026`
+
+  - 29 Nov 2026, Ankitkumar Joshi, et al.
+
+- [GlucoFM-Bench: Benchmarking Time-Series Foundation Models for Blood Glucose Forecasting](https://arxiv.org/abs/2606.06881) `NeurIPS 2026`
+
+  - 25 Nov 2026, Baiying Lu, et al.
+
+  - [[Official Code - GlucoFM-Bench](https://github.com/Augmented-Health-Lab/GlucoseML_benchmark)]
+
+- [OrangeTree: A Linear and Tree-based Time Series Forecasting Model Supporting Multiple Input and Output Lengths](https://arxiv.org/abs/2611.31905) `NeurIPS 2026`
+
+  - 24 Nov 2026, Yiqi Tang, et al.
+
+  - [[Official Code - OrangeTree](https://github.com/Tang-Yiqi/OrangeTree)]
 
 - [From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting](https://arxiv.org/abs/2501.02945) `TMLR 2026`
 
@@ -382,11 +558,103 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - tirex-2](https://github.com/NX-AI/tirex-2)]
 
-- [Revisiting the Generic Transformer: Deconstructing a Strong Baseline for Time Series Foundation Models](https://arxiv.org/abs/2602.06909)
+- [SpikeSTAG: A Dendritic Compartmental Spiking Graph Network for Multivariate Time-Series Forecasting](https://arxiv.org/abs/2508.02069) `NeurIPS 2026`
+
+  - 23 Nov 2026, Bang Hu, et al.
+
+- [SpatialEpiBench: Benchmarking Spatial Information and Epidemic Priors in Forecasting](https://arxiv.org/abs/2605.06530) `NeurIPS 2026`
+
+  - 21 Nov 2026, Ruiqi Lyu, et al.
+
+  - [[Official Code - SpatialEpiBench](https://github.com/Rachel-Lyu/SpatialEpiBench)]
+
+- [Signature-Kernel Based Evaluation Metrics for Robust Probabilistic and Tail-Event Forecasting](https://arxiv.org/abs/2602.10182) `NeurIPS 2026`
+
+  - 18 Nov 2026, Benjamin R. Redhead, et al.
+
+  - [[Official Code - CSigSuite](https://github.com/BenjaminRedhead/CSigSuite)]
+
+- [Dirichlet-Guided Group Forecasting for Alleviating Over-smoothing in Time Series Forecasting](https://arxiv.org/abs/2606.10592) `NeurIPS 2026`
+
+  - 18 Nov 2026, Xingyu Zhang, et al.
+
+  - [[Official Code - DGF](https://github.com/Zh-XY22/DGF)]
+
+- [MSAR: Next-Scale Autoregressive Forecasting for Time Series via Modular Multi-Scale Decoupling](https://arxiv.org/abs/2611.20714) `NeurIPS 2026`
+
+  - 16 Nov 2026, Fanda Fan, et al.
+
+  - [[Official Code - MSAR](https://github.com/BenchCouncil/MSAR)]
+
+- [Ensemble Modeling for Time Series Forecasting: an Adaptive Robust Optimization Approach](https://arxiv.org/abs/2304.04308) `NeurIPS 2026`
+
+  - 14 Nov 2026, Léonard Boussioux, et al.
+
+- [SLiDE: Structured Linear Dynamics for Forecasting with Exogenous Inputs](https://arxiv.org/abs/2611.19586) `NeurIPS 2026`
+
+  - 14 Nov 2026, Sebastian Pütz, et al.
+
+- [VETime: Vision Enhanced Zero-Shot Time Series Anomaly Detection](https://arxiv.org/abs/2602.16681) `NeurIPS 2026`
+
+  - 09 Nov 2026, Yingyuan Yang, et al.
+
+- [Revisiting the Generic Transformer: Deconstructing a Strong Baseline for Time Series Foundation Models](https://arxiv.org/abs/2602.06909) `NeurIPS 2026`
 
   - 06 Nov 2026, Yunshi Wen, et al.
 
   - [[Official Code - PatchTST-FM](https://github.com/ibm-granite/granite-tsfm)]
+
+- [SIMBAD: Spatio-Temporal Traffic Forecasting Robust to Aperiodicity](https://arxiv.org/abs/2611.09015) `NeurIPS 2026`
+
+  - 06 Nov 2026, Daniel Y. Lee, et al.
+
+- [Differencing the Diffusion Trajectory toward Uncertain Components for Time Series Forecasting](https://arxiv.org/abs/2607.22599) `NeurIPS 2026`
+
+  - 05 Nov 2026, Chen Su, et al.
+
+  - [[Official Code - DiffDiff](https://github.com/synlp/DiffDiff)]
+
+- [Echoes of Error: Residual-Directional Local Rollout Consistency for Timeseries Forecasting](https://arxiv.org/abs/2611.07473) `NeurIPS 2026`
+
+  - 05 Nov 2026, Zheng Wang, et al.
+
+  - [[Official Code - Echoes-Of-Error](https://github.com/Wangzzzzzzzz/Echoes-Of-Error)]
+
+- [TSQAgent: Rating Time Series Data Quality via Dedicated Agentic Reasoning](https://arxiv.org/abs/2606.03629) `NeurIPS 2026`
+
+  - 05 Nov 2026, Shunyu Wu, et al.
+
+- [fev-bench: A Realistic Benchmark for Time Series Forecasting](https://arxiv.org/abs/2509.26468) `NeurIPS 2026`
+
+  - 04 Nov 2026, Oleksandr Shchur, et al.
+
+- [Koopman Generative Operators for Efficient Probabilistic Time-Series Forecasting](https://arxiv.org/abs/2611.04760) `NeurIPS 2026`
+
+  - 03 Nov 2026, Raz Marshanski, et al.
+
+  - [[Official Code - KGO](https://github.com/azencot-group/KGO)]
+
+- [TSFM Meets LLM: Context as Covariates](https://arxiv.org/abs/2611.05515) `NeurIPS 2026`
+
+  - 03 Nov 2026, Hemanth Ram, et al.
+
+- [TStruct: Learning Shared Temporal Structures for Long-Term Time Series Forecasting](https://arxiv.org/abs/2610.17864) `NeurIPS 2026`
+
+  - 03 Nov 2026, Yangze Li, et al.
+
+  - [[Official Code - TStruct](https://github.com/yangzeli/TStruct)]
+
+- [Benchmarking Sensor-Fault Robustness in Forecasting](https://arxiv.org/abs/2605.10822) `NeurIPS 2026`
+
+  - 03 Nov 2026, Alexander Windmann, et al.
+
+  - [[Official Code - SensorFault-Bench](https://github.com/awindmann/SensorFault-Bench)]
+
+- [Evaluating Uncertainty Calibration in Probabilistic Time Series Foundation Models](https://arxiv.org/abs/2611.03592) `NeurIPS 2026`
+
+  - 02 Nov 2026, Thomas Decker, et al.
+
+  - [[Official Code - tsfm-calibration](https://github.com/thomdeck/tsfm-calibration)]
 
 - [Timestral](https://arxiv.org/abs/2610.37585)
 
@@ -394,17 +662,83 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - timestral](https://github.com/mistralai/timestral)]
 
+- [Multivariate Time Series Forecasting needs Cross Variable Loss](https://arxiv.org/abs/2608.05742) `NeurIPS 2026`
+
+  - 26 Oct 2026, Kuiye Ding, et al.
+
+  - [[Official Code - CvLoss](https://github.com/Day333/CvLoss)]
+
 - [TimePrune: Budgeted Temporal Pruning for Efficient Multimodal Time Series Analysis](https://aclanthology.org/2026.emnlp-main.805/) `EMNLP 2026`
 
   - 24 Oct 2026, Chenghao Liu, et al.
 
   - [[Official Code - TimePrune](https://github.com/coenliu/timeprune)]
 
+- [When to Trust Memory: Retrieval-Guided Probabilistic Spatiotemporal Forecasting under Distribution Shift](https://arxiv.org/abs/2610.32329) `NeurIPS 2026`
+
+  - 23 Oct 2026, Haochen Lv, et al.
+
+  - [[Official Code - REMIND](https://github.com/LvHaochenBANG/REMIND)]
+
+- [Robust Residual Correction via Selective Deployment for Time Series Forecasting](https://arxiv.org/abs/2512.22428) `NeurIPS 2026`
+
+  - 20 Oct 2026, Jianxiang Xie, et al.
+
+  - [[Official Code - CRC](https://github.com/cruiseresearchgroup/CRC)]
+
+- [MMTA: Benchmarking Multimodal Temporal Analysis with Time Series, Text, and Vision](https://arxiv.org/abs/2610.17856) `NeurIPS 2026`
+
+  - 19 Oct 2026, Ziyang Zhang, et al.
+
+- [Dynamic Dual-Feedback Conformal Inference for Time Series Forecasting](https://arxiv.org/abs/2610.26987) `NeurIPS 2026`
+
+  - 19 Oct 2026, Songlin Du, et al.
+
+  - [[Official Code - DDCI](https://github.com/sdu1998/DDCI)]
+
+- [From Retrieval to Recognition:Knowledge-Enhanced Post-training of Time Series Foundation Models for Classification](https://arxiv.org/abs/2610.26114) `NeurIPS 2026`
+
+  - 19 Oct 2026, Zhen Liu, et al.
+
+  - [[Official Code - R2R](https://github.com/ZLiu21/R2R)]
+
+- [Paloma: Phase-Conditioned Residual Modulation for Time Series Forecasting](https://arxiv.org/abs/2610.25392) `NeurIPS 2026`
+
+  - 18 Oct 2026, Jingru Fei, et al.
+
+  - [[Official Code - Paloma](https://github.com/TSTS13/Paloma)]
+
+- [OliO: ODE-based Linear Transition Operator for Self-Supervised Time Series Forecasting](https://arxiv.org/abs/2610.23345) `NeurIPS 2026`
+
+  - 16 Oct 2026, Kwangryeol Park, et al.
+
+  - [[Official Code - OliO](https://github.com/eai-lab/OliO)]
+
 - [DiffPTS: Rethinking Diffusion ELBO for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2609.32363) `NeurIPS 2026`
 
   - 14 Oct 2026, Weiwei Ye, et al.
 
   - [[Official Code - DiffPTS](https://github.com/wwy155/DiffPTS)]
+
+- [TimeES: Probabilistic and Deterministic Time Series Forecasting via Evolutionary Spectra](https://arxiv.org/abs/2609.32384) `NeurIPS 2026`
+
+  - 14 Oct 2026, Weiwei Ye, et al.
+
+  - [[Official Code - TimeES](https://github.com/wwy155/TimeES)]
+
+- [Probabilistic Circuits for Irregular Multivariate Time Series Forecasting](https://arxiv.org/abs/2604.27814) `NeurIPS 2026`
+
+  - 13 Oct 2026, Christian Klötergens, et al.
+
+  - [[Official Code - CircuITS-for-IMTS](https://github.com/kloetergensc/CircuITS-for-IMTS)]
+
+- [AeroChem: Closed-loop Physics-Informed State Space Modeling for Long-term Chemically-Reactive Air Quality Forecasting](https://arxiv.org/abs/2610.16630) `NeurIPS 2026`
+
+  - 12 Oct 2026, Kien Le Trung, et al.
+
+- [SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting](https://arxiv.org/abs/2610.11229) `NeurIPS 2026`
+
+  - 08 Oct 2026, Van Dai Do, et al.
 
 - [DistDF: Time-Series Forecasting Needs Joint-Distribution Wasserstein Alignment](https://arxiv.org/abs/2510.24574) `ICLR 2026`
 
@@ -418,17 +752,51 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - ORCA](https://github.com/Fifthky/ORCA)]
 
+- [Existence Precedes Value: Joint Modeling of Observational Existence and Evolving States in Time Series Forecasting](https://arxiv.org/abs/2606.13571) `NeurIPS 2026`
+
+  - 30 Sep 2026, Yifan Hu, et al.
+
+- [Raw-Routed Mixture of Adapters: A Causal Intervention for Routing Collapse in Time Series Foundation Models](https://arxiv.org/abs/2609.39445) `NeurIPS 2026`
+
+  - 30 Sep 2026, Hung Phan, et al.
+
 - [Kairos: Toward Adaptive and Parameter-Efficient Time Series Foundation Models](https://arxiv.org/abs/2509.25826) `NeurIPS 2026`
 
   - 28 Sep 2026, Kun Feng, et al.
 
   - [[Official Code - Kairos](https://github.com/foundation-model-research/Kairos)]
 
+- [AdaST: Adaptive Coupling for Spatial-Temporal Forecasting](https://arxiv.org/abs/2609.36119) `NeurIPS 2026`
+
+  - 28 Sep 2026, Zhenyu Lei, et al.
+
+- [Filtered Conformal Ellipsoids for Graph-Native Time Series](https://arxiv.org/abs/2606.17014) `NeurIPS 2026`
+
+  - 25 Sep 2026, Yannick Limmer
+
+  - [[Official Code - filter-cp](https://github.com/YannickLimmer/filter-cp)]
+
+- [FLAME: Flow Enhanced Legendre Memory Models for General Time Series Forecasting](https://arxiv.org/abs/2512.14253) `NeurIPS 2026`
+
+  - 25 Sep 2026, Xingjian Wu, et al.
+
 - [MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters](https://arxiv.org/abs/2608.23473) `EMNLP 2026`
 
   - 03 Sep 2026, ChengAo Shen, et al.
 
   - [[Official Code - MetaCaster](https://github.com/D2I-Group/metacaster)]
+
+- [OATS: Online Data Augmentation for Time Series Foundation Models](https://arxiv.org/abs/2601.19040) `NeurIPS 2026`
+
+  - 09 Aug 2026, Junwei Deng, et al.
+
+  - [[Official Code - OATS](https://github.com/microsoft/TimeCraft)]
+
+- [Align-RAG: Alignment Is All You Need for TSFM In-Context Learning](https://arxiv.org/abs/2608.05571) `NeurIPS 2026`
+
+  - 06 Aug 2026, Mohammad Asadi, et al.
+
+  - [[Official Code - Align-RAG](https://github.com/masadi-99/align-rag)]
 
 - [Channel Adapter for Time Series Foundation Models in Zero-Shot Multivariate Forecasting](https://proceedings.mlr.press/v306/li26bu.html) `ICML 2026`
 
@@ -448,6 +816,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - FlowState](https://github.com/ibm-granite/granite-tsfm/tree/main/tsfm_public/models/flowstate)]
 
+- [TS-ICL: A Flexible Time-Indexed Foundation Model for Time Series via In-Context Learning](https://arxiv.org/abs/2606.05878) `NeurIPS 2026`
+
+  - 13 Jun 2026, Etienne Le Naour, et al.
+
+  - [[Official Code - TS-ICL](https://github.com/EDF-Lab/ts-icl)]
+
 - [Falcon-X: A Time Series Foundation Model for Heterogeneous Multivariate Modeling](https://arxiv.org/abs/2605.27286) `NeurIPS 2026`
 
   - 09 Jun 2026, Yiding Liu, et al.
@@ -460,17 +834,37 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - toto](https://github.com/DataDog/toto)]
 
+- [RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting](https://arxiv.org/abs/2606.02852) `NeurIPS 2026`
+
+  - 01 Jun 2026, Jainam Dhruva, et al.
+
+  - [[Official Code - RESCAST-100K](https://github.com/jdhruva03/RESCAST-100K)]
+
+- [Why Do Time Series Models Need Long Context Windows?](https://arxiv.org/abs/2606.01999) `NeurIPS 2026`
+
+  - 01 Jun 2026, Luca Butera, et al.
+
+  - [[Official Code - wlcw](https://github.com/LucaButera/wlcw)]
+
 - [Position: Current Benchmarking Hinders Real Progress in Deep Learning for Time Series Forecasting](https://arxiv.org/abs/2512.22702) `ICML 2026`
 
   - 30 May 2026, Valentina Moretti, et al.
 
   - [[Official Code - deep-forecasting-benchmarking-issues](https://github.com/valentina-moretti/deep-forecasting-benchmarking-issues)]
 
+- [Rethinking Post-Training Recipes for Multimodal Time-Series Forecasting](https://arxiv.org/abs/2605.29401) `NeurIPS 2026`
+
+  - 28 May 2026, Haoxin Liu, et al.
+
 - [Beyond Holistic Models: Systematic Component-level Benchmarking of Deep Multivariate Time-Series Forecasting](https://arxiv.org/abs/2605.26562) `KDD 2026`
 
   - 26 May 2026, Shuang Liang, et al.
 
   - [[Official Code - TSCOMP](https://github.com/SUFE-AILAB/TSCOMP)]
+
+- [AME-TS: Anchored Mixture-of-Experts for Time Series Forecasting](https://arxiv.org/abs/2605.25166) `NeurIPS 2026`
+
+  - 24 May 2026, Rui Wang, et al.
 
 - [SeesawNet: Towards Non-stationary Time Series Forecasting with Balanced Modeling of Common and Specific Dependencies](https://arxiv.org/abs/2605.14551) `IJCAI 2026`
 
@@ -484,11 +878,31 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - RootPurge](https://github.com/Wangzzzzzzzz/RootPurge)]
 
+- [TimeClaw: A Time-Series AI Agent with Exploratory Execution Learning](https://arxiv.org/abs/2605.10038) `NeurIPS 2026`
+
+  - 11 May 2026, Hangchen Liu, et al.
+
 - [EventTSF: Event-Aware Non-Stationary Time Series Forecasting](https://arxiv.org/abs/2508.13434) `IJCAI 2026`
 
   - 10 May 2026, Yunfeng Ge, et al.
 
   - [[Official Code - EventTSF](https://github.com/WinfredGe/EventTSF)]
+
+- [Hermes: A Multi-Scale Spatial-Temporal Hypergraph Network for Stock Time Series Forecasting](https://arxiv.org/abs/2509.23668) `NeurIPS 2026`
+
+  - 09 May 2026, Xiangfei Qiu, et al.
+
+- [Does Synthetic Data Help? Empirical Evidence from Deep Learning Time Series Forecasters](https://arxiv.org/abs/2605.06032) `NeurIPS 2026`
+
+  - 07 May 2026, Hugo Cazaux, et al.
+
+  - [[Official Code - synthetic-ts](https://github.com/hugoiscracked/synthetic-ts)]
+
+- [PAMod: Modeling Cyclical Shifts via Phase-Amplitude Modulation for Non-stationary Time Series Forecasting](https://arxiv.org/abs/2605.00466) `NeurIPS 2026`
+
+  - 01 May 2026, Yingbo Zhou, et al.
+
+  - [[Official Code - PAMod](https://github.com/ZYBOBO/PAMod_NeurIPS)]
 
 - [TEDM: Time Series Forecasting with Elucidated Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0ba40a7aaea28fb9b4fc4a2229fddb71-Abstract-Conference.html) `ICLR 2026`
 
@@ -600,6 +1014,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 09 Feb 2026, Yubin Kim, et al.
 
+- [Empowering Time Series Analysis with Large-Scale Multimodal Pretraining](https://arxiv.org/abs/2602.05646) `NeurIPS 2026`
+
+  - 05 Feb 2026, Peng Chen, et al.
+
+  - [[Official Code - HORAI](https://github.com/decisionintelligence/HORAI)]
+
 - [Moirai 2.0: When Less Is More for Time Series Forecasting](https://arxiv.org/abs/2511.11698)
 
   - 03 Feb 2026, Chenghao Liu, et al.
@@ -609,6 +1029,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [Position: The Inevitable End of One-Architecture-Fits-All-Domains in Time Series Forecasting](https://arxiv.org/abs/2602.01736)
 
   - 02 Feb 2026, Qinwei Ma, et al.
+
+- [To See Far, Look Close: Evolutionary Forecasting for Long-term Time Series](https://arxiv.org/abs/2601.23114) `NeurIPS 2026`
+
+  - 02 Feb 2026, Jiaming Ma, et al.
+
+  - [[Official Code - EvolutionaryForecasting](https://github.com/PoorOtterBob/EvolutionaryForecasting)]
 
 - [Conformal Prediction Algorithms for Time Series Forecasting: Methods and Benchmarking](https://arxiv.org/abs/2601.18509)
 
@@ -821,6 +1247,10 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [Time Series Foundation Models: Benchmarking Challenges and Requirements](https://arxiv.org/abs/2510.13654)
 
   - 15 Oct 2025, Marcel Meyer, et al.
+
+- [STAR: Boosting Time Series Foundation Models for Anomaly Detection through State-aware Adapter](https://arxiv.org/abs/2510.16014) `NeurIPS 2026`
+
+  - 15 Oct 2025, Hanyin Cheng, et al.
 
 - [Multi-Scale Finetuning for Encoder-based Time Series Foundation Models](https://arxiv.org/abs/2506.14087) `NeurIPS 2025`
 
