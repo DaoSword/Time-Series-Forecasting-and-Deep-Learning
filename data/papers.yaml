@@ -524,6 +524,16 @@
     - label: "Official Code - tsfm-calibration"
       url: "https://github.com/thomdeck/tsfm-calibration"
 
+- title: "AliO: Output Alignment Matters in Long-Term Time Series Forecasting"
+  url: "https://arxiv.org/abs/2610.11213"
+  date: 2026-11-02
+  authors: "Kwangryeol Park, et al."
+  venue: "NeurIPS 2025"
+  topics: [training]
+  links:
+    - label: "Official Code - AliO"
+      url: "https://github.com/eai-lab/AliO"
+
 - title: "Timestral"
   url: "https://arxiv.org/abs/2610.37585"
   date: 2026-10-27
@@ -680,6 +690,16 @@
   links:
     - label: "Official Code - DistDF"
       url: "https://github.com/Master-PLC/DistDF"
+
+- title: "Time-o1: Time-Series Forecasting Needs Transformed Label Alignment"
+  url: "https://arxiv.org/abs/2505.17847"
+  date: 2026-10-06
+  authors: "Hao Wang, et al."
+  venue: "NeurIPS 2025"
+  topics: [training]
+  links:
+    - label: "Official Code - Time-o1"
+      url: "https://github.com/Master-PLC/Time-o1"
 
 - title: "Learning the Context of Errors: Black-Box Online Adaptation of Time Series Foundation Models"
   url: "https://arxiv.org/abs/2606.14222"
@@ -1445,6 +1465,16 @@
   venue: "ICML 2026"
   topics: [spatio-temporal]
 
+- title: "FlowMixer: A Depth-Agnostic Neural Architecture for Interpretable Spatiotemporal Forecasting"
+  url: "https://arxiv.org/abs/2505.16786"
+  date: 2026-05-16
+  authors: "Fares B. Mehouachi, et al."
+  venue: "NeurIPS 2025"
+  topics: [linear-mlp, interpretability]
+  links:
+    - label: "Official Code - FlowMixer"
+      url: "https://github.com/FaresBMehouachi/FlowMixer"
+
 - title: "PESD-TSF: A Period-Aware and Explicit Structured Decomposition Framework for Long-Term Time Series Forecasting"
   url: "https://arxiv.org/abs/2605.16449"
   date: 2026-05-15
@@ -2189,6 +2219,16 @@
   venue: "ICML 2026"
   topics: [transformers]
 
+- title: "Neural MJD: Neural Non-Stationary Merton Jump Diffusion for Time Series Prediction"
+  url: "https://arxiv.org/abs/2506.04542"
+  date: 2026-02-09
+  authors: "Yuanpei Gao, et al."
+  venue: "NeurIPS 2025"
+  topics: [probabilistic, distribution-shift]
+  links:
+    - label: "Official Code - Neural MJD"
+      url: "https://github.com/DSL-Lab/neural-MJD"
+
 - title: "Empowering Time Series Analysis with Large-Scale Multimodal Pretraining"
   url: "https://arxiv.org/abs/2602.05646"
   date: 2026-02-05
@@ -2247,6 +2287,20 @@
   authors: "Xiangfei Qiu, et al."
   venue: "ICML 2026"
   topics: [decomposition, irregular]
+
+- title: "TRACE: Grounding Time Series in Context for Multimodal Embedding and Retrieval"
+  url: "https://arxiv.org/abs/2506.09114"
+  date: 2026-01-31
+  authors: "Jialin Chen, et al."
+  venue: "NeurIPS 2025"
+  topics: [multimodal, representation-learning]
+
+- title: "True Zero-Shot Inference of Dynamical Systems Preserving Long-Term Statistics"
+  url: "https://arxiv.org/abs/2505.13192"
+  date: 2026-01-31
+  authors: "Christoph Jürgen Hemmer, et al."
+  venue: "NeurIPS 2025"
+  topics: [foundation-models, cnn-rnn]
 
 - title: "Conformal Prediction Algorithms for Time Series Forecasting: Methods and Benchmarking"
   url: "https://arxiv.org/abs/2601.18509"
@@ -2317,6 +2371,16 @@
   venue: "ICLR 2026"
   topics: [foundation-models]
 
+- title: "TimePerceiver: An Encoder-Decoder Framework for Generalized Time-Series Forecasting"
+  url: "https://arxiv.org/abs/2512.22550"
+  date: 2025-12-27
+  authors: "Jaebin Lee, et al."
+  venue: "NeurIPS 2025"
+  topics: [transformers, training]
+  links:
+    - label: "Official Code - TimePerceiver"
+      url: "https://github.com/efficient-learning-lab/TimePerceiver"
+
 - title: "Dynamic Sector Fusion Transformer for Stock Index Prediction"
   url: "https://dl.acm.org/doi/10.1145/3772726.3772794"
   date: 2025-12-16
@@ -2333,6 +2397,13 @@
   links:
     - label: "Official Code - FusAD"
       url: "https://github.com/zhangda1018/FusAD"
+
+- title: "MIRA: Medical Time Series Foundation Model for Real-World Health Data"
+  url: "https://arxiv.org/abs/2506.07584"
+  date: 2025-12-16
+  authors: "Hao Li, et al."
+  venue: "NeurIPS 2025"
+  topics: [foundation-models, irregular]
 
 - title: "TwinFormer: A Dual-Level Transformer for Long-Sequence Time-Series Forecasting"
   url: "https://arxiv.org/abs/2512.12301"
@@ -2353,6 +2424,115 @@
     - label: "Official Code - Sonnet"
       url: "https://github.com/ClaudiaShu/Sonnet"
 
+- title: "Bridging Time and Linguistics: LLMs as Time Series Analyzer through Symbolization and Segmentation"
+  url: "https://openreview.net/forum?id=nOv6z9RHA5"
+  date: 2025-12-02
+  authors: "Jianyang Qin, et al."
+  venue: "NeurIPS 2025"
+  topics: [llm, decomposition]
+  links:
+    - label: "Official Code - S2TS-LLM"
+      url: "https://github.com/JianyangQin/S2TS-LLM"
+
+- title: "Delving into Large Language Models for Effective Time-Series Anomaly Detection"
+  url: "https://openreview.net/forum?id=6rpy7X1Of8"
+  date: 2025-12-02
+  authors: "JUN WOO PARK, et al."
+  venue: "NeurIPS 2025"
+  topics: [llm, anomaly-detection]
+  links:
+    - label: "Official Code - LLM-TSAD"
+      url: "https://github.com/junwoopark92/LLM-TSAD"
+
+- title: "Unified Transferability Metrics for Time Series Foundation Models"
+  url: "https://openreview.net/forum?id=atY7t0Krp6"
+  date: 2025-12-02
+  authors: "Weiyang Zhang, et al."
+  venue: "NeurIPS 2025"
+  topics: [foundation-models, automl]
+
+- title: "Towards Accurate Time Series Forecasting via Implicit Decoding"
+  url: "https://openreview.net/forum?id=gqoeQPhQcE"
+  date: 2025-12-02
+  authors: "Xinyu Li, et al."
+  venue: "NeurIPS 2025"
+  topics: [decomposition]
+  links:
+    - label: "Official Code - Implicit-Forecaster"
+      url: "https://github.com/rakuyorain/Implicit-Forecaster"
+
+- title: "DecompNet: Enhancing Time Series Forecasting Models with Implicit Decomposition"
+  url: "https://openreview.net/forum?id=ioXn68lBjO"
+  date: 2025-12-02
+  authors: "Donghao Luo, et al."
+  venue: "NeurIPS 2025"
+  topics: [decomposition]
+
+- title: "Less but More: Linear Adaptive Graph Learning Empowering Spatiotemporal Forecasting"
+  url: "https://openreview.net/forum?id=jCGwSLwOt9"
+  date: 2025-12-02
+  authors: "Jiaming Ma, et al."
+  venue: "NeurIPS 2025"
+  topics: [gnn, spatio-temporal, efficiency]
+  links:
+    - label: "Official Code - MAGE"
+      url: "https://github.com/PoorOtterBob/MAGE"
+
+- title: "MoFo: Empowering Long-term Time Series Forecasting with Periodic Pattern Modeling"
+  url: "https://openreview.net/forum?id=sbvLts2HqR"
+  date: 2025-12-02
+  authors: "Jiaming Ma, et al."
+  venue: "NeurIPS 2025"
+  topics: [transformers, decomposition]
+  links:
+    - label: "Official Code - MoFo"
+      url: "https://github.com/PoorOtterBob/MoFo"
+
+- title: "Many Minds, One Goal: Time Series Forecasting via Sub-task Specialization and Inter-agent Cooperation"
+  url: "https://openreview.net/forum?id=Uon41HfqR3"
+  date: 2025-12-02
+  authors: "Qihe Huang, et al."
+  venue: "NeurIPS 2025"
+  topics: [automl]
+
+- title: "Enhancing the Maximum Effective Window for Long-Term Time Series Forecasting"
+  url: "https://openreview.net/forum?id=Gmwsy7TlFI"
+  date: 2025-12-02
+  authors: "Jiahui Zhang, et al."
+  venue: "NeurIPS 2025"
+  topics: [transformers, state-space]
+  links:
+    - label: "Official Code - PIH"
+      url: "https://github.com/forever-ly/PIH"
+
+- title: "Investigating Hallucinations of Time Series Foundation Models through Signal Subspace Analysis"
+  url: "https://openreview.net/forum?id=vgfG8sEVf9"
+  date: 2025-12-02
+  authors: "Yufeng Zou, et al."
+  venue: "NeurIPS 2025"
+  topics: [foundation-models, interpretability]
+
+- title: "Learning to Factorize Spatio-Temporal Foundation Models"
+  url: "https://openreview.net/forum?id=d4CZoiaXeC"
+  date: 2025-12-02
+  authors: "Siru Zhong, et al."
+  venue: "NeurIPS 2025"
+  topics: [foundation-models, spatio-temporal]
+
+- title: "Self-Perturbed Anomaly-Aware Graph Dynamics for Multivariate Time-Series Anomaly Detection"
+  url: "https://openreview.net/forum?id=hJJnwcvE2M"
+  date: 2025-12-02
+  authors: "Jinyu Cai, et al."
+  venue: "NeurIPS 2025"
+  topics: [gnn, anomaly-detection]
+
+- title: "Conformal Prediction for Time-series Forecasting with Change Points"
+  url: "https://arxiv.org/abs/2509.02844"
+  date: 2025-12-01
+  authors: "Sophia Sun, et al."
+  venue: "NeurIPS 2025"
+  topics: [probabilistic, distribution-shift]
+
 - title: "Time Series Forecasting via Direct Per-Step Probability Distribution Modeling"
   url: "https://arxiv.org/abs/2511.23260"
   date: 2025-11-28
@@ -2362,6 +2542,16 @@
   links:
     - label: "Official Code - interPDN"
       url: "https://github.com/leonardokong486/interPDN"
+
+- title: "TARFVAE: Efficient One-Step Generative Time Series Forecasting via TARFLOW based VAE"
+  url: "https://arxiv.org/abs/2511.22853"
+  date: 2025-11-28
+  authors: "Jiawen Wei, et al."
+  venue: "NeurIPS 2025"
+  topics: [generative, probabilistic, efficiency]
+  links:
+    - label: "Official Code - TARFVAE"
+      url: "https://github.com/Gavine77/TARFVAE"
 
 - title: "RI-Loss: A Learnable Residual-Informed Loss for Time Series Forecasting"
   url: "https://arxiv.org/abs/2511.10130"
@@ -2373,12 +2563,29 @@
     - label: "Official Code - RI-Loss"
       url: "https://github.com/shang-xl/RI-Loss"
 
+- title: "TS-RAG: Retrieval-Augmented Generation based Time Series Foundation Models are Stronger Zero-Shot Forecaster"
+  url: "https://arxiv.org/abs/2503.07649"
+  date: 2025-11-25
+  authors: "Kanghui Ning, et al."
+  venue: "NeurIPS 2025"
+  topics: [foundation-models]
+  links:
+    - label: "Official Code - TS-RAG"
+      url: "https://github.com/UConn-DSIS/TS-RAG"
+
 - title: "SimDiff: Simpler Yet Better Diffusion Model for Time Series Point Forecasting"
   url: "https://arxiv.org/abs/2511.19256"
   date: 2025-11-24
   authors: "Hang Ding, et al."
   venue: "AAAI 2026"
   topics: [generative]
+
+- title: "xLSTM-Mixer: Multivariate Time Series Forecasting by Mixing via Scalar Memories"
+  url: "https://arxiv.org/abs/2410.16928"
+  date: 2025-11-20
+  authors: "Maurice Kraus, et al."
+  venue: "NeurIPS 2025"
+  topics: [cnn-rnn, multivariate]
 
 - title: "Adapformer: Adaptive Channel Management for Multivariate Time Series Forecasting"
   url: "https://arxiv.org/abs/2511.14632"
@@ -2463,6 +2670,13 @@
     - label: "Official Code - toto"
       url: "https://github.com/DataDog/toto"
 
+- title: "Forging Time Series with Language: A Large Language Model Approach to Synthetic Data Generation"
+  url: "https://arxiv.org/abs/2505.17103"
+  date: 2025-11-03
+  authors: "Cécile Rousseau, et al."
+  venue: "NeurIPS 2025"
+  topics: [llm, generative]
+
 - title: "SST: Multi-Scale Hybrid Mamba-Transformer Experts for Time Series Forecasting"
   url: "https://arxiv.org/abs/2404.14757"
   date: 2025-11-02
@@ -2510,6 +2724,16 @@
     - label: "Official Code - selective-learning"
       url: "https://github.com/GestaltCogTeam/selective-learning"
 
+- title: "Learning with Calibration: Exploring Test-Time Computing of Spatio-Temporal Forecasting"
+  url: "https://arxiv.org/abs/2506.00635"
+  date: 2025-10-29
+  authors: "Wei Chen, et al."
+  venue: "NeurIPS 2025"
+  topics: [distribution-shift, spatio-temporal]
+  links:
+    - label: "Official Code - ST-TTC"
+      url: "https://github.com/Onedean/ST-TTC"
+
 - title: "Quadratic Direct Forecast for Training Multi-Step Time-Series Forecast Models"
   url: "https://arxiv.org/abs/2511.00053"
   date: 2025-10-28
@@ -2536,6 +2760,16 @@
   authors: "Tengxue Zhang, et al."
   venue: "ICLR 2026"
   topics: [foundation-models, automl]
+
+- title: "DBLoss: Decomposition-based Loss Function for Time Series Forecasting"
+  url: "https://arxiv.org/abs/2510.23672"
+  date: 2025-10-27
+  authors: "Xiangfei Qiu, et al."
+  venue: "NeurIPS 2025"
+  topics: [decomposition, training]
+  links:
+    - label: "Official Code - DBLoss"
+      url: "https://github.com/decisionintelligence/DBLoss"
 
 - title: "DMSC: Dynamic Multi-Scale Coordination Framework for Time Series Forecasting"
   url: "https://arxiv.org/abs/2508.02753"
@@ -2577,6 +2811,20 @@
     - label: "Official Code - TSFM-Biases"
       url: "https://github.com/amazon-science/TSFM-Biases"
 
+- title: "TimeWak: Temporal Chained-Hashing Watermark for Time Series Data"
+  url: "https://arxiv.org/abs/2506.06407"
+  date: 2025-10-22
+  authors: "Zhi Wen Soi, et al."
+  venue: "NeurIPS 2025"
+  topics: [generative]
+
+- title: "Online Time Series Forecasting with Theoretical Guarantees"
+  url: "https://arxiv.org/abs/2510.18281"
+  date: 2025-10-21
+  authors: "Zijian Li, et al."
+  venue: "NeurIPS 2025"
+  topics: [distribution-shift]
+
 - title: "Enhancing Time Series Forecasting through Selective Representation Spaces: A Patch Perspective"
   url: "https://arxiv.org/abs/2510.14510"
   date: 2025-10-20
@@ -2586,6 +2834,46 @@
   links:
     - label: "Official Code - SRSNet"
       url: "https://github.com/decisionintelligence/SRSNet"
+
+- title: "Diffusion Transformers as Open-World Spatiotemporal Foundation Models"
+  url: "https://arxiv.org/abs/2411.12164"
+  date: 2025-10-20
+  authors: "Yuan Yuan, et al."
+  venue: "NeurIPS 2025"
+  topics: [foundation-models, generative, spatio-temporal]
+  links:
+    - label: "Official Code - UrbanDiT"
+      url: "https://github.com/tsinghua-fib-lab/UrbanDiT"
+
+- title: "Synthetic Series-Symbol Data Generation for Time Series Foundation Models"
+  url: "https://arxiv.org/abs/2510.08445"
+  date: 2025-10-20
+  authors: "Wenxuan Wang, et al."
+  venue: "NeurIPS 2025"
+  topics: [foundation-models]
+  links:
+    - label: "Official Code - SymTime"
+      url: "https://github.com/wwhenxuan/SymTime"
+
+- title: "TimeEmb: A Lightweight Static-Dynamic Disentanglement Framework for Time Series Forecasting"
+  url: "https://arxiv.org/abs/2510.00461"
+  date: 2025-10-20
+  authors: "Mingyuan Xia, et al."
+  venue: "NeurIPS 2025"
+  topics: [decomposition, distribution-shift, efficiency]
+  links:
+    - label: "Official Code - TimeEmb"
+      url: "https://github.com/showmeon/TimeEmb"
+
+- title: "Channel Matters: Estimating Channel Influence for Multivariate Time Series"
+  url: "https://arxiv.org/abs/2408.14763"
+  date: 2025-10-19
+  authors: "Muyao Wang, et al."
+  venue: "NeurIPS 2025"
+  topics: [multivariate, interpretability]
+  links:
+    - label: "Official Code - ChInf"
+      url: "https://github.com/flare200020/Chinf"
 
 - title: "Chronos-2: From Univariate to Universal Forecasting"
   url: "https://arxiv.org/abs/2510.15821"
@@ -2619,6 +2907,16 @@
   venue: "NeurIPS 2026"
   topics: [foundation-models, anomaly-detection]
 
+- title: "Time-IMM: A Dataset and Benchmark for Irregular Multimodal Multivariate Time Series"
+  url: "https://arxiv.org/abs/2506.10412"
+  date: 2025-10-15
+  authors: "Ching Chang, et al."
+  venue: "NeurIPS 2025"
+  topics: [multimodal, irregular, benchmark]
+  links:
+    - label: "Official Code - IMM-TSF"
+      url: "https://github.com/blacksnail789521/IMM-TSF"
+
 - title: "Multi-Scale Finetuning for Encoder-based Time Series Foundation Models"
   url: "https://arxiv.org/abs/2506.14087"
   date: 2025-10-10
@@ -2634,6 +2932,16 @@
   date: 2025-10-06
   authors: "Nick Janßen, et al."
   topics: [benchmark]
+
+- title: "How Different from the Past? Spatio-Temporal Time Series Forecasting with Self-Supervised Deviation Learning"
+  url: "https://arxiv.org/abs/2510.04908"
+  date: 2025-10-06
+  authors: "Haotian Gao, et al."
+  venue: "NeurIPS 2025"
+  topics: [spatio-temporal, representation-learning]
+  links:
+    - label: "Official Code - ST-SSDL"
+      url: "https://github.com/Jimmy-7664/ST-SSDL"
 
 - title: "PhaseFormer: From Patches to Phases for Efficient and Effective Time Series Forecasting"
   url: "https://arxiv.org/abs/2510.04134"
@@ -2661,6 +2969,13 @@
     - label: "Official Code - Time-HD-Lib"
       url: "https://github.com/UnifiedTSAI/Time-HD-Lib"
 
+- title: "MAESTRO : Adaptive Sparse Attention and Robust Learning for Multimodal Dynamic Time Series"
+  url: "https://arxiv.org/abs/2509.25278"
+  date: 2025-09-29
+  authors: "Payal Mohapatra, et al."
+  venue: "NeurIPS 2025"
+  topics: [multimodal, transformers]
+
 - title: "Numerion: A Multi-Hypercomplex Model for Time Series Forecasting"
   url: "https://arxiv.org/abs/2510.03251"
   date: 2025-09-26
@@ -2676,6 +2991,13 @@
   links:
     - label: "Official Code - TST-Degeneration"
       url: "https://github.com/Greek-Guardian/TST-Degeneration"
+
+- title: "On the Integration of Spatial-Temporal Knowledge: A Lightweight Approach to Atmospheric Time Series Forecasting"
+  url: "https://arxiv.org/abs/2408.09695"
+  date: 2025-09-24
+  authors: "Yisong Fu, et al."
+  venue: "NeurIPS 2025"
+  topics: [linear-mlp, spatio-temporal, efficiency]
 
 - title: "DPANet: Dual Pyramid Attention Network for Multivariate Time Series Forecasting"
   url: "https://arxiv.org/abs/2509.14868"
