@@ -343,16 +343,16 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
 | Year | Papers |
 | --- | ---: |
-| 2026 | 282 |
-| 2025 | 206 |
-| 2024 | 183 |
-| 2023 | 136 |
-| 2022 | 72 |
-| 2021 | 44 |
-| 2020 | 10 |
-| 2019 | 17 |
-| 2018 | 5 |
-| 2017 | 5 |
+| 2026 | 317 |
+| 2025 | 214 |
+| 2024 | 179 |
+| 2023 | 129 |
+| 2022 | 62 |
+| 2021 | 28 |
+| 2020 | 12 |
+| 2019 | 12 |
+| 2018 | 6 |
+| 2017 | 1 |
 | **Total** | **960** |
 
 **Papers by topic**, on the website: [Foundation models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=foundation-models) (151) · [Large language models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=llm) (94) · [Multimodal](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=multimodal) (51) · [Transformers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=transformers) (128) · [Linear and MLP models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=linear-mlp) (65) · [CNNs and RNNs](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=cnn-rnn) (63) · [Mamba and state space models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=state-space) (29) · [Graph neural networks](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=gnn) (51) · [Diffusion and generative models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=generative) (73) · [Probabilistic forecasting](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=probabilistic) (84) · [Cross-variable modeling](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=multivariate) (127) · [Decomposition and frequency](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=decomposition) (178) · [Distribution shift](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=distribution-shift) (81) · [Irregular and missing data](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=irregular) (65) · [Spatio-temporal](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=spatio-temporal) (48) · [Efficient models](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=efficiency) (73) · [Training and loss functions](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=training) (85) · [Representation learning](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=representation-learning) (55) · [Interpretability and causality](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=interpretability) (53) · [AutoML and model selection](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=automl) (24) · [Anomaly detection](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=anomaly-detection) (27) · [Classification](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=classification) (22) · [Surveys and position papers](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=survey) (35) · [Benchmarks and datasets](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=benchmark) (77) · [Finance](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/?topic=finance) (30)
@@ -380,11 +380,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - CoGenCast](https://github.com/ustc-time-series/CoGenCast)]
 
+- [TimeDART: A Diffusion Autoregressive Transformer for Self-Supervised Time Series Representation](https://arxiv.org/abs/2410.05711) `ICML 2025`
+
+  - 16 Dec 2026, Daoyu Wang, et al.
+
+  - [[Official Code - TimeDART](https://github.com/Melmaphother/TimeDART)]
+
 - [MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning](https://arxiv.org/abs/2602.03164) `ICML 2026`
 
   - 14 Dec 2026, Xiaoyu Tao, et al.
 
   - [[Official Code - MemCast](https://github.com/ustc-time-series/MemCast)]
+
+- [Can Slow-thinking LLMs Reason Over Time? Empirical Studies in Time Series Forecasting](https://arxiv.org/abs/2505.24511) `WSDM 2026`
+
+  - 13 Dec 2026, Jiahao Wang, et al.
+
+  - [[Official Code - TimeReasoner](https://github.com/realwangjiahao/TimeReasoner)]
 
 - [DynaPFN: Zero-Shot Dynamical System Forecasting with Tabular Prior-Fitted Networks](https://openreview.net/forum?id=m581slK2rD) `NeurIPS 2026`
 
@@ -580,6 +592,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - SpatialEpiBench](https://github.com/Rachel-Lyu/SpatialEpiBench)]
 
+- [FlexTSF: A Flexible Forecasting Model for Time Series with Variable Regularities](https://arxiv.org/abs/2410.23160) `TKDE 2026`
+
+  - 19 Nov 2026, Jingge Xiao, et al.
+
+  - [[Official Code - FlexTSF](https://github.com/jingge326/flextsf)]
+
 - [Signature-Kernel Based Evaluation Metrics for Robust Probabilistic and Tail-Event Forecasting](https://arxiv.org/abs/2602.10182) `NeurIPS 2026`
 
   - 18 Nov 2026, Benjamin R. Redhead, et al.
@@ -615,6 +633,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 09 Nov 2026, Tian Lan, et al.
 
   - [[Official Code - Time-RCD](https://github.com/thu-sail-lab/Time-RCD)]
+
+- [Language in the Flow of Time: Time-Series-Paired Texts Weaved into a Unified Temporal Narrative](https://arxiv.org/abs/2502.08942) `ICLR 2026`
+
+  - 08 Nov 2026, Zihao Li, et al.
+
+  - [[Official Code - TaTS](https://github.com/iDEA-iSAIL-Lab-UIUC/TaTS)]
 
 - [Revisiting the Generic Transformer: Deconstructing a Strong Baseline for Time Series Foundation Models](https://arxiv.org/abs/2602.06909) `NeurIPS 2026`
 
@@ -679,6 +703,14 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 02 Nov 2026, Kwangryeol Park, et al.
 
   - [[Official Code - AliO](https://github.com/eai-lab/AliO)]
+
+- [TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting](https://arxiv.org/abs/2510.25502) `NeurIPS 2026`
+
+  - 02 Nov 2026, Vladyslav Moroshan, et al.
+
+- [StretchTime: Adaptive Time Series Forecasting via Symplectic Attention](https://arxiv.org/abs/2602.08983) `ICML 2026`
+
+  - 01 Nov 2026, Yubin Kim, et al.
 
 - [Timestral](https://arxiv.org/abs/2610.37585)
 
@@ -764,6 +796,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 12 Oct 2026, Kien Le Trung, et al.
 
+- [AlphaCast: A Human Wisdom-LLM Intelligence Co-Reasoning Framework for Time Series Forecasting](https://arxiv.org/abs/2511.08947) `CIKM 2026`
+
+  - 12 Oct 2026, Xiaohan Zhang, et al.
+
+  - [[Official Code - AlphaCast](https://github.com/echo01-ai/AlphaCast)]
+
 - [SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting](https://arxiv.org/abs/2610.11229) `NeurIPS 2026`
 
   - 08 Oct 2026, Van Dai Do, et al.
@@ -779,6 +817,18 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 06 Oct 2026, Hao Wang, et al.
 
   - [[Official Code - Time-o1](https://github.com/Master-PLC/Time-o1)]
+
+- [Quadratic Direct Forecast for Training Multi-Step Time-Series Forecast Models](https://arxiv.org/abs/2511.00053) `ICLR 2026`
+
+  - 06 Oct 2026, Hao Wang, et al.
+
+  - [[Official Code - QDF](https://github.com/Master-PLC/QDF)]
+
+- [FreDF: Learning to Forecast in the Frequency Domain](https://arxiv.org/abs/2402.02399) `ICLR 2025`
+
+  - 06 Oct 2026, Hao Wang, et al.
+
+  - [[Official Code - FreDF](https://github.com/Master-PLC/FreDF)]
 
 - [Learning the Context of Errors: Black-Box Online Adaptation of Time Series Foundation Models](https://arxiv.org/abs/2606.14222) `NeurIPS 2026`
 
@@ -836,9 +886,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - tsfm-lens](https://github.com/abao1999/tsfm-lens)]
 
+- [Time Series Forecasting via Reasoning: A Slow-Thinking Approach with Reinforcement Fine-Tuned LLMs](https://arxiv.org/abs/2506.10630) `CIKM 2026`
+
+  - 24 Aug 2026, Yitong Zhou, et al.
+
+  - [[Official Code - Time-R1](https://github.com/lqzxt/Time-R1)]
+
+- [NeST: Neighborhood-aware semantic alignment and temporal modulation for LLM based time series forecasting](https://arxiv.org/abs/2412.04806)
+
+  - 22 Aug 2026, Jayanie Bogahawatte, et al.
+
 - [Interpretability in Deep Time Series Models Demands Semantic Alignment](https://arxiv.org/abs/2602.02239) `ICML 2026`
 
   - 20 Aug 2026, Giovanni De Felice, et al.
+
+- [ReAugment: Model Zoo-Guided RL for Few-Shot Time Series Augmentation and Forecasting](https://arxiv.org/abs/2409.06282) `ICML 2026`
+
+  - 20 Aug 2026, Haochen Yuan, et al.
 
 - [The Label Horizon Paradox: Rethinking Supervision Targets in Financial Forecasting](https://arxiv.org/abs/2602.03395) `ICML 2026`
 
@@ -847,6 +911,10 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [How (Not) to Hybridize Neural and Mechanistic Models for Epidemiological Forecasting](https://arxiv.org/abs/2602.06323) `ICML 2026`
 
   - 18 Aug 2026, Yiqi Su, et al.
+
+- [TiMi: Empower Time Series Transformers with Multimodal Mixture of Experts](https://arxiv.org/abs/2602.21693) `ICML 2026`
+
+  - 18 Aug 2026, Jiafeng Lin, et al.
 
 - [StarEmbed: Benchmarking Time Series Foundation Models on Astronomical Observations of Variable Stars](https://arxiv.org/abs/2510.06200) `ICML 2026`
 
@@ -869,6 +937,18 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 06 Aug 2026, Kangjia Yan, et al.
 
   - [[Official Code - TimeID](https://github.com/decisionintelligence/TimeID)]
+
+- [MambaTS: Improved Selective State Space Models for Long-term Time Series Forecasting](https://arxiv.org/abs/2405.16440) `Pattern Recognition 2026`
+
+  - 04 Aug 2026, Xiuding Cai, et al.
+
+  - [[Official Code - MambaTS-pytorch](https://github.com/XiudingCai/MambaTS-pytorch)]
+
+- [On Multivariate Singular Spectrum Analysis: Tensor and Matrix Variants](https://arxiv.org/abs/2006.13448) `Operations Research 2026`
+
+  - 03 Aug 2026, Anish Agarwal, et al.
+
+  - [[Official Code - mSSA](https://github.com/AbdullahO/mSSA)]
 
 - [Residual-Guided Multi-Resolution Refinement of Foundation Models: A Case Study in Drought Forecasting](https://arxiv.org/abs/2607.17507) `ICML 2026`
 
@@ -1046,11 +1126,29 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - PMDformer](https://github.com/aohu1105/PMDformer)]
 
+- [SEMixer: Semantics Enhanced MLP-Mixer for Multiscale Mixing and Long-term Time Series Forecasting](https://arxiv.org/abs/2602.16220) `WWW 2026`
+
+  - 25 Jun 2026, Xu Zhang, et al.
+
+  - [[Official Code - SEMixer](https://github.com/Meteor-Stars/SEMixer)]
+
+- [DMSC: Dynamic Multi-Scale Coordination Framework for Time Series Forecasting](https://arxiv.org/abs/2508.02753) `TKDD 2026`
+
+  - 25 Jun 2026, Haonan Yang, et al.
+
+  - [[Official Code - DMSC](https://github.com/1327679995/DMSC)]
+
 - [Benchmarking Physics-Informed Time-Series Models for Operational Global Station Weather Forecasting](https://arxiv.org/abs/2406.14399) `ICML 2026`
 
   - 17 Jun 2026, Tao Han, et al.
 
   - [[Official Code - WEATHER-5K](https://github.com/taohan10200/WEATHER-5K)]
+
+- [From Values to Tokens: An LLM-Driven Framework for Context-aware Time Series Forecasting via Symbolic Discretization](https://arxiv.org/abs/2508.09191) `IJCAI 2026`
+
+  - 17 Jun 2026, Xiaoyu Tao, et al.
+
+  - [[Official Code - TokenCast](https://github.com/Xiaoyu-Tao/TokenCast)]
 
 - [FlowState: Sampling-Rate-Equivariant Time-Series Forecasting](https://arxiv.org/abs/2508.05287) `ICML 2026`
 
@@ -1070,11 +1168,21 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - Unrolling-GSP-STForecast](https://github.com/SingularityUndefined/Unrolling-GSP-STForecast)]
 
+- [Trend-Aware Multi-Task Learning for Short-Term Energy Forecasting](https://arxiv.org/abs/2511.09789)
+
+  - 11 Jun 2026, Fulong Yao, et al.
+
 - [Falcon-X: A Time Series Foundation Model for Heterogeneous Multivariate Modeling](https://arxiv.org/abs/2605.27286) `NeurIPS 2026`
 
   - 09 Jun 2026, Yiding Liu, et al.
 
   - [[Official Code - Falcon-TST](https://github.com/ant-intl/Falcon-TST)]
+
+- [Large Models for Time Series and Spatio-Temporal Data: A Survey and Outlook](https://arxiv.org/abs/2310.10196) `ACM Computing Surveys 2026`
+
+  - 08 Jun 2026, Ming Jin, et al.
+
+  - [[Official Code - awesome-timeseries-spatiotemporal-lm-llm](https://github.com/qingsongedu/awesome-timeseries-spatiotemporal-lm-llm)]
 
 - [Lost in the Non-convex Loss Landscape: How to Fine-tune the Large Time Series Model?](https://arxiv.org/abs/2606.08578) `ICLR 2026`
 
@@ -1206,6 +1314,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - Physiome-ODE](https://github.com/kloetergensc/Physiome-ODE)]
 
+- [Super-Linear: A Lightweight Pretrained Mixture of Linear Experts for Time Series Forecasting](https://arxiv.org/abs/2509.15105) `TMLR 2026`
+
+  - 22 May 2026, Liran Nochumsohn, et al.
+
+  - [[Official Code - SuperLinear](https://github.com/azencot-group/SuperLinear)]
+
 - [Dynamic TMoE: A Drift-Aware Dynamic Mixture of Experts Framework for Non-Stationary Time Series Forecasting](https://arxiv.org/abs/2605.20678) `ICML 2026`
 
   - 20 May 2026, Jiawen Zhu, et al.
@@ -1236,11 +1350,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 19 May 2026, Yinghao Ai, et al.
 
+- [Revisiting Long-term Time Series Forecasting: An Investigation on Linear Mapping](https://arxiv.org/abs/2305.10721) `Academia AI and Applications 2026`
+
+  - 17 May 2026, Zhe Li, et al.
+
+  - [[Official Code - RTSF](https://github.com/plumprc/rtsf)]
+
 - [FlowMixer: A Depth-Agnostic Neural Architecture for Interpretable Spatiotemporal Forecasting](https://arxiv.org/abs/2505.16786) `NeurIPS 2025`
 
   - 16 May 2026, Fares B. Mehouachi, et al.
 
   - [[Official Code - FlowMixer](https://github.com/FaresBMehouachi/FlowMixer)]
+
+- [Universal Time-Series Representation Learning: A Survey](https://arxiv.org/abs/2401.03717) `ACM Computing Surveys 2026`
+
+  - 16 May 2026, Patara Trirat, et al.
+
+  - [[Official Code - awesome-deep-time-series-representations](https://github.com/itouchz/awesome-deep-time-series-representations)]
 
 - [PESD-TSF: A Period-Aware and Explicit Structured Decomposition Framework for Long-Term Time Series Forecasting](https://arxiv.org/abs/2605.16449) `ICML 2026`
 
@@ -1284,6 +1410,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - LatentTSF](https://github.com/Muyiiiii/LatentTSF)]
 
+- [DAG: A Dual Correlation Network for Time Series Forecasting with Exogenous Variables](https://arxiv.org/abs/2509.14933) `ICML 2026`
+
+  - 12 May 2026, Xiangfei Qiu, et al.
+
+  - [[Official Code - DAG](https://github.com/decisionintelligence/DAG)]
+
 - [TimeClaw: A Time-Series AI Agent with Exploratory Execution Learning](https://arxiv.org/abs/2605.10038) `NeurIPS 2026`
 
   - 11 May 2026, Hangchen Liu, et al.
@@ -1303,6 +1435,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [Hermes: A Multi-Scale Spatial-Temporal Hypergraph Network for Stock Time Series Forecasting](https://arxiv.org/abs/2509.23668) `NeurIPS 2026`
 
   - 09 May 2026, Xiangfei Qiu, et al.
+
+- [Sundial: A Family of Highly Capable Time Series Foundation Models](https://arxiv.org/abs/2502.00816) `ICML 2025`
+
+  - 09 May 2026, Yong Liu, et al.
+
+  - [[Official Code - Sundial](https://github.com/thuml/Sundial)]
 
 - [What If We Let Forecasting Forget? A Sparse Bottleneck for Cross-Variable Dependencies](https://arxiv.org/abs/2605.08289) `ICML 2026`
 
@@ -1341,6 +1479,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 04 May 2026, Fengming Zhang, et al.
 
   - [[Official Code - HELIX](https://github.com/milaogou/HELIX)]
+
+- [Deep Time Series Models: A Comprehensive Survey and Benchmark](https://arxiv.org/abs/2407.13278) `TPAMI 2026`
+
+  - 04 May 2026, Yuxuan Wang, et al.
+
+  - [[Official Code - Time-Series-Library](https://github.com/thuml/Time-Series-Library)]
 
 - [Ellipsoidal Time Series Forecasting](https://arxiv.org/abs/2505.17370) `ICML 2026`
 
@@ -1434,17 +1578,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 12 Apr 2026, Boning Zhang, et al.
 
+- [Non-stationary Diffusion For Probabilistic Time Series Forecasting](https://arxiv.org/abs/2505.04278) `ICML 2025`
+
+  - 12 Apr 2026, Weiwei Ye, et al.
+
+  - [[Official Code - NsDiff](https://github.com/wwy155/NsDiff)]
+
 - [TimeSeriesExamAgent: Creating Time Series Reasoning Benchmarks at Scale](https://arxiv.org/abs/2604.10291) `ICLR 2026`
 
   - 11 Apr 2026, Malgorzata Gwiazda, et al.
 
   - [[Official Code - TimeSeriesExamAgent](https://github.com/magwiazda/TimeSeriesExamAgent)]
-
-- [AlphaCast: A Human Wisdom-LLM Intelligence Co-Reasoning Framework for Time Series Forecasting](https://arxiv.org/abs/2511.08947) `CIKM 2026`
-
-  - 10 Apr 2026, Xiaohan Zhang, et al.
-
-  - [[Official Code - AlphaCast](https://github.com/echo01-ai/AlphaCast)]
 
 - [Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling](https://arxiv.org/abs/2603.04791)
 
@@ -1460,6 +1604,10 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 29 Mar 2026, Yuanzhao Zhang, et al.
 
+- [Benchmarking M-LTSF: Frequency and Noise-Based Evaluation of Multivariate Long Time Series Forecasting Models](https://arxiv.org/abs/2510.04900)
+
+  - 26 Mar 2026, Nick Janßen, et al.
+
 - [TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness](https://arxiv.org/abs/2506.06482) `ICLR 2026`
 
   - 25 Mar 2026, Zhiyuan Zhao, et al.
@@ -1472,6 +1620,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - TimeAlign](https://github.com/TROUBADOUR000/TimeAlign)]
 
+- [Tackling Time-Series Forecasting Generalization via Mitigating Concept Drift](https://arxiv.org/abs/2510.14814) `ICLR 2026`
+
+  - 25 Mar 2026, Zhiyuan Zhao, et al.
+
+  - [[Official Code - ShifTS](https://github.com/AdityaLab/ShifTS)]
+
 - [UniCA: Unified Covariate Adaptation for Time Series Foundation Model](https://arxiv.org/abs/2506.22039) `ICLR 2026`
 
   - 24 Mar 2026, Lu Han, et al.
@@ -1483,6 +1637,10 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 23 Mar 2026, Hanyin Cheng, et al.
 
   - [[Official Code - CoRA](https://github.com/decisionintelligence/CoRA)]
+
+- [TimeXL: Explainable Multi-modal Time Series Prediction with LLM-in-the-Loop](https://arxiv.org/abs/2503.01013) `NeurIPS 2025`
+
+  - 22 Mar 2026, Yushan Jiang, et al.
 
 - [Flow-based Conformal Prediction for Multi-dimensional Time Series](https://arxiv.org/abs/2502.05709) `ICLR 2026`
 
@@ -1542,6 +1700,10 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 11 Mar 2026, Jeffrey Lai, et al.
 
+- [Position: Beyond Model-Centric Prediction -- Agentic Time Series Forecasting](https://arxiv.org/abs/2602.01776)
+
+  - 11 Mar 2026, Mingyue Cheng, et al.
+
 - [Towards Robust Real-World Multivariate Time Series Forecasting: A Unified Framework for Dependency, Asynchrony, and Missingness](https://arxiv.org/abs/2506.08660) `ICLR 2026`
 
   - 10 Mar 2026, Jinkwan Jang, et al.
@@ -1552,6 +1714,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - TSRating](https://github.com/clsr1008/TSRating)]
 
+- [Time series forecasting with Hahn Kolmogorov-Arnold networks](https://arxiv.org/abs/2601.18837)
+
+  - 10 Mar 2026, Md Zahidul Hasan, et al.
+
+  - [[Official Code - HaKAN](https://github.com/zadidhasan/HaKAN)]
+
 - [CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data](https://arxiv.org/abs/2508.02879) `ICLR 2026`
 
   - 09 Mar 2026, Shifeng Xie, et al.
@@ -1560,13 +1728,21 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 09 Mar 2026, Xingjian Wu, et al.
 
+- [SwiftTS: A Swift Selection Framework for Time Series Pre-trained Models via Multi-task Meta-Learning](https://arxiv.org/abs/2510.23051) `ICLR 2026`
+
+  - 07 Mar 2026, Tengxue Zhang, et al.
+
 - [From Tokenizer Bias to Backbone Capability: A Controlled Study of LLMs for Time Series Forecasting](https://arxiv.org/abs/2504.08818) `KDD 2026`
 
   - 06 Mar 2026, Xinyu Zhang, et al.
 
-- [Position: Beyond Model-Centric Prediction -- Agentic Time Series Forecasting](https://arxiv.org/abs/2602.01776)
+- [ReCast: Reliability-aware Codebook Assisted Lightweight Time Series Forecasting](https://arxiv.org/abs/2511.11991) `AAAI 2026`
 
-  - 05 Mar 2026, Mingyue Cheng, et al.
+  - 05 Mar 2026, Xiang Ma, et al.
+
+- [ms-Mamba: Multi-scale Mamba for Time-Series Forecasting](https://arxiv.org/abs/2504.07654) `Neurocomputing 2026`
+
+  - 05 Mar 2026, Yusuf Meric Karadag, et al.
 
 - [TSPulse: Tiny Pre-Trained Models with Disentangled Representations for Rapid Time-Series Analysis](https://arxiv.org/abs/2505.13033) `ICLR 2026`
 
@@ -1632,9 +1808,9 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 25 Feb 2026, Wen Wu, et al.
 
-- [TiMi: Empower Time Series Transformers with Multimodal Mixture of Experts](https://arxiv.org/abs/2602.21693) `ICML 2026`
+- [Rethinking Evaluation in the Era of Time Series Foundation Models: (Un)known Information Leakage Challenges](https://arxiv.org/abs/2510.13654)
 
-  - 25 Feb 2026, Jiafeng Lin, et al.
+  - 25 Feb 2026, Marcel Meyer, et al.
 
 - [TimeOmni-1: Incentivizing Complex Reasoning with Time Series in Large Language Models](https://arxiv.org/abs/2509.24803) `ICLR 2026`
 
@@ -1647,12 +1823,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 24 Feb 2026, Xilin Dai, et al.
 
   - [[Official Code - TimePrism](https://github.com/Fifthky/TimePrism)]
-
-- [SEMixer: Semantics Enhanced MLP-Mixer for Multiscale Mixing and Long-term Time Series Forecasting](https://arxiv.org/abs/2602.16220) `WWW 2026`
-
-  - 18 Feb 2026, Xu Zhang, et al.
-
-  - [[Official Code - SEMixer](https://github.com/Meteor-Stars/SEMixer)]
 
 - [Conditionally Whitened Generative Models for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2509.20928) `ICLR 2026`
 
@@ -1668,6 +1838,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 14 Feb 2026, Patrick Langer, et al.
 
+- [LTSM-Bundle: A Toolbox and Benchmark on Large Language Models for Time Series Forecasting](https://arxiv.org/abs/2406.14045)
+
+  - 13 Feb 2026, Yu-Neng Chuang, et al.
+
+  - [[Official Code - ltsm](https://github.com/daochenzha/ltsm/)]
+
 - [Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting](https://arxiv.org/abs/2510.06419) `ICLR 2026`
 
   - 11 Feb 2026, Mert Kayaalp, et al.
@@ -1682,15 +1858,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 11 Feb 2026, Jonghyeok Lee, et al.
 
-- [StretchTime: Adaptive Time Series Forecasting via Symplectic Attention](https://arxiv.org/abs/2602.08983) `ICML 2026`
-
-  - 09 Feb 2026, Yubin Kim, et al.
-
 - [Neural MJD: Neural Non-Stationary Merton Jump Diffusion for Time Series Prediction](https://arxiv.org/abs/2506.04542) `NeurIPS 2025`
 
   - 09 Feb 2026, Yuanpei Gao, et al.
 
   - [[Official Code - Neural MJD](https://github.com/DSL-Lab/neural-MJD)]
+
+- [Disentangled Parameter-Efficient Linear Model for Long-Term Time Series Forecasting](https://arxiv.org/abs/2411.17257) `DASFAA 2026`
+
+  - 09 Feb 2026, Yuang Zhao, et al.
+
+  - [[Official Code - DiPE-Linear](https://github.com/wintertee/dipe-linear)]
 
 - [Empowering Time Series Analysis with Large-Scale Multimodal Pretraining](https://arxiv.org/abs/2602.05646) `NeurIPS 2026`
 
@@ -1707,6 +1885,18 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 05 Feb 2026, Jiecheng Lu, et al.
 
   - [[Official Code - In-context-Time-Series-Predictor](https://github.com/LJC-FVNR/In-context-Time-Series-Predictor)]
+
+- [WAVE: Weighted Autoregressive Varying Gate for Time Series Forecasting](https://arxiv.org/abs/2410.03159) `ICML 2025`
+
+  - 05 Feb 2026, Jiecheng Lu, et al.
+
+  - [[Official Code - ARMA-Attention](https://github.com/ljc-fvnr/arma-attention)]
+
+- [CATS: Enhancing Multivariate Time Series Forecasting by Constructing Auxiliary Time Series as Exogenous Variables](https://arxiv.org/abs/2403.01673) `ICML 2024`
+
+  - 05 Feb 2026, Jiecheng Lu, et al.
+
+  - [[Official Code - CATS](https://github.com/LJC-FVNR/CATS)]
 
 - [Moirai 2.0: When Less Is More for Time Series Forecasting](https://arxiv.org/abs/2511.11698)
 
@@ -1746,6 +1936,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 31 Jan 2026, Christoph Jürgen Hemmer, et al.
 
+- [AverageTime: Enhance Long-Term Time Series Forecasting with Simple Averaging](https://arxiv.org/abs/2412.20727)
+
+  - 31 Jan 2026, Gaoxiang Zhao, et al.
+
+  - [[Official Code - AverageTime](https://github.com/UniqueoneZ/AverageTime)]
+
 - [Conformal Prediction Algorithms for Time Series Forecasting: Methods and Benchmarking](https://arxiv.org/abs/2601.18509)
 
   - 30 Jan 2026, Andro Sabashvili, et al.
@@ -1768,21 +1964,15 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - Beyond-Accuracy-TSFM-Calibration](https://github.com/Coaster41/Beyond-Accuracy-TSFM-Calibration)]
 
-- [Time series forecasting with Hahn Kolmogorov-Arnold networks](https://arxiv.org/abs/2601.18837)
-
-  - 25 Jan 2026, Md Zahidul Hasan, et al.
-
-  - [[Official Code - HaKAN](https://github.com/zadidhasan/HaKAN)]
-
-- [ReCast: Reliability-aware Codebook Assisted Lightweight Time Series Forecasting](https://arxiv.org/abs/2511.11991) `AAAI 2026`
-
-  - 09 Jan 2026, Xiang Ma, et al.
-
 - [TimeDistill: Efficient Long-Term Time Series Forecasting with MLP via Cross-Architecture Distillation](https://arxiv.org/abs/2502.15016) `KDD 2026`
 
   - 07 Jan 2026, Juntong Ni, et al.
 
   - [[Official Code - TimeDistill](https://github.com/LingFengGold/TimeDistill)]
+
+- [Context-Alignment: Activating and Enhancing LLM Capabilities in Time Series](https://arxiv.org/abs/2501.03747) `ICLR 2025`
+
+  - 07 Jan 2026, Yuxiao Hu, et al.
 
 - [Zero-shot Forecasting by Simulation Alone](https://arxiv.org/abs/2601.00970) `ICLR 2026`
 
@@ -1795,6 +1985,10 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 27 Dec 2025, Jaebin Lee, et al.
 
   - [[Official Code - TimePerceiver](https://github.com/efficient-learning-lab/TimePerceiver)]
+
+- [Less is More: Unlocking Specialization of Time Series Foundation Models via Structured Pruning](https://arxiv.org/abs/2505.23195) `NeurIPS 2025`
+
+  - 21 Dec 2025, Lifan Zhao, et al.
 
 - [Dynamic Sector Fusion Transformer for Stock Index Prediction](https://dl.acm.org/doi/10.1145/3772726.3772794) `ICDA 2025`
 
@@ -1810,6 +2004,24 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 16 Dec 2025, Hao Li, et al.
 
+- [Not All Data are Good Labels: On the Self-supervised Labeling for Time Series Forecasting](https://arxiv.org/abs/2502.14704) `NeurIPS 2025`
+
+  - 16 Dec 2025, Yuxuan Yang, et al.
+
+  - [[Official Code - SCAM](https://github.com/Dutch-voyage/SCAM)]
+
+- [Enhancing Time Series Forecasting through Selective Representation Spaces: A Patch Perspective](https://arxiv.org/abs/2510.14510) `NeurIPS 2025`
+
+  - 16 Dec 2025, Xingjian Wu, et al.
+
+  - [[Official Code - SRSNet](https://github.com/decisionintelligence/SRSNet)]
+
+- [Improving Time Series Forecasting via Instance-aware Post-hoc Revision](https://arxiv.org/abs/2505.23583) `NeurIPS 2025`
+
+  - 15 Dec 2025, Zhiding Liu, et al.
+
+  - [[Official Code - PIR](https://github.com/icantnamemyself/PIR)]
+
 - [TwinFormer: A Dual-Level Transformer for Long-Sequence Time-Series Forecasting](https://arxiv.org/abs/2512.12301)
 
   - 13 Dec 2025, Mahima Kumavat, et al.
@@ -1821,6 +2033,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 09 Dec 2025, Yuxuan Shu, et al.
 
   - [[Official Code - Sonnet](https://github.com/ClaudiaShu/Sonnet)]
+
+- [A Survey on Diffusion Models for Time Series and Spatio-Temporal Data](https://arxiv.org/abs/2404.18886) `ACM Computing Surveys 2026`
+
+  - 06 Dec 2025, Yiyuan Yang, et al.
+
+  - [[Official Code - Awesome-TimeSeries-SpatioTemporal-Diffusion-Model](https://github.com/yyysjz1997/awesome-timeseries-spatiotemporal-diffusion-model)]
 
 - [Bridging Time and Linguistics: LLMs as Time Series Analyzer through Symbolization and Segmentation](https://openreview.net/forum?id=nOv6z9RHA5) `NeurIPS 2025`
 
@@ -1904,6 +2122,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - RI-Loss](https://github.com/shang-xl/RI-Loss)]
 
+- [Beyond MSE: Ordinal Cross-Entropy for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2511.10200) `AAAI 2026`
+
+  - 27 Nov 2025, Jieting Wang, et al.
+
+  - [[Official Code - OCE-TS](https://github.com/Shi-hm/OCE-TS)]
+
 - [TS-RAG: Retrieval-Augmented Generation based Time Series Foundation Models are Stronger Zero-Shot Forecaster](https://arxiv.org/abs/2503.07649) `NeurIPS 2025`
 
   - 25 Nov 2025, Kanghui Ning, et al.
@@ -1934,21 +2158,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - OccamVTS](https://github.com/sisuolv/OccamVTS)]
 
-- [Beyond MSE: Ordinal Cross-Entropy for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2511.10200) `AAAI 2026`
-
-  - 13 Nov 2025, Jieting Wang, et al.
-
-  - [[Official Code - OCE-TS](https://github.com/Shi-hm/OCE-TS)]
-
 - [MDMLP-EIA: Multi-domain Dynamic MLPs with Energy Invariant Attention for Time Series Forecasting](https://arxiv.org/abs/2511.09924) `AAAI 2026`
 
   - 13 Nov 2025, Hu Zhang, et al.
 
   - [[Official Code - MDMLP-EIA](https://github.com/zh1985csuccsu/MDMLP-EIA)]
-
-- [Trend-Aware Multi-Task Learning for Short-Term Energy Forecasting](https://arxiv.org/abs/2511.09789)
-
-  - 12 Nov 2025, Fulong Yao, et al.
 
 - [EMAformer: Enhancing Transformer through Embedding Armor for Time Series Forecasting](https://arxiv.org/abs/2511.08396) `AAAI 2026`
 
@@ -1990,10 +2204,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - dmmv](https://github.com/D2I-Group/dmmv)]
 
-- [TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting](https://arxiv.org/abs/2510.25502) `NeurIPS 2026`
-
-  - 31 Oct 2025, Vladyslav Moroshan, et al.
-
 - [Selective Learning for Deep Time Series Forecasting](https://arxiv.org/abs/2510.25207) `NeurIPS 2025`
 
   - 29 Oct 2025, Yisong Fu, et al.
@@ -2012,33 +2222,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - EAC](https://github.com/Onedean/EAC)]
 
-- [Quadratic Direct Forecast for Training Multi-Step Time-Series Forecast Models](https://arxiv.org/abs/2511.00053) `ICLR 2026`
-
-  - 28 Oct 2025, Hao Wang, et al.
-
-  - [[Official Code - QDF](https://github.com/Master-PLC/QDF)]
-
-- [Not All Data are Good Labels: On the Self-supervised Labeling for Time Series Forecasting](https://arxiv.org/abs/2502.14704) `NeurIPS 2025`
-
-  - 27 Oct 2025, Yuxuan Yang, et al.
-
-  - [[Official Code - SCAM](https://github.com/Dutch-voyage/SCAM)]
-
-- [SwiftTS: A Swift Selection Framework for Time Series Pre-trained Models via Multi-task Meta-Learning](https://arxiv.org/abs/2510.23051) `ICLR 2026`
-
-  - 27 Oct 2025, Tengxue Zhang, et al.
-
 - [DBLoss: Decomposition-based Loss Function for Time Series Forecasting](https://arxiv.org/abs/2510.23672) `NeurIPS 2025`
 
   - 27 Oct 2025, Xiangfei Qiu, et al.
 
   - [[Official Code - DBLoss](https://github.com/decisionintelligence/DBLoss)]
 
-- [DMSC: Dynamic Multi-Scale Coordination Framework for Time Series Forecasting](https://arxiv.org/abs/2508.02753) `TKDD 2026`
+- [ViTime: Foundation Model for Time Series Forecasting Powered by Vision Intelligence](https://arxiv.org/abs/2407.07311) `TMLR 2025`
 
-  - 23 Oct 2025, Haonan Yang, et al.
+  - 24 Oct 2025, Luoxiao Yang, et al.
 
-  - [[Official Code - DMSC](https://github.com/1327679995/DMSC)]
+  - [[Official Code - ViTime](https://github.com/IkeYang/ViTime)]
 
 - [Abstain Mask Retain Core: Time Series Prediction by Adaptive Masking Loss with Representation Consistency](https://arxiv.org/abs/2510.19980) `NeurIPS 2025`
 
@@ -2065,12 +2259,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [Online Time Series Forecasting with Theoretical Guarantees](https://arxiv.org/abs/2510.18281) `NeurIPS 2025`
 
   - 21 Oct 2025, Zijian Li, et al.
-
-- [Enhancing Time Series Forecasting through Selective Representation Spaces: A Patch Perspective](https://arxiv.org/abs/2510.14510) `NeurIPS 2025`
-
-  - 20 Oct 2025, Xingjian Wu, et al.
-
-  - [[Official Code - SRSNet](https://github.com/decisionintelligence/SRSNet)]
 
 - [Diffusion Transformers as Open-World Spatiotemporal Foundation Models](https://arxiv.org/abs/2411.12164) `NeurIPS 2025`
 
@@ -2102,16 +2290,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - chronos-2](https://huggingface.co/amazon/chronos-2)]
 
-- [Tackling Time-Series Forecasting Generalization via Mitigating Concept Drift](https://arxiv.org/abs/2510.14814) `ICLR 2026`
-
-  - 16 Oct 2025, Zhiyuan Zhao, et al.
-
-  - [[Official Code - ShifTS](https://github.com/AdityaLab/ShifTS)]
-
-- [Rethinking Evaluation in the Era of Time Series Foundation Models: (Un)known Information Leakage Challenges](https://arxiv.org/abs/2510.13654)
-
-  - 15 Oct 2025, Marcel Meyer, et al.
-
 - [STAR: Boosting Time Series Foundation Models for Anomaly Detection through State-aware Adapter](https://arxiv.org/abs/2510.16014) `NeurIPS 2026`
 
   - 15 Oct 2025, Hanyin Cheng, et al.
@@ -2128,10 +2306,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - MSFT](https://github.com/zqiao11/MSFT)]
 
-- [Benchmarking M-LTSF: Frequency and Noise-Based Evaluation of Multivariate Long Time Series Forecasting Models](https://arxiv.org/abs/2510.04900)
-
-  - 06 Oct 2025, Nick Janßen, et al.
-
 - [How Different from the Past? Spatio-Temporal Time Series Forecasting with Self-Supervised Deviation Learning](https://arxiv.org/abs/2510.04908) `NeurIPS 2025`
 
   - 06 Oct 2025, Haotian Gao, et al.
@@ -2147,6 +2321,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [Understanding Transformers for Time Series: Rank Structure, Flow-of-ranks, and Compressibility](https://arxiv.org/abs/2510.03358) `ICLR 2026`
 
   - 02 Oct 2025, Annan Yu, et al.
+
+- [Learning Pattern-Specific Experts for Time Series Forecasting Under Patch-level Distribution Shift](https://arxiv.org/abs/2410.09836) `NeurIPS 2025`
+
+  - 01 Oct 2025, Yanru Sun, et al.
+
+  - [[Official Code - TFPS](https://github.com/syrGitHub/TFPS)]
 
 - [U-Cast: Learning Hierarchical Structures for High-Dimensional Time Series Forecasting](https://arxiv.org/abs/2507.15119)
 
@@ -2178,27 +2358,43 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - DPANet](https://github.com/hit636/DPANet)]
 
-- [DAG: A Dual Correlation Network for Time Series Forecasting with Exogenous Variables](https://arxiv.org/abs/2509.14933) `ICML 2026`
+- [Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey](https://arxiv.org/abs/2405.02358)
 
-  - 18 Sep 2025, Xiangfei Qiu, et al.
+  - 17 Sep 2025, Jiexia Ye, et al.
 
-  - [[Official Code - DAG](https://github.com/decisionintelligence/DAG)]
+  - [[Official Code - Awesome-TimeSeries-LLM-FM](https://github.com/start2020/awesome-timeseries-llm-fm)]
 
-- [Super-Linear: A Lightweight Pretrained Mixture of Linear Experts for Time Series Forecasting](https://arxiv.org/abs/2509.15105) `TMLR 2026`
+- [Temporal Query Network for Efficient Multivariate Time Series Forecasting](https://arxiv.org/abs/2505.12917) `ICML 2025`
 
-  - 18 Sep 2025, Liran Nochumsohn, et al.
+  - 11 Sep 2025, Shengsheng Lin, et al.
 
-  - [[Official Code - SuperLinear](https://github.com/azencot-group/SuperLinear)]
+  - [[Official Code - TQNet](https://github.com/ACAT-SCUT/TQNet)]
+
+- [Error-quantified Conformal Inference for Time Series](https://arxiv.org/abs/2502.00818) `ICLR 2025`
+
+  - 08 Sep 2025, Junxi Wu, et al.
+
+  - [[Official Code - Error-quantified-Conformal-Inference](https://github.com/creator-xi/Error-quantified-Conformal-Inference)]
 
 - [Towards a General Time Series Forecasting Model with Unified Representation and Adaptive Transfer](https://arxiv.org/abs/2405.17478) `ICML 2025`
 
   - 07 Sep 2025, Yihang Wang, et al.
+
+- [Long Input Sequence Network for Long Time Series Forecasting](https://arxiv.org/abs/2407.15869)
+
+  - 04 Sep 2025, Chao Ma, et al.
 
 - [Text Reinforcement for Multimodal Time Series Forecasting](https://arxiv.org/abs/2509.00687)
 
   - 31 Aug 2025, Chen Su, et al.
 
   - [[Official Code - TeR-TSF](https://github.com/synlp/TeR-TSF)]
+
+- [Harnessing Vision Models for Time Series Analysis: A Survey](https://arxiv.org/abs/2502.08869) `IJCAI 2025`
+
+  - 30 Aug 2025, Jingchao Ni, et al.
+
+  - [[Official Code - awesome-vision-time-series](https://github.com/D2I-Group/awesome-vision-time-series)]
 
 - [FinCast: A Foundation Model for Financial Time-Series Forecasting](https://arxiv.org/abs/2508.19609) `CIKM 2025`
 
@@ -2207,6 +2403,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [FLAIRR-TS -- Forecasting LLM-Agents with Iterative Refinement and Retrieval for Time Series](https://arxiv.org/abs/2508.19279) `EMNLP 2025 Findings`
 
   - 24 Aug 2025, Gunjan Jalori, et al.
+
+- [TFB: Towards Comprehensive and Fair Benchmarking of Time Series Forecasting Methods](https://arxiv.org/abs/2403.20150) `VLDB 2024`
+
+  - 18 Aug 2025, Xiangfei Qiu, et al.
+
+  - [[Official Code - TFB](https://github.com/decisionintelligence/TFB)]
 
 - [Interpreting Time Series Forecasts with LIME and SHAP: A Case Study on the Air Passengers Dataset](https://arxiv.org/abs/2508.12253)
 
@@ -2220,17 +2422,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 12 Aug 2025, Zheng Zhou, et al.
 
-- [From Values to Tokens: An LLM-Driven Framework for Context-aware Time Series Forecasting via Symbolic Discretization](https://arxiv.org/abs/2508.09191) `IJCAI 2026`
+- [Winner-takes-all for Multivariate Probabilistic Time Series Forecasting](https://arxiv.org/abs/2506.05515) `ICML 2025`
 
-  - 08 Aug 2025, Xiaoyu Tao, et al.
+  - 11 Aug 2025, Adrien Cortés, et al.
 
-  - [[Official Code - TokenCast](https://github.com/Xiaoyu-Tao/TokenCast)]
+  - [[Official Code - timeMCL](https://github.com/Victorletzelter/timeMCL)]
 
 - [T3Time: Tri-Modal Time Series Forecasting via Adaptive Multi-Head Alignment and Residual Fusion](https://arxiv.org/abs/2508.04251) `AAAI 2026`
 
   - 06 Aug 2025, Abdul Monaf Chowdhury, et al.
 
   - [[Official Code - T3Time](https://github.com/monaf-chowdhury/T3Time)]
+
+- [Time Evidence Fusion Network: Multi-source View in Long-Term Time Series Forecasting](https://arxiv.org/abs/2405.06419) `TPAMI 2025`
+
+  - 06 Aug 2025, Tianxiang Zhan, et al.
+
+  - [[Official Code - TEFN](https://github.com/ztxtech/Time-Evidence-Fusion-Network)]
 
 - [Privacy Amplification by Structured Subsampling for Deep Differentially Private Time Series Forecasting](https://arxiv.org/abs/2502.02410) `ICML 2025`
 
@@ -2246,6 +2454,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 03 Aug 2025, Weijun Chen, et al.
 
+- [Fourier Basis Mapping: A Time-Frequency Learning Framework for Time Series Forecasting](https://arxiv.org/abs/2507.09445)
+
+  - 02 Aug 2025, Runze Yang, et al.
+
+  - [[Official Code - FBM-S](https://github.com/runze1223/FBM-S)]
+
 - [Tailored Forecasting from Short Time Series via Meta-learning](https://arxiv.org/abs/2501.16325) `Science Advances 2026`
 
   - 31 Jul 2025, Declan A. Norton, et al.
@@ -2253,6 +2467,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [Lightweight Online Adaption for Time Series Foundation Model Forecasts](https://arxiv.org/abs/2502.12920) `ICML 2025`
 
   - 30 Jul 2025, Thomas L. Lee, et al.
+
+- [K²VAE: A Koopman-Kalman Enhanced Variational AutoEncoder for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2505.23017) `ICML 2025`
+
+  - 26 Jul 2025, Xingjian Wu, et al.
+
+  - [[Official Code - K2VAE](https://github.com/decisionintelligence/K2VAE)]
 
 - [Multi-period Learning for Financial Time Series Forecasting](https://dl.acm.org/doi/10.1145/3690624.3709422) `KDD 2025`
 
@@ -2270,15 +2490,27 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - TSF_architecture](https://github.com/HALF111/TSF_architecture)]
 
+- [Timing is Important: Risk-aware Fund Allocation based on Time-Series Forecasting](https://arxiv.org/abs/2505.24835) `KDD 2025`
+
+  - 16 Jul 2025, Fuyuan Lyu, et al.
+
+  - [[Official Code - RTS-PnO](https://github.com/fuyuanlyu/RTS-PnO)]
+
+- [Patch-wise Structural Loss for Time Series Forecasting](https://arxiv.org/abs/2503.00877) `ICML 2025`
+
+  - 15 Jul 2025, Dilfira Kudrat, et al.
+
+  - [[Official Code - PS_Loss](https://github.com/Dilfiraa/PS_Loss)]
+
 - [A Generalizable Physics-Enhanced State Space Model for Long-Term Dynamics Forecasting in Complex Environments](https://arxiv.org/abs/2507.10792) `ICML 2025`
 
   - 14 Jul 2025, Yuchen Wang, et al.
 
-- [Fourier Basis Mapping: A Time-Frequency Learning Framework for Time Series Forecasting](https://arxiv.org/abs/2507.09445)
+- [TKAN: Temporal Kolmogorov-Arnold Networks](https://arxiv.org/abs/2405.07344)
 
-  - 13 Jul 2025, Runze Yang, et al.
+  - 14 Jul 2025, Remi Genet, et al.
 
-  - [[Official Code - FBM-S](https://github.com/runze1223/FBM-S)]
+  - [[Official Code - TKAN](https://github.com/remigenet/tkan)]
 
 - [TimeBase: The Power of Minimalism in Efficient Long-term Time Series Forecasting](https://proceedings.mlr.press/v267/huang25az.html) `ICML 2025`
 
@@ -2364,12 +2596,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - SKOLR](https://github.com/networkslab/SKOLR)]
 
-- [Time Series Forecasting via Reasoning: A Slow-Thinking Approach with Reinforcement Fine-Tuned LLMs](https://arxiv.org/abs/2506.10630) `CIKM 2026`
-
-  - 12 Jun 2025, Yitong Zhou, et al.
-
-  - [[Official Code - Time-R1](https://github.com/lqzxt/Time-R1)]
-
 - [TSFM-Bench: A Comprehensive and Unified Benchmark of Foundation Models for Time Series Forecasting](https://arxiv.org/abs/2410.11802) `KDD 2025`
 
   - 12 Jun 2025, Zhe Li, et al.
@@ -2381,12 +2607,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 11 Jun 2025, Pedro Pessoa, et al.
 
   - [[Official Code - Mamba-ProbTSF](https://github.com/PessoaP/Mamba-ProbTSF)]
-
-- [Can Slow-thinking LLMs Reason Over Time? Empirical Studies in Time Series Forecasting](https://arxiv.org/abs/2505.24511) `WSDM 2026`
-
-  - 10 Jun 2025, Jiahao Wang, et al.
-
-  - [[Official Code - TimeReasoner](https://github.com/realwangjiahao/TimeReasoner)]
 
 - [Explore the Time Series Forecasting Potential of TabPFN Leveraging the Intrinsic Periodicity of Data](https://openreview.net/forum?id=7JGD1kNlzU)
 
@@ -2406,17 +2626,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - LightGTS](https://github.com/decisionintelligence/LightGTS)]
 
-- [Timing is Important: Risk-aware Fund Allocation based on Time-Series Forecasting](https://arxiv.org/abs/2505.24835) `KDD 2025`
+- [VisionTS: Visual Masked Autoencoders Are Free-Lunch Zero-Shot Time Series Forecasters](https://arxiv.org/abs/2408.17253) `ICML 2025`
 
-  - 05 Jun 2025, Fuyuan Lyu, et al.
+  - 06 Jun 2025, Mouxiang Chen, et al.
 
-  - [[Official Code - RTS-PnO](https://github.com/fuyuanlyu/RTS-PnO)]
-
-- [Winner-takes-all for Multivariate Probabilistic Time Series Forecasting](https://arxiv.org/abs/2506.05515) `ICML 2025`
-
-  - 05 Jun 2025, Adrien Cortés, et al.
-
-  - [[Official Code - timeMCL](https://github.com/Victorletzelter/timeMCL)]
+  - [[Official Code - VisionTS](https://github.com/keytoyze/visionts)]
 
 - [TIMING: Temporality-Aware Integrated Gradients for Time Series Explanation](https://arxiv.org/abs/2506.05035) `ICML 2025`
 
@@ -2438,49 +2652,27 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - corel](https://github.com/andreacini/corel)]
 
+- [Easy attention: A simple attention mechanism for temporal predictions with transformers](https://arxiv.org/abs/2308.12874)
+
+  - 04 Jun 2025, Marcial Sanchis-Agudo, et al.
+
 - [Learning Soft Sparse Shapes for Efficient Time-Series Classification](https://arxiv.org/abs/2505.06892) `ICML 2025`
 
   - 03 Jun 2025, Zhen Liu, et al.
 
   - [[Official Code - SoftShape](https://github.com/qianlima-lab/SoftShape)]
 
-- [Language in the Flow of Time: Time-Series-Paired Texts Weaved into a Unified Temporal Narrative](https://arxiv.org/abs/2502.08942) `ICLR 2026`
+- [LLM-Mixer: Multiscale Mixing in LLMs for Time Series Forecasting](https://arxiv.org/abs/2410.11674) `ACL 2025 Workshop`
 
-  - 01 Jun 2025, Zihao Li, et al.
+  - 01 Jun 2025, Md Kowsher, et al.
 
-  - [[Official Code - TaTS](https://github.com/iDEA-iSAIL-Lab-UIUC/TaTS)]
+  - [[Official Code - LLMMixer](https://github.com/Kowsher/LLMMixer)]
 
 - [IMTS is Worth Time × Channel Patches: Visual Masked Autoencoders for Irregular Multivariate Time Series Prediction](https://arxiv.org/abs/2505.22815) `ICML 2025`
 
   - 30 May 2025, Zhangyi Hu, et al.
 
   - [[Official Code - VIMTS](https://github.com/WHU-HZY/VIMTS)]
-
-- [K²VAE: A Koopman-Kalman Enhanced Variational AutoEncoder for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2505.23017) `ICML 2025`
-
-  - 30 May 2025, Xingjian Wu, et al.
-
-  - [[Official Code - K2VAE](https://github.com/decisionintelligence/K2VAE)]
-
-- [Sundial: A Family of Highly Capable Time Series Foundation Models](https://arxiv.org/abs/2502.00816) `ICML 2025`
-
-  - 30 May 2025, Yong Liu, et al.
-
-  - [[Official Code - Sundial](https://github.com/thuml/Sundial)]
-
-- [Improving Time Series Forecasting via Instance-aware Post-hoc Revision](https://arxiv.org/abs/2505.23583) `NeurIPS 2025`
-
-  - 29 May 2025, Zhiding Liu, et al.
-
-  - [[Official Code - PIR](https://github.com/icantnamemyself/PIR)]
-
-- [Less is More: Unlocking Specialization of Time Series Foundation Models via Structured Pruning](https://arxiv.org/abs/2505.23195) `NeurIPS 2025`
-
-  - 29 May 2025, Lifan Zhao, et al.
-
-- [TimeXL: Explainable Multi-modal Time Series Prediction with LLM-in-the-Loop](https://arxiv.org/abs/2503.01013) `NeurIPS 2025`
-
-  - 27 May 2025, Yushan Jiang, et al.
 
 - [TimePro: Efficient Multivariate Long-term Time Series Forecasting with Variable- and Time-Aware Hyper-state](https://arxiv.org/abs/2505.20774) `ICML 2025`
 
@@ -2518,10 +2710,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - PyOmniTS](https://github.com/Ladbaby/PyOmniTS)]
 
-- [ReAugment: Model Zoo-Guided RL for Few-Shot Time Series Augmentation and Forecasting](https://arxiv.org/abs/2409.06282) `ICML 2026`
-
-  - 22 May 2025, Haochen Yuan, et al.
-
 - [Output Scaling: YingLong-Delayed Chain of Thought in a Large Pretrained Time Series Forecasting Model](https://arxiv.org/abs/2506.11029)
 
   - 20 May 2025, Xue Wang, et al.
@@ -2534,29 +2722,29 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - TimeFilter](https://github.com/TROUBADOUR000/TimeFilter)]
 
-- [Non-stationary Diffusion For Probabilistic Time Series Forecasting](https://arxiv.org/abs/2505.04278) `ICML 2025`
-
-  - 19 May 2025, Weiwei Ye, et al.
-
-  - [[Official Code - NsDiff](https://github.com/wwy155/NsDiff)]
-
-- [Temporal Query Network for Efficient Multivariate Time Series Forecasting](https://arxiv.org/abs/2505.12917) `ICML 2025`
-
-  - 19 May 2025, Shengsheng Lin, et al.
-
-  - [[Official Code - TQNet](https://github.com/ACAT-SCUT/TQNet)]
-
 - [Repurposing Foundation Model for Generalizable Medical Time Series Classification](https://arxiv.org/abs/2410.03794) `ICLR 2026`
 
   - 19 May 2025, Nan Huang, et al.
 
   - [[Official Code - FORMED](https://github.com/DL4mHealth/FORMED)]
 
+- [TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis](https://arxiv.org/abs/2410.16032) `ICLR 2025`
+
+  - 19 May 2025, Shiyu Wang, et al.
+
+  - [[Official Code - TimeMixer](https://github.com/kwuking/TimeMixer)]
+
 - [Intervention-Aware Forecasting: Breaking Historical Limits from a System Perspective](https://arxiv.org/abs/2405.13522)
 
   - 16 May 2025, Zhijian Xu, et al.
 
   - [[Official Code - TGTSF](https://github.com/VEWOXIC/TGTSF)]
+
+- [TimeBridge: Non-Stationarity Matters for Long-term Time Series Forecasting](https://arxiv.org/abs/2410.04442) `ICML 2025`
+
+  - 15 May 2025, Peiyuan Liu, et al.
+
+  - [[Official Code - TimeBridge](https://github.com/hank0626/timebridge)]
 
 - [OLinear: A Linear Model for Time Series Forecasting in Orthogonally Transformed Domain](https://arxiv.org/abs/2505.08550) `NeurIPS 2025`
 
@@ -2589,12 +2777,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 06 May 2025, Chenxi Liu, et al.
 
   - [[Official Code - TimeKD](https://github.com/ChenxiLiu-HNU/TimeKD)]
-
-- [FreDF: Learning to Forecast in the Frequency Domain](https://arxiv.org/abs/2402.02399) `ICLR 2025`
-
-  - 06 May 2025, Hao Wang, et al.
-
-  - [[Official Code - FreDF](https://github.com/Master-PLC/FreDF)]
 
 - [CASA: CNN Autoencoder-based Score Attention for Efficient Multivariate Long-term Time-series Forecasting](https://arxiv.org/abs/2505.02011) `IJCAI 2025`
 
@@ -2672,15 +2854,29 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - Air-DualODE](https://github.com/decisionintelligence/Air-DualODE)]
 
+- [Adaptive Multi-Scale Decomposition Framework for Time Series Forecasting](https://arxiv.org/abs/2406.03751) `AAAI 2025`
+
+  - 15 Apr 2025, Yifan Hu, et al.
+
+  - [[Official Code - AMD](https://github.com/troubadour000/amd)]
+
 - [A Comprehensive Survey of Time Series Forecasting: Concepts, Challenges, and Future Directions](https://www.techrxiv.org/users/909144/articles/1283131-a-comprehensive-survey-of-time-series-forecasting-concepts-challenges-and-future-directions) `TKDE 2026`
 
   - 10 Apr 2025, Mingyue Cheng, et al.
 
   - [[Official Code - Awesome-Papers-Time-Series-Forecasting](https://github.com/USTCAGI/Awesome-Papers-Time-Series-Forecasting)]
 
-- [ms-Mamba: Multi-scale Mamba for Time-Series Forecasting](https://arxiv.org/abs/2504.07654) `Neurocomputing 2026`
+- [DeciMamba: Exploring the Length Extrapolation Potential of Mamba](https://arxiv.org/abs/2406.14528) `ICLR 2025`
 
-  - 10 Apr 2025, Yusuf Meric Karadag, et al.
+  - 09 Apr 2025, Assaf Ben-Kish, et al.
+
+  - [[Official Code - DeciMamba](https://github.com/assafbk/decimamba)]
+
+- [CALF: Aligning LLMs for Time Series Forecasting via Cross-modal Fine-Tuning](https://arxiv.org/abs/2403.07300) `AAAI 2025`
+
+  - 08 Apr 2025, Peiyuan Liu, et al.
+
+  - [[Official Code - CALF](https://github.com/Hank0626/CALF)]
 
 - [Foundation Models for Time Series: A Survey](https://arxiv.org/abs/2504.04011)
 
@@ -2701,6 +2897,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [TSKANMixer: Kolmogorov-Arnold Networks with MLP-Mixer Model for Time Series Forecasting](https://arxiv.org/abs/2502.18410) `AAAI 2025 Workshop`
 
   - 27 Mar 2025, Young-Chae Hong, et al.
+
+- [Mitigating Data Redundancy to Revitalize Transformer-based Long-Term Time Series Forecasting System](https://arxiv.org/abs/2207.07827) `TIST 2026`
+
+  - 25 Mar 2025, Mingjie Li, et al.
+
+  - [[Official Code - CLMFormer](https://github.com/mlii0117/CLMFormer)]
 
 - [CausalRivers -- Scaling up benchmarking of causal discovery for real-world time-series](https://arxiv.org/abs/2503.17452) `ICLR 2025`
 
@@ -2752,6 +2954,10 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 10 Mar 2025, Geon Lee, et al.
 
+- [Nonstationary Time Series Forecasting via Unknown Distribution Adaptation](https://arxiv.org/abs/2402.12767)
+
+  - 10 Mar 2025, Zijian Li, et al.
+
 - [TS-LIF: A Temporal Segment Spiking Neuron Network for Time Series Forecasting](https://arxiv.org/abs/2503.05108) `ICLR 2025`
 
   - 07 Mar 2025, Shibo Feng, et al.
@@ -2762,17 +2968,21 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 06 Mar 2025, Congxi Xiao, et al.
 
-- [Patch-wise Structural Loss for Time Series Forecasting](https://arxiv.org/abs/2503.00877) `ICML 2025`
-
-  - 02 Mar 2025, Dilfira Kudrat, et al.
-
-  - [[Official Code - PS_Loss](https://github.com/Dilfiraa/PS_Loss)]
-
 - [S4M: S4 for multivariate time series forecasting with Missing values](https://arxiv.org/abs/2503.00900) `ICLR 2025`
 
   - 02 Mar 2025, Jing Peng, et al.
 
   - [[Official Code - S4M](https://github.com/WINTERWEEL/S4M)]
+
+- [Timer-XL: Long-Context Transformers for Unified Time Series Forecasting](https://arxiv.org/abs/2410.04803) `ICLR 2025`
+
+  - 02 Mar 2025, Yong Liu, et al.
+
+- [End-to-End Modeling Hierarchical Time Series Using Autoregressive Transformer and Conditional Normalizing Flow based Reconciliation](https://arxiv.org/abs/2212.13706) `ICDM 2022 Workshop`
+
+  - 02 Mar 2025, Shiyu Wang, et al.
+
+  - [[Official Code](https://github.com/philipperemy/n-beats)]
 
 - [TimesBERT: A BERT-Style Foundation Model for Time Series Understanding](https://arxiv.org/abs/2502.21245) `ACM MM 2025`
 
@@ -2786,11 +2996,31 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 27 Feb 2025, Eyal Yakir, et al.
 
+- [Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts](https://arxiv.org/abs/2409.16040) `ICLR 2025`
+
+  - 27 Feb 2025, Xiaoming Shi, et al.
+
+  - [[Official Code - Time-MoE](https://github.com/time-moe/time-moe)]
+
 - [TimeKAN: KAN-based Frequency Decomposition Learning Architecture for Long-term Time Series Forecasting](https://arxiv.org/abs/2502.06910) `ICLR 2025`
 
   - 26 Feb 2025, Songtao Huang, et al.
 
   - [[Official Code - TimeKAN](https://github.com/huangst21/TimeKAN)]
+
+- [LiNo: Advancing Recursive Residual Decomposition of Linear and Nonlinear Patterns for Robust Time Series Forecasting](https://arxiv.org/abs/2410.17159)
+
+  - 25 Feb 2025, Guoqi Yu, et al.
+
+  - [[Official Code - LiNo](https://github.com/levi-ackman/lino)]
+
+- [Unlocking the Power of LSTM for Long Term Time Series Forecasting](https://arxiv.org/abs/2408.10006) `AAAI 2025`
+
+  - 24 Feb 2025, Yaxuan Kong, et al.
+
+- [Towards Expressive Spectral-Temporal Graph Neural Networks for Time Series Forecasting](https://arxiv.org/abs/2305.06587) `TPAMI 2025`
+
+  - 23 Feb 2025, Ming Jin, et al.
 
 - [Amplifier: Bringing Attention to Neglected Low-Energy Components in Time Series Forecasting](https://arxiv.org/abs/2501.17216) `AAAI 2025`
 
@@ -2804,11 +3034,9 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - TimePFN](https://github.com/egetaga/TimePFN)]
 
-- [TimeDART: A Diffusion Autoregressive Transformer for Self-Supervised Time Series Representation](https://arxiv.org/abs/2410.05711) `ICML 2025`
+- [LLM4TS: Aligning Pre-Trained LLMs as Data-Efficient Time-Series Forecasters](https://arxiv.org/abs/2308.08469) `TIST 2025`
 
-  - 21 Feb 2025, Daoyu Wang, et al.
-
-  - [[Official Code - TimeDART](https://github.com/Melmaphother/TimeDART)]
+  - 20 Feb 2025, Ching Chang, et al.
 
 - [Adapting Large Language Models for Time Series Modeling via a Novel Parameter-efficient Adaptation Method](https://arxiv.org/abs/2502.13725) `ACL 2025 Workshop`
 
@@ -2819,12 +3047,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 14 Feb 2025, Abdelhakim Benechehab, et al.
 
   - [[Official Code - AdaPTS](https://github.com/abenechehab/AdaPTS)]
-
-- [Harnessing Vision Models for Time Series Analysis: A Survey](https://arxiv.org/abs/2502.08869) `IJCAI 2025`
-
-  - 13 Feb 2025, Jingchao Ni, et al.
-
-  - [[Official Code - awesome-vision-time-series](https://github.com/D2I-Group/awesome-vision-time-series)]
 
 - [HDT: Hierarchical Discrete Transformer for Multivariate Time Series Forecasting](https://arxiv.org/abs/2502.08302) `AAAI 2025`
 
@@ -2844,15 +3066,19 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - xPatch](https://github.com/stitsyuk/xPatch)]
 
+- [TimeDiT: General-purpose Diffusion Transformers for Time Series Foundation Model](https://arxiv.org/abs/2409.02322) `ICML 2024 Workshop`
+
+  - 11 Feb 2025, Defu Cao, et al.
+
 - [IN-Flow: Instance Normalization Flow for Non-stationary Time Series Forecasting](https://arxiv.org/abs/2401.16777) `KDD 2025`
 
   - 06 Feb 2025, Wei Fan, et al.
 
-- [Error-quantified Conformal Inference for Time Series](https://arxiv.org/abs/2502.00818) `ICLR 2025`
+- [Time-MMD: Multi-Domain Multimodal Dataset for Time Series Analysis](https://arxiv.org/abs/2406.08627) `NeurIPS 2024`
 
-  - 02 Feb 2025, Junxi Wu, et al.
+  - 24 Jan 2025, Haoxin Liu, et al.
 
-  - [[Official Code - Error-quantified-Conformal-Inference](https://github.com/creator-xi/Error-quantified-Conformal-Inference)]
+  - [[Official Code - Time-MMD](https://github.com/adityalab/time-mmd)]
 
 - [FreEformer: Frequency Enhanced Transformer for Multivariate Time Series Forecasting](https://arxiv.org/abs/2501.13989) `IJCAI 2025`
 
@@ -2864,19 +3090,27 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 23 Jan 2025, Chenghan Li, et al.
 
+- [SimPSI: A Simple Strategy to Preserve Spectral Information in Time Series Data Augmentation](https://arxiv.org/abs/2312.05790) `AAAI 2024`
+
+  - 19 Jan 2025, Hyun Ryu, et al.
+
+  - [[Official Code - simpsi](https://github.com/hyun-ryu/simpsi)]
+
 - [Towards Lightweight Time Series Forecasting: a Patch-wise Transformer with Weak Data Enriching](https://arxiv.org/abs/2501.10448) `ICDE 2025`
 
   - 14 Jan 2025, Meng Wang, et al.
+
+- [DUET: Dual Clustering Enhanced Multivariate Time Series Forecasting](https://arxiv.org/abs/2412.10859) `KDD 2025`
+
+  - 10 Jan 2025, Xiangfei Qiu, et al.
+
+  - [[Official Code - DUET](https://github.com/decisionintelligence/duet)]
 
 - [Battling the Non-stationarity in Time Series Forecasting via Test-time Adaptation](https://arxiv.org/abs/2501.04970) `AAAI 2025`
 
   - 09 Jan 2025, HyunGi Kim, et al.
 
   - [[Official Code - TAFAS](https://github.com/kimanki/TAFAS)]
-
-- [Context-Alignment: Activating and Enhancing LLM Capabilities in Time Series](https://arxiv.org/abs/2501.03747) `ICLR 2025`
-
-  - 07 Jan 2025, Yuxiao Hu, et al.
 
 - [LMS-AutoTSF: Learnable Multi-Scale Decomposition and Integrated Autocorrelation for Time Series Forecasting](https://arxiv.org/abs/2412.06866) `Engineering Applications of Artificial Intelligence 2026`
 
@@ -2888,13 +3122,13 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 06 Jan 2025, Xiwen Chen, et al.
 
+- [TOTEM: TOkenized Time Series EMbeddings for General Time Series Analysis](https://arxiv.org/abs/2402.16412) `TMLR 2024`
+
+  - 01 Jan 2025, Sabera Talukder, et al.
+
+  - [[Official Code - TOTEM](https://github.com/saberatalukder/totem)]
+
 ### 2024
-
-- [AverageTime: Enhance Long-Term Time Series Forecasting with Simple Averaging](https://arxiv.org/abs/2412.20727)
-
-  - 30 Dec 2024, Gaoxiang Zhao, et al.
-
-  - [[Official Code - AverageTime](https://github.com/UniqueoneZ/AverageTime)]
 
 - [TimeRAF: Retrieval-Augmented Foundation model for Zero-shot Time Series Forecasting](https://arxiv.org/abs/2412.20810) `TKDE 2025`
 
@@ -2910,11 +3144,15 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - HCAN](https://github.com/syrgithub/hcan)]
 
-- [DUET: Dual Clustering Enhanced Multivariate Time Series Forecasting](https://arxiv.org/abs/2412.10859) `KDD 2025`
+- [Are Self-Attentions Effective for Time Series Forecasting?](https://arxiv.org/abs/2405.16877) `NeurIPS 2024`
 
-  - 23 Dec 2024, Xiangfei Qiu, et al.
+  - 23 Dec 2024, Dongbin Kim, et al.
 
-  - [[Official Code - DUET](https://github.com/decisionintelligence/duet)]
+  - [[Official Code - CATS](https://github.com/dongbeank/cats)]
+
+- [MSHyper: Multi-Scale Hypergraph Transformer for Long-Range Time Series Forecasting](https://arxiv.org/abs/2401.09261) `Information Sciences 2027`
+
+  - 23 Dec 2024, Zongjiang Shang, et al.
 
 - [WPMixer: Efficient Multi-Resolution Mixing for Long-Term Time Series Forecasting](https://arxiv.org/abs/2412.17176) `AAAI 2025`
 
@@ -2935,12 +3173,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [CSformer: Combining Channel Independence and Mixing for Robust Multivariate Time Series Forecasting](https://arxiv.org/abs/2312.06220) `AAAI 2025`
 
   - 17 Dec 2024, Haoxin Wang, et al.
-
-- [LiNo: Advancing Recursive Residual Decomposition of Linear and Nonlinear Patterns for Robust Time Series Forecasting](https://arxiv.org/abs/2410.17159)
-
-  - 17 Dec 2024, Guoqi Yu, et al.
-
-  - [[Official Code - LiNo](https://github.com/levi-ackman/lino)]
 
 - [TimeCHEAT: A Channel Harmony Strategy for Irregularly Sampled Multivariate Time Series Analysis](https://arxiv.org/abs/2412.12886) `AAAI 2025`
 
@@ -2966,13 +3198,19 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - ARMD](https://github.com/daxin007/ARMD)]
 
-- [NeST: Neighborhood-aware semantic alignment and temporal modulation for LLM based time series forecasting](https://arxiv.org/abs/2412.04806)
+- [SigKAN: Signature-Weighted Kolmogorov-Arnold Networks for Time Series](https://arxiv.org/abs/2406.17890)
 
-  - 06 Dec 2024, Jayanie Bogahawatte, et al.
+  - 09 Dec 2024, Hugo Inzirillo, et al.
+
+  - [[Official Code - SigKAN](https://github.com/remigenet/SigKAN)]
 
 - [Enhancing Foundation Models for Time Series Forecasting via Wavelet-based Tokenization](https://arxiv.org/abs/2412.05244) `ICML 2025`
 
   - 06 Dec 2024, Luca Masserano, et al.
+
+- [Large Pre-trained time series models for cross-domain Time series analysis tasks](https://arxiv.org/abs/2311.11413) `NeurIPS 2024`
+
+  - 04 Dec 2024, Harshavardhan Kamarthi, et al.
 
 - [Area2Area Forecasting: Looser Constraints, Better Predictions](https://doi.org/10.1016/j.ins.2024.121715) `Information Sciences 2025`
 
@@ -2980,17 +3218,35 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/OrigamiSL/A2A)]
 
-- [Disentangled Parameter-Efficient Linear Model for Long-Term Time Series Forecasting](https://arxiv.org/abs/2411.17257) `DASFAA 2026`
+- [UniTS: A Unified Multi-Task Time Series Model](https://arxiv.org/abs/2403.00131) `NeurIPS 2024`
 
-  - 26 Nov 2024, Yuang Zhao, et al.
+  - 25 Nov 2024, Shanghua Gao, et al.
 
-  - [[Official Code - DiPE-Linear](https://github.com/wintertee/dipe-linear)]
+  - [[Official Code - UniTS](https://github.com/mims-harvard/UniTS)]
 
 - [Rethinking the Power of Timestamps for Robust Time Series Forecasting: A Global-Local Fusion Perspective](https://arxiv.org/abs/2409.18696) `NeurIPS 2024`
 
-  - 13 Nov 2024, Chengsen Wang, et al.
+  - 20 Nov 2024, Chengsen Wang, et al.
 
   - [[Official Code - GLAFF](https://github.com/ForestsKing/GLAFF)]
+
+- [SOFTS: Efficient Multivariate Time Series Forecasting with Series-Core Fusion](https://arxiv.org/abs/2404.14197) `NeurIPS 2024`
+
+  - 18 Nov 2024, Lu Han, et al.
+
+  - [[Official Code - SOFTS](https://github.com/secilia-cxy/softs)]
+
+- [Simple Contrastive Representation Learning for Time Series Forecasting](https://arxiv.org/abs/2303.18205) `ICASSP 2024`
+
+  - 12 Nov 2024, Xiaochen Zheng, et al.
+
+  - [[Official Code - SimTS_Representation_Learning](https://github.com/xingyu617/SimTS_Representation_Learning)]
+
+- [TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables](https://arxiv.org/abs/2402.19072) `NeurIPS 2024`
+
+  - 11 Nov 2024, Yuxuan Wang, et al.
+
+  - [[Official Code - TimeXer](https://github.com/thuml/timexer)]
 
 - [Scaling Law for Time Series Forecasting](https://arxiv.org/abs/2405.15124) `NeurIPS 2024`
 
@@ -3007,6 +3263,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 07 Nov 2024, Qiang Wu, et al.
 
   - [[Official Code - Peri-midFormer](https://github.com/WuQiangXDU/Peri-midFormer)]
+
+- [Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series](https://arxiv.org/abs/2401.03955) `NeurIPS 2024`
+
+  - 07 Nov 2024, Vijay Ekambaram, et al.
+
+  - [[Official Code - granite-tsfm](https://github.com/ibm-granite/granite-tsfm)]
 
 - [From Similarity to Superiority: Channel Clustering for Time Series Forecasting](https://arxiv.org/abs/2404.01340) `NeurIPS 2024`
 
@@ -3030,17 +3292,27 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - FreDF](https://github.com/Zh-XY22/FreDF)]
 
+- [FilterNet: Harnessing Frequency Filters for Time Series Forecasting](https://arxiv.org/abs/2411.01623) `NeurIPS 2024`
+
+  - 05 Nov 2024, Kun Yi, et al.
+
+  - [[Official Code - FilterNet](https://github.com/aikunyi/filternet)]
+
+- [SageFormer: Series-Aware Framework for Long-term Multivariate Time Series Forecasting](https://arxiv.org/abs/2307.01616) `IEEE IoT Journal 2024`
+
+  - 05 Nov 2024, Zhenwei Zhang, et al.
+
 - [ElasTST: Towards Robust Varied-Horizon Forecasting with Elastic Time-Series Transformer](https://arxiv.org/abs/2411.01842) `NeurIPS 2024`
 
   - 04 Nov 2024, Jiawen Zhang, et al.
 
   - [[Official Code - ElasTST](https://github.com/microsoft/ProbTS/tree/elastst)]
 
-- [FilterNet: Harnessing Frequency Filters for Time Series Forecasting](https://arxiv.org/abs/2411.01623) `NeurIPS 2024`
+- [Chronos: Learning the Language of Time Series](https://arxiv.org/abs/2403.07815) `TMLR 2024`
 
-  - 03 Nov 2024, Kun Yi, et al.
+  - 04 Nov 2024, Abdul Fatir Ansari, et al.
 
-  - [[Official Code - FilterNet](https://github.com/aikunyi/filternet)]
+  - [[Official Code - chronos-forecasting](https://github.com/amazon-science/chronos-forecasting)]
 
 - [Ada-MSHyper: Adaptive Multi-Scale Hypergraph Transformer for Time Series Forecasting](https://arxiv.org/abs/2410.23992) `NeurIPS 2024`
 
@@ -3052,11 +3324,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 31 Oct 2024, Abhimanyu Das, et al.
 
-- [FlexTSF: A Flexible Forecasting Model for Time Series with Variable Regularities](https://arxiv.org/abs/2410.23160) `TKDE 2026`
+- [AutoTimes: Autoregressive Time Series Forecasters via Large Language Models](https://arxiv.org/abs/2402.02370) `NeurIPS 2024`
 
-  - 30 Oct 2024, Jingge Xiao, et al.
+  - 31 Oct 2024, Yong Liu, et al.
 
-  - [[Official Code - FlexTSF](https://github.com/jingge326/flextsf)]
+  - [[Official Code - AutoTimes](https://github.com/thuml/AutoTimes)]
 
 - [From News to Forecast: Integrating Event Analysis in LLM-Based Time Series Forecasting with Reflection](https://arxiv.org/abs/2409.17515) `NeurIPS 2024`
 
@@ -3068,31 +3340,49 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 30 Oct 2024, Seunghan Lee, et al.
 
+- [Are Language Models Actually Useful for Time Series Forecasting?](https://arxiv.org/abs/2406.16964) `NeurIPS 2024`
+
+  - 26 Oct 2024, Mingtian Tan, et al.
+
+  - [[Official Code - TS_Models](https://github.com/bennytmt/ts_models)]
+
 - [LTBoost: Boosted Hybrids of Ensemble Linear and Gradient Algorithms for the Long-term Time Series Forecasting](https://dl.acm.org/doi/10.1145/3627673.3679527) `CIKM 2024`
 
   - 21 Oct 2024, Hubert Truchan, et al.
 
   - [[Official Code - LTBoost](https://github.com/hubtru/LTBoost)]
 
-- [TimeMixer++: A General Time Series Pattern Machine for Universal Predictive Analysis](https://arxiv.org/abs/2410.16032) `ICLR 2025`
+- [ProbTS: Benchmarking Point and Distributional Forecasting across Diverse Prediction Horizons](https://arxiv.org/abs/2310.07446) `NeurIPS 2024`
 
-  - 21 Oct 2024, Shiyu Wang, et al.
+  - 21 Oct 2024, Jiawen Zhang, et al.
 
-  - [[Official Code - TimeMixer](https://github.com/kwuking/TimeMixer)]
+  - [[Official Code - ProbTS](https://github.com/microsoft/probts)]
+
+- [Diffusion-TS: Interpretable Diffusion for General Time Series Generation](https://arxiv.org/abs/2403.01742) `ICLR 2024`
+
+  - 21 Oct 2024, Xinyu Yuan, et al.
+
+  - [[Official Code - Diffusion-TS](https://github.com/y-debug-sys/diffusion-ts)]
 
 - [HiPPO-KAN: Efficient KAN Model for Time Series Analysis](https://arxiv.org/abs/2410.14939)
 
   - 19 Oct 2024, SangJong Lee, et al.
 
+- [Timer: Generative Pre-trained Transformers Are Large Time Series Models](https://arxiv.org/abs/2402.02368) `ICML 2024`
+
+  - 18 Oct 2024, Yong Liu, et al.
+
+  - [[Official Code - Large-Time-Series-Model](https://github.com/thuml/Large-Time-Series-Model)]
+
 - [Parsimony or Capability? Decomposition Delivers Both in Long-term Time Series Forecasting](https://arxiv.org/abs/2401.11929) `NeurIPS 2024`
 
   - 16 Oct 2024, Jinliang Deng, et al.
 
-- [LLM-Mixer: Multiscale Mixing in LLMs for Time Series Forecasting](https://arxiv.org/abs/2410.11674) `ACL 2025 Workshop`
+- [CycleNet: Enhancing Time Series Forecasting through Modeling Periodic Patterns](https://arxiv.org/abs/2409.18479) `NeurIPS 2024`
 
-  - 15 Oct 2024, Md Kowsher, et al.
+  - 15 Oct 2024, Shengsheng Lin, et al.
 
-  - [[Official Code - LLMMixer](https://github.com/Kowsher/LLMMixer)]
+  - [[Official Code - CycleNet](https://github.com/ACAT-SCUT/CycleNet)]
 
 - [Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts](https://arxiv.org/abs/2410.10469) `ICML 2025`
 
@@ -3100,17 +3390,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - moirai-moe-1](https://github.com/SalesforceAIResearch/uni2ts/tree/main/project/moirai-moe-1)]
 
-- [Learning Pattern-Specific Experts for Time Series Forecasting Under Patch-level Distribution Shift](https://arxiv.org/abs/2410.09836) `NeurIPS 2025`
+- [PatchMixer: A Patch-Mixing Architecture for Long-Term Time Series Forecasting](https://arxiv.org/abs/2310.00655) `IJCAI 2024 Workshop`
 
-  - 13 Oct 2024, Yanru Sun, et al.
+  - 13 Oct 2024, Zeying Gong, et al.
 
-  - [[Official Code - TFPS](https://github.com/syrGitHub/TFPS)]
-
-- [Are Self-Attentions Effective for Time Series Forecasting?](https://arxiv.org/abs/2405.16877) `NeurIPS 2024`
-
-  - 12 Oct 2024, Dongbin Kim, et al.
-
-  - [[Official Code - CATS](https://github.com/dongbeank/cats)]
+  - [[Official Code - PatchMixer](https://github.com/Zeying-Gong/PatchMixer)]
 
 - [Mamba4Cast: Efficient Zero-Shot Time Series Forecasting with State Space Models](https://arxiv.org/abs/2410.09385)
 
@@ -3118,25 +3402,19 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - Mamba4Cast](https://github.com/automl/mamba4cast)]
 
-- [TimeBridge: Non-Stationarity Matters for Long-term Time Series Forecasting](https://arxiv.org/abs/2410.04442) `ICML 2025`
+- [MOMENT: A Family of Open Time-series Foundation Models](https://arxiv.org/abs/2402.03885) `ICML 2024`
 
-  - 12 Oct 2024, Peiyuan Liu, et al.
+  - 10 Oct 2024, Mononito Goswami, et al.
 
-  - [[Official Code - TimeBridge](https://github.com/hank0626/timebridge)]
+  - [[Official Code - MOMENT](https://github.com/moment-timeseries-foundation-model/moment)]
 
 - [Time-FFM: Towards LM-Empowered Federated Foundation Model for Time Series Forecasting](https://arxiv.org/abs/2405.14252) `NeurIPS 2024`
 
   - 08 Oct 2024, Qingxiang Liu, et al.
 
-- [Timer-XL: Long-Context Transformers for Unified Time Series Forecasting](https://arxiv.org/abs/2410.04803) `ICLR 2025`
+- [Hierarchical Ensemble-Based Feature Selection for Time Series Forecasting](https://arxiv.org/abs/2310.17544)
 
-  - 07 Oct 2024, Yong Liu, et al.
-
-- [WAVE: Weighted Autoregressive Varying Gate for Time Series Forecasting](https://arxiv.org/abs/2410.03159) `ICML 2025`
-
-  - 04 Oct 2024, Jiecheng Lu, et al.
-
-  - [[Official Code - ARMA-Attention](https://github.com/ljc-fvnr/arma-attention)]
+  - 04 Oct 2024, Ayşın Tümay, et al.
 
 - [MMFNet: Multi-Scale Frequency Masking Neural Network for Multivariate Time Series Forecasting](https://arxiv.org/abs/2410.02070) `SAC 2026`
 
@@ -3160,12 +3438,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - EvoMSN](https://github.com/qindalin/evomsn)]
 
-- [CycleNet: Enhancing Time Series Forecasting through Modeling Periodic Patterns](https://arxiv.org/abs/2409.18479) `NeurIPS 2024`
-
-  - 27 Sep 2024, Shengsheng Lin, et al.
-
-  - [[Official Code - CycleNet](https://github.com/ACAT-SCUT/CycleNet)]
-
 - [CMamba: Channel Correlation Enhanced State Space Models for Multivariate Time Series Forecasting](https://arxiv.org/abs/2406.05316)
 
   - 26 Sep 2024, Chaolv Zeng, et al.
@@ -3178,15 +3450,13 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - TPGN](https://github.com/Water2sea/TPGN)]
 
+- [Kolmogorov-Arnold Networks (KANs) for Time Series Analysis](https://arxiv.org/abs/2405.08790) `GLOBECOM 2024 Workshop`
+
+  - 25 Sep 2024, Cristian J. Vaca-Rubio, et al.
+
 - [Double-Path Adaptive-correlation Spatial-Temporal Inverted Transformer for Stock Time Series Forecasting](https://arxiv.org/abs/2409.15662) `ECAI 2025`
 
   - 24 Sep 2024, Wenbo Yan, et al.
-
-- [Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts](https://arxiv.org/abs/2409.16040) `ICLR 2025`
-
-  - 24 Sep 2024, Xiaoming Shi, et al.
-
-  - [[Official Code - Time-MoE](https://github.com/time-moe/time-moe)]
 
 - [D2Vformer: A Flexible Time Series Prediction Model Based on Time Position Embedding](https://arxiv.org/abs/2409.11024) `TNNLS 2026`
 
@@ -3194,15 +3464,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - D2Vformer](https://github.com/TeamofHaoWang/D2Vformer)]
 
-- [TimeDiT: General-purpose Diffusion Transformers for Time Series Foundation Model](https://arxiv.org/abs/2409.02322) `ICML 2024 Workshop`
+- [Pathformer: Multi-scale Transformers with Adaptive Pathways for Time Series Forecasting](https://arxiv.org/abs/2402.05956) `ICLR 2024`
 
-  - 03 Sep 2024, Defu Cao, et al.
+  - 15 Sep 2024, Peng Chen, et al.
 
-- [VisionTS: Visual Masked Autoencoders Are Free-Lunch Zero-Shot Time Series Forecasters](https://arxiv.org/abs/2408.17253) `ICML 2025`
-
-  - 30 Aug 2024, Mouxiang Chen, et al.
-
-  - [[Official Code - VisionTS](https://github.com/keytoyze/visionts)]
+  - [[Official Code - pathformer](https://github.com/decisionintelligence/pathformer)]
 
 - [Mamba or Transformer for Time Series Forecasting? Mixture of Universals (MoU) Is All You Need](https://arxiv.org/abs/2408.15997)
 
@@ -3210,15 +3476,33 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - mou](https://github.com/lunaaa95/mou)]
 
+- [Correlation recurrent units: A novel neural architecture for improving the predictive performance of time-series data](https://arxiv.org/abs/2211.16653) `TPAMI 2023`
+
+  - 28 Aug 2024, Sunghyun Sim, et al.
+
+- [Bidirectional Generative Pre-training for Improving Healthcare Time-series Representation Learning](https://arxiv.org/abs/2402.09558)
+
+  - 23 Aug 2024, Ziyang Song, et al.
+
+  - [[Official Code - BiTimelyGPT](https://github.com/li-lab-mcgill/bitimelygpt)]
+
+- [TimeMachine: A Time Series is Worth 4 Mambas for Long-term Forecasting](https://arxiv.org/abs/2403.09898) `ECAI 2024`
+
+  - 22 Aug 2024, Md Atik Ahamed, et al.
+
+  - [[Official Code - TimeMachine](https://github.com/atik-ahamed/timemachine)]
+
 - [PRformer: Pyramidal Recurrent Transformer for Multivariate Time Series Forecasting](https://arxiv.org/abs/2408.10483) `Neural Networks 2025`
 
   - 20 Aug 2024, Yongbo Yu, et al.
 
   - [[Official Code - PRformer](https://github.com/usualheart/prformer)]
 
-- [Unlocking the Power of LSTM for Long Term Time Series Forecasting](https://arxiv.org/abs/2408.10006) `AAAI 2025`
+- [UniTS: A Universal Time Series Analysis Framework Powered by Self-Supervised Representation Learning](https://arxiv.org/abs/2303.13804) `SIGMOD 2024 Companion`
 
-  - 19 Aug 2024, Yaxuan Kong, et al.
+  - 17 Aug 2024, Zhiyu Liang, et al.
+
+  - [[Official Code](https://github.com/LceOmlet/UniTS)]
 
 - [Rethinking Channel Dependence for Multivariate Time Series Forecasting: Learning from Leading Indicators](https://arxiv.org/abs/2401.17548) `ICLR 2024`
 
@@ -3226,11 +3510,21 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - LIFT](https://github.com/sjtu-dmtai/lift)]
 
-- [Bidirectional Generative Pre-training for Improving Healthcare Time-series Representation Learning](https://arxiv.org/abs/2402.09558)
+- [Large Language Models Are Zero-Shot Time Series Forecasters](https://arxiv.org/abs/2310.07820) `NeurIPS 2023`
 
-  - 11 Aug 2024, Ziyang Song, et al.
+  - 12 Aug 2024, Nate Gruver, et al.
 
-  - [[Official Code - BiTimelyGPT](https://github.com/li-lab-mcgill/bitimelygpt)]
+  - [[Official Code - llmtime](https://github.com/ngruver/llmtime)]
+
+- [Progressive Neural Network for Multi-Horizon Time Series Forecasting](https://arxiv.org/abs/2310.19322) `Information Sciences 2024`
+
+  - 09 Aug 2024, Yang Lin
+
+- [A Survey on Graph Neural Networks for Time Series: Forecasting, Classification, Imputation, and Anomaly Detection](https://arxiv.org/abs/2307.03759) `TPAMI 2024`
+
+  - 09 Aug 2024, Ming Jin, et al.
+
+  - [[Official Code - Awesome-GNN4TS](https://github.com/kimmeen/awesome-gnn4ts)]
 
 - [Scalable Transformer for High Dimensional Multivariate Time Series Forecasting](https://arxiv.org/abs/2408.04245) `CIKM 2024`
 
@@ -3258,6 +3552,10 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 25 Jul 2024, Luke Darlow, et al.
 
+- [MambaMixer: Efficient Selective State Space Models with Dual Token and Channel Selection](https://arxiv.org/abs/2403.19888)
+
+  - 23 Jul 2024, Ali Behrouz, et al.
+
 - [A Survey of Explainable Artificial Intelligence (XAI) in Financial Time Series Forecasting](https://arxiv.org/abs/2407.15909) `ACM Computing Surveys 2025`
 
   - 22 Jul 2024, Pierre-Daniel Arsenault, et al.
@@ -3272,35 +3570,21 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - df2m](https://github.com/yiruiliu110/df2m)]
 
-- [Deep Time Series Models: A Comprehensive Survey and Benchmark](https://arxiv.org/abs/2407.13278) `TPAMI 2026`
-
-  - 18 Jul 2024, Yuxuan Wang, et al.
-
-  - [[Official Code - Time-Series-Library](https://github.com/thuml/Time-Series-Library)]
-
-- [Long Input Sequence Network for Long Time Series Forecasting](https://arxiv.org/abs/2407.15869)
-
-  - 18 Jul 2024, Chao Ma, et al.
-
 - [Revisiting Attention for Multivariate Time Series Forecasting](https://arxiv.org/abs/2407.13806) `AAAI 2025`
 
   - 18 Jul 2024, Haixiang Wu, et al.
 
   - [[Official Code - FSatten-SOatten](https://github.com/Joeland4/FSatten-SOatten)]
 
-- [Large Pre-trained time series models for cross-domain Time series analysis tasks](https://arxiv.org/abs/2311.11413) `NeurIPS 2024`
+- [TimeDRL: Disentangled Representation Learning for Multivariate Time-Series](https://arxiv.org/abs/2312.04142) `ICDE 2024`
 
-  - 11 Jul 2024, Harshavardhan Kamarthi, et al.
+  - 17 Jul 2024, Ching Chang, et al.
+
+  - [[Official Code - TimeDRL](https://github.com/blacksnail789521/timedrl)]
 
 - [Loss Shaping Constraints for Long-Term Time Series Forecasting](https://arxiv.org/abs/2402.09373) `ICML 2024`
 
   - 11 Jul 2024, Ignacio Hounie, et al.
-
-- [ViTime: Foundation Model for Time Series Forecasting Powered by Vision Intelligence](https://arxiv.org/abs/2407.07311) `TMLR 2025`
-
-  - 10 Jul 2024, Luoxiao Yang, et al.
-
-  - [[Official Code - ViTime](https://github.com/IkeYang/ViTime)]
 
 - [S2IP-LLM: Semantic Space Informed Prompt Learning with LLM for Time Series Forecasting](https://arxiv.org/abs/2403.05798) `ICML 2024`
 
@@ -3308,17 +3592,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - S2IP-LLM](https://github.com/panzijie825/s2ip-llm)]
 
+- [Revitalizing Multivariate Time Series Forecasting: Learnable Decomposition with Inter-Series Dependencies and Intra-Series Variations Modeling](https://arxiv.org/abs/2402.12694) `ICML 2024`
+
+  - 05 Jul 2024, Guoqi Yu, et al.
+
+  - [[Official Code - Leddam](https://github.com/Levi-Ackman/Leddam)]
+
 - [Fredformer: Frequency Debiased Transformer for Time Series Forecasting](https://arxiv.org/abs/2406.09009) `KDD 2024`
 
   - 03 Jul 2024, Xihao Piao, et al.
 
   - [[Official Code - Fredformer](https://github.com/chenzrg/fredformer)]
-
-- [Revitalizing Multivariate Time Series Forecasting: Learnable Decomposition with Inter-Series Dependencies and Intra-Series Variations Modeling](https://arxiv.org/abs/2402.12694) `ICML 2024`
-
-  - 01 Jul 2024, Guoqi Yu, et al.
-
-  - [[Official Code - Leddam](https://github.com/Levi-Ackman/Leddam)]
 
 - [Addressing Prediction Delays in Time Series Forecasting: A Continuous GRU Approach with Derivative Regularization](https://arxiv.org/abs/2407.01622) `KDD 2024`
 
@@ -3330,29 +3614,13 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 29 Jun 2024, Wei Fan, et al.
 
-- [SigKAN: Signature-Weighted Kolmogorov-Arnold Networks for Time Series](https://arxiv.org/abs/2406.17890)
+- [Bi-Mamba+: Bidirectional Mamba for Time Series Forecasting](https://arxiv.org/abs/2404.15772)
 
-  - 25 Jun 2024, Hugo Inzirillo, et al.
+  - 27 Jun 2024, Aobo Liang, et al.
 
-  - [[Official Code - SigKAN](https://github.com/remigenet/SigKAN)]
+- [Continuous-time Autoencoders for Regular and Irregular Time Series Imputation](https://arxiv.org/abs/2312.16581) `WSDM 2024`
 
-- [Are Language Models Actually Useful for Time Series Forecasting?](https://arxiv.org/abs/2406.16964) `NeurIPS 2024`
-
-  - 22 Jun 2024, Mingtian Tan, et al.
-
-  - [[Official Code - TS_Models](https://github.com/bennytmt/ts_models)]
-
-- [DeciMamba: Exploring the Length Extrapolation Potential of Mamba](https://arxiv.org/abs/2406.14528) `ICLR 2025`
-
-  - 20 Jun 2024, Assaf Ben-Kish, et al.
-
-  - [[Official Code - DeciMamba](https://github.com/assafbk/decimamba)]
-
-- [LTSM-Bundle: A Toolbox and Benchmark on Large Language Models for Time Series Forecasting](https://arxiv.org/abs/2406.14045)
-
-  - 20 Jun 2024, Yu-Neng Chuang, et al.
-
-  - [[Official Code - ltsm](https://github.com/daochenzha/ltsm/)]
+  - 24 Jun 2024, Hyowon Wi, et al.
 
 - [Foundation Models for Time Series Analysis: A Tutorial and Survey](https://arxiv.org/abs/2403.14735) `KDD 2024`
 
@@ -3364,12 +3632,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - GPHT](https://github.com/icantnamemyself/gpht)]
 
-- [ProbTS: Benchmarking Point and Distributional Forecasting across Diverse Prediction Horizons](https://arxiv.org/abs/2310.07446) `NeurIPS 2024`
-
-  - 17 Jun 2024, Jiawen Zhang, et al.
-
-  - [[Official Code - ProbTS](https://github.com/microsoft/probts)]
-
 - [LLMFactor: Extracting Profitable Factors through Prompts for Explainable Stock Movement Prediction](https://arxiv.org/abs/2406.10811) `ACL 2024 Findings`
 
   - 16 Jun 2024, Meiyun Wang, et al.
@@ -3378,49 +3640,15 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 12 Jun 2024, Chin-Chia Michael Yeh, et al.
 
-- [SOFTS: Efficient Multivariate Time Series Forecasting with Series-Core Fusion](https://arxiv.org/abs/2404.14197) `NeurIPS 2024`
-
-  - 12 Jun 2024, Lu Han, et al.
-
-  - [[Official Code - SOFTS](https://github.com/secilia-cxy/softs)]
-
-- [Time-MMD: Multi-Domain Multimodal Dataset for Time Series Analysis](https://arxiv.org/abs/2406.08627) `NeurIPS 2024`
-
-  - 12 Jun 2024, Haoxin Liu, et al.
-
-  - [[Official Code - Time-MMD](https://github.com/adityalab/time-mmd)]
-
-- [A Survey on Diffusion Models for Time Series and Spatio-Temporal Data](https://arxiv.org/abs/2404.18886) `ACM Computing Surveys 2026`
-
-  - 11 Jun 2024, Yiyuan Yang, et al.
-
-  - [[Official Code - Awesome-TimeSeries-SpatioTemporal-Diffusion-Model](https://github.com/yyysjz1997/awesome-timeseries-spatiotemporal-diffusion-model)]
-
 - [Calibration of Time-Series Forecasting: Detecting and Adapting Context-Driven Distribution Shift](https://arxiv.org/abs/2310.14838) `KDD 2024`
 
   - 11 Jun 2024, Mouxiang Chen, et al.
 
   - [[Official Code - Calibration-CDS](https://github.com/half111/calibration_cds)]
 
-- [Nonstationary Time Series Forecasting via Unknown Distribution Adaptation](https://arxiv.org/abs/2402.12767)
-
-  - 07 Jun 2024, Zijian Li, et al.
-
-- [Adaptive Multi-Scale Decomposition Framework for Time Series Forecasting](https://arxiv.org/abs/2406.03751) `AAAI 2025`
-
-  - 06 Jun 2024, Yifan Hu, et al.
-
-  - [[Official Code - AMD](https://github.com/troubadour000/amd)]
-
 - [Kolmogorov-Arnold Networks for Time Series: Bridging Predictive Power and Interpretability](https://arxiv.org/abs/2406.02496)
 
   - 04 Jun 2024, Kunpeng Xu, et al.
-
-- [Timer: Generative Pre-trained Transformers Are Large Time Series Models](https://arxiv.org/abs/2402.02368) `ICML 2024`
-
-  - 04 Jun 2024, Yong Liu, et al.
-
-  - [[Official Code - Large-Time-Series-Model](https://github.com/thuml/Large-Time-Series-Model)]
 
 - [SAMformer: Unlocking the Potential of Transformers in Time Series Forecasting with Sharpness-Aware Minimization and Channel-Wise Attention](https://arxiv.org/abs/2402.10198) `ICML 2024`
 
@@ -3434,6 +3662,16 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - SparseTSF](https://github.com/lss-1138/SparseTSF)]
 
+- [Position: What Can Large Language Models Tell Us about Time Series Analysis](https://arxiv.org/abs/2402.02713) `ICML 2024`
+
+  - 01 Jun 2024, Ming Jin, et al.
+
+- [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752) `COLM 2024`
+
+  - 31 May 2024, Albert Gu, et al.
+
+  - [[Official Code - mamba](https://github.com/state-spaces/mamba)]
+
 - [BayOTIDE: Bayesian Online Multivariate Time series Imputation with functional decomposition](https://arxiv.org/abs/2308.14906) `ICML 2024`
 
   - 30 May 2024, Shikai Fang, et al.
@@ -3446,12 +3684,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - SeqSNN](https://github.com/microsoft/seqsnn)]
 
-- [UniTS: A Unified Multi-Task Time Series Model](https://arxiv.org/abs/2403.00131) `NeurIPS 2024`
-
-  - 29 May 2024, Shanghua Gao, et al.
-
-  - [[Official Code - UniTS](https://github.com/mims-harvard/UniTS)]
-
 - [ForecastGrapher: Redefining Multivariate Time Series Forecasting with Graph Neural Networks](https://arxiv.org/abs/2405.18036)
 
   - 28 May 2024, Wanlin Cai, et al.
@@ -3462,33 +3694,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - nixtla](https://github.com/Nixtla/nixtla)]
 
-- [MambaTS: Improved Selective State Space Models for Long-term Time Series Forecasting](https://arxiv.org/abs/2405.16440) `Pattern Recognition 2026`
-
-  - 26 May 2024, Xiuding Cai, et al.
-
-  - [[Official Code - MambaTS-pytorch](https://github.com/XiudingCai/MambaTS-pytorch)]
-
-- [CALF: Aligning LLMs for Time Series Forecasting via Cross-modal Fine-Tuning](https://arxiv.org/abs/2403.07300) `AAAI 2025`
-
-  - 23 May 2024, Peiyuan Liu, et al.
-
-  - [[Official Code - CALF](https://github.com/Hank0626/CALF)]
-
 - [TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting](https://arxiv.org/abs/2405.14616) `ICLR 2024`
 
   - 23 May 2024, Shiyu Wang, et al.
 
   - [[Official Code - TimeMixer](https://github.com/kwuking/TimeMixer)]
 
+- [Unified Training of Universal Time Series Forecasting Transformers](https://arxiv.org/abs/2402.02592) `ICML 2024`
+
+  - 22 May 2024, Gerald Woo, et al.
+
+  - [[Official Code - uni2ts](https://github.com/SalesforceAIResearch/uni2ts)]
+
 - [GinAR: An End-To-End Multivariate Time Series Forecasting Model Suitable for Variable Missing](https://arxiv.org/abs/2405.11333) `KDD 2024`
 
   - 18 May 2024, Chengqing Yu, et al.
 
   - [[Official Code - GinAR](https://github.com/chengqingyu/ginar)]
-
-- [Bi-Mamba+: Bidirectional Mamba for Time Series Forecasting](https://arxiv.org/abs/2404.15772)
-
-  - 17 May 2024, Aobo Liang, et al.
 
 - [DGCformer: Deep Graph Clustering Transformer for Multivariate Time Series Forecasting](https://arxiv.org/abs/2405.08440)
 
@@ -3498,25 +3720,13 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 14 May 2024, Feifei Li, et al
 
-- [Kolmogorov-Arnold Networks (KANs) for Time Series Analysis](https://arxiv.org/abs/2405.08790) `GLOBECOM 2024 Workshop`
+- [Generative Modeling of Regular and Irregular Time Series Data via Koopman VAEs](https://arxiv.org/abs/2310.02619) `ICLR 2024`
 
-  - 14 May 2024, Cristian J. Vaca-Rubio, et al.
-
-- [TKAN: Temporal Kolmogorov-Arnold Networks](https://arxiv.org/abs/2405.07344)
-
-  - 12 May 2024, Remi Genet, et al.
-
-  - [[Official Code - TKAN](https://github.com/remigenet/tkan)]
+  - 13 May 2024, Ilan Naiman, et al.
 
 - [DTMamba : Dual Twin Mamba for Time Series Forecasting](https://arxiv.org/abs/2405.07022) `Tsinghua Science and Technology 2026`
 
   - 11 May 2024, Zexue Wu, et al.
-
-- [Time Evidence Fusion Network: Multi-source View in Long-Term Time Series Forecasting](https://arxiv.org/abs/2405.06419) `TPAMI 2025`
-
-  - 10 May 2024, Tianxiang Zhan, et al.
-
-  - [[Official Code - TEFN](https://github.com/ztxtech/Time-Evidence-Fusion-Network)]
 
 - [T-Rep: Representation Learning for Time Series using Time-Embeddings](https://arxiv.org/abs/2310.04486) `ICLR 2024`
 
@@ -3524,21 +3734,49 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - T-Rep](https://github.com/let-it-care/t-rep)]
 
-- [Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey](https://arxiv.org/abs/2405.02358)
-
-  - 07 May 2024, Jiexia Ye, et al.
-
-  - [[Official Code - Awesome-TimeSeries-LLM-FM](https://github.com/start2020/awesome-timeseries-llm-fm)]
-
 - [TSLANet: Rethinking Transformers for Time Series Representation Learning](https://arxiv.org/abs/2404.08472) `ICML 2024`
 
   - 06 May 2024, Emadeldeen Eldele, et al.
 
   - [[Official Code - TSLANet](https://github.com/emadeldeen24/tslanet)]
 
+- [Large Language Models for Time Series: A Survey](https://arxiv.org/abs/2402.01801) `IJCAI 2024`
+
+  - 06 May 2024, Xiyuan Zhang, et al.
+
+  - [[Official Code - awesome-llm-time-series](https://github.com/xiyuanzh/awesome-llm-time-series)]
+
 - [Irregular Multivariate Time Series Forecasting: A Transformable Patching Graph Neural Networks Approach](https://openreview.net/forum?id=UZlMXUGI6e) `ICML 2024`
 
   - 02 May 2024, Weijia Zhang, et al.
+
+- [Learning to Embed Time Series Patches Independently](https://arxiv.org/abs/2312.16427) `ICLR 2024`
+
+  - 02 May 2024, Seunghan Lee, et al.
+
+  - [[Official Code - pits](https://github.com/seunghan96/pits)]
+
+- [Is Mamba Effective for Time Series Forecasting?](https://arxiv.org/abs/2403.11144) `Neurocomputing 2025`
+
+  - 27 Apr 2024, Zihan Wang, et al.
+
+  - [[Official Code - S-D-Mamba](https://github.com/wzhwzhwzh0921/S-D-Mamba)]
+
+- [SiMBA: Simplified Mamba-Based Architecture for Vision and Multivariate Time series](https://arxiv.org/abs/2403.15360)
+
+  - 24 Apr 2024, Badri N. Patro, et al.
+
+  - [[Official Code - simba](https://github.com/badripatro/simba)]
+
+- [TransFusion: Generating Long, High Fidelity Time Series using Diffusion Models with Transformers](https://arxiv.org/abs/2307.12667) `Machine Learning with Applications 2025`
+
+  - 24 Apr 2024, Md Fahim Sikder, et al.
+
+  - [[Official Code - TransFusion](https://github.com/fahim-sikder/TransFusion)]
+
+- [Time Series Continuous Modeling for Imputation and Forecasting with Implicit Neural Representations](https://arxiv.org/abs/2306.05880) `TMLR 2024`
+
+  - 22 Apr 2024, Etienne Le Naour, et al.
 
 - [Biased Temporal Convolution Graph Network for Time Series Forecasting with Missing Values](https://openreview.net/forum?id=O9nZCwdGcG) `ICLR 2024`
 
@@ -3556,11 +3794,9 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 15 Apr 2024, Krzysztof Kacprzyk, et al.
 
-- [Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series](https://arxiv.org/abs/2401.03955) `NeurIPS 2024`
+- [CGS-Mask: Making Time Series Predictions Intuitive for All](https://arxiv.org/abs/2312.09513) `AAAI 2024`
 
-  - 09 Apr 2024, Vijay Ekambaram, et al.
-
-  - [[Official Code - granite-tsfm](https://github.com/ibm-granite/granite-tsfm)]
+  - 12 Apr 2024, Feng Lu, et al.
 
 - [ATFNet: Adaptive Time-Frequency Ensembled Network for Long-term Time Series Forecasting](https://arxiv.org/abs/2404.05192)
 
@@ -3568,27 +3804,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - ATFNet](https://github.com/yhyhyhyhyhy/atfnet)]
 
-- [Is Mamba Effective for Time Series Forecasting?](https://arxiv.org/abs/2403.11144) `Neurocomputing 2025`
+- [Self-Supervised Learning for Time Series Analysis: Taxonomy, Progress, and Prospects](https://arxiv.org/abs/2306.10125) `TPAMI 2024`
 
-  - 02 Apr 2024, Zihan Wang, et al.
+  - 08 Apr 2024, Kexin Zhang, et al.
 
-  - [[Official Code - S-D-Mamba](https://github.com/wzhwzhwzh0921/S-D-Mamba)]
+  - [[Official Code - Awesome-SSL4TS](https://github.com/qingsongedu/Awesome-SSL4TS)]
+
+- [Long-term Forecasting with TiDE: Time-series Dense Encoder](https://arxiv.org/abs/2304.08424) `TMLR 2023`
+
+  - 04 Apr 2024, Abhimanyu Das, et al.
+
+  - [[Official Code - google-research - tide](https://github.com/google-research/google-research/tree/master/tide)] [[Unofficial Implementation - TiDE](https://github.com/lich99/TiDE)]
 
 - [TEMPO: Prompt-based Generative Pre-trained Transformer for Time Series Forecasting](https://arxiv.org/abs/2310.04948) `ICLR 2024`
 
   - 02 Apr 2024, Defu Cao, et al.
 
   - [[Official Code - TEMPO](https://github.com/dc-research/tempo)]
-
-- [MambaMixer: Efficient Selective State Space Models with Dual Token and Channel Selection](https://arxiv.org/abs/2403.19888)
-
-  - 29 Mar 2024, Ali Behrouz, et al.
-
-- [TFB: Towards Comprehensive and Fair Benchmarking of Time Series Forecasting Methods](https://arxiv.org/abs/2403.20150) `VLDB 2024`
-
-  - 29 Mar 2024, Xiangfei Qiu, et al.
-
-  - [[Official Code - TFB](https://github.com/decisionintelligence/TFB)]
 
 - [An Analysis of Linear Time Series Forecasting Models](https://arxiv.org/abs/2403.14587) `ICML 2024`
 
@@ -3616,17 +3848,33 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - StockMixer](https://github.com/SJTU-Quant/StockMixer)]
 
+- [A Multi-Scale Decomposition MLP-Mixer for Time Series Analysis](https://arxiv.org/abs/2310.11959) `VLDB 2024`
+
+  - 24 Mar 2024, Shuhan Zhong, et al.
+
+  - [[Official Code - MSD-Mixer](https://github.com/zshhans/msd-mixer)]
+
 - [ModernTCN: A Modern Pure Convolution Structure for General Time Series Analysis](https://openreview.net/forum?id=vpJMJerXHU) `ICLR 2024`
 
   - 22 Mar 2024, Donghao Luo, et al.
 
   - [[Official Code - ModernTCN](https://github.com/luodhhh/ModernTCN)]
 
-- [SiMBA: Simplified Mamba-Based Architecture for Vision and Multivariate Time series](https://arxiv.org/abs/2403.15360)
+- [Multi-resolution Time-Series Transformer for Long-term Forecasting](https://arxiv.org/abs/2311.04147) `AISTATS 2024`
 
-  - 22 Mar 2024, Badri N. Patro, et al.
+  - 22 Mar 2024, Yitian Zhang, et al.
 
-  - [[Official Code - simba](https://github.com/badripatro/simba)]
+  - [[Official Code - MTST](https://github.com/networkslab/MTST)]
+
+- [Modality-aware Transformer for Financial Time series Forecasting](https://arxiv.org/abs/2310.01232)
+
+  - 20 Mar 2024, Hajar Emami, et al.
+
+- [MG-TSD: Multi-Granularity Time Series Diffusion Models with Guided Learning Process](https://arxiv.org/abs/2403.05751) `ICLR 2024`
+
+  - 16 Mar 2024, Xinyao Fan, et al.
+
+  - [[Official Code - MG-TSD](https://github.com/hundredl/mg-tsd)]
 
 - [iTransformer: Inverted Transformers Are Effective for Time Series Forecasting](https://arxiv.org/abs/2310.06625) `ICLR 2024`
 
@@ -3640,23 +3888,9 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - SSL_Comparison](https://github.com/dl4mhealth/ssl_comparison)]
 
-- [TimeMachine: A Time Series is Worth 4 Mambas for Long-term Forecasting](https://arxiv.org/abs/2403.09898) `ECAI 2024`
+- [TILDE-Q: A Transformation Invariant Loss Function for Time-Series Forecasting](https://arxiv.org/abs/2210.15050)
 
-  - 14 Mar 2024, Md Atik Ahamed, et al.
-
-  - [[Official Code - TimeMachine](https://github.com/atik-ahamed/timemachine)]
-
-- [TimeDRL: Disentangled Representation Learning for Multivariate Time-Series](https://arxiv.org/abs/2312.04142) `ICDE 2024`
-
-  - 13 Mar 2024, Ching Chang, et al.
-
-  - [[Official Code - TimeDRL](https://github.com/blacksnail789521/timedrl)]
-
-- [Chronos: Learning the Language of Time Series](https://arxiv.org/abs/2403.07815) `TMLR 2024`
-
-  - 12 Mar 2024, Abdul Fatir Ansari, et al.
-
-  - [[Official Code - chronos-forecasting](https://github.com/amazon-science/chronos-forecasting)]
+  - 13 Mar 2024, Hyunwook Lee, et al.
 
 - [Multi-Patch Prediction: Adapting LLMs for Time Series Representation Learning](https://arxiv.org/abs/2402.04852) `ICML 2024`
 
@@ -3664,23 +3898,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - aLLM4TS](https://github.com/yxbian23/aLLM4TS)]
 
-- [MG-TSD: Multi-Granularity Time Series Diffusion Models with Guided Learning Process](https://arxiv.org/abs/2403.05751) `ICLR 2024`
-
-  - 09 Mar 2024, Xinyao Fan, et al.
-
-  - [[Official Code - MG-TSD](https://github.com/hundredl/mg-tsd)]
-
 - [Considering Nonstationary within Multivariate Time Series with Variational Hierarchical Transformer for Forecasting](https://arxiv.org/abs/2403.05406) `AAAI 2024`
 
   - 08 Mar 2024, Muyao Wang, et al.
 
   - [[Official Code - HTV_Trans](https://github.com/flare200020/HTV_Trans)]
-
-- [Pathformer: Multi-scale Transformers with Adaptive Pathways for Time Series Forecasting](https://arxiv.org/abs/2402.05956) `ICLR 2024`
-
-  - 07 Mar 2024, Peng Chen, et al.
-
-  - [[Official Code - pathformer](https://github.com/decisionintelligence/pathformer)]
 
 - [Periodicity Decoupling Framework for Long-term Series Forecasting](https://openreview.net/forum?id=dp27P5HBBt) `ICLR 2024`
 
@@ -3692,35 +3914,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 05 Mar 2024, Ce Chi, et al.
 
-- [CATS: Enhancing Multivariate Time Series Forecasting by Constructing Auxiliary Time Series as Exogenous Variables](https://arxiv.org/abs/2403.01673) `ICML 2024`
-
-  - 04 Mar 2024, Jiecheng Lu, et al.
-
-  - [[Official Code - CATS](https://github.com/LJC-FVNR/CATS)]
-
-- [Diffusion-TS: Interpretable Diffusion for General Time Series Generation](https://arxiv.org/abs/2403.01742) `ICLR 2024`
-
-  - 04 Mar 2024, Xinyu Yuan, et al.
-
-  - [[Official Code - Diffusion-TS](https://github.com/y-debug-sys/diffusion-ts)]
-
 - [Learning to Generate Explainable Stock Predictions using Self-Reflective Large Language Models](https://arxiv.org/abs/2402.03659) `WWW 2024`
 
   - 29 Feb 2024, Kelvin Koa, et al.
 
   - [[Official Code - SEP](https://github.com/koa-fin/sep)]
-
-- [TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables](https://arxiv.org/abs/2402.19072) `NeurIPS 2024`
-
-  - 29 Feb 2024, Yuxuan Wang, et al.
-
-  - [[Official Code - TimeXer](https://github.com/thuml/timexer)]
-
-- [TOTEM: TOkenized Time Series EMbeddings for General Time Series Analysis](https://arxiv.org/abs/2402.16412) `TMLR 2024`
-
-  - 26 Feb 2024, Sabera Talukder, et al.
-
-  - [[Official Code - TOTEM](https://github.com/saberatalukder/totem)]
 
 - [LSTPrompt: Large Language Models as Zero-Shot Time Series Forecasters by Long-Short-Term Prompting](https://arxiv.org/abs/2402.16132) `ACL 2024 Findings`
 
@@ -3731,6 +3929,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [Deep Coupling Network For Multivariate Time Series Forecasting](https://arxiv.org/abs/2402.15134) `TOIS 2024`
 
   - 23 Feb 2024, Kun Yi, et al.
+
+- [UniTime: A Language-Empowered Unified Model for Cross-Domain Time Series Forecasting](https://arxiv.org/abs/2310.09751) `WWW 2024`
+
+  - 23 Feb 2024, Xu Liu, et al.
+
+  - [[Official Code - UniTime](https://github.com/liuxu77/unitime)]
 
 - [TEST: Text Prototype Aligned Embedding to Activate LLM's Ability for Time Series](https://arxiv.org/abs/2308.08241) `ICLR 2024`
 
@@ -3754,6 +3958,18 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 15 Feb 2024, Jing Su, et al.
 
+- [Disentangling Structured Components: Towards Adaptive, Interpretable and Scalable Time Series Forecasting](https://arxiv.org/abs/2305.13036) `TKDE 2024`
+
+  - 15 Feb 2024, Jinliang Deng, et al.
+
+  - [[Official Code - SCNN](https://github.com/KDDtest/SCNN)]
+
+- [IVP-VAE: Modeling EHR Time Series with Initial Value Problem Solvers](https://arxiv.org/abs/2305.06741) `AAAI 2024`
+
+  - 12 Feb 2024, Jingge Xiao, et al.
+
+  - [[Official Code - ivpvae](https://github.com/jingge326/ivpvae)]
+
 - [Lag-Llama: Towards Foundation Models for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2310.08278)
 
   - 08 Feb 2024, Kashif Rasul, et al.
@@ -3764,31 +3980,9 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 08 Feb 2024, Linfeng Du, et al.
 
-- [MOMENT: A Family of Open Time-series Foundation Models](https://arxiv.org/abs/2402.03885) `ICML 2024`
-
-  - 06 Feb 2024, Mononito Goswami, et al.
-
-  - [[Official Code - MOMENT](https://github.com/moment-timeseries-foundation-model/moment)]
-
 - [DiffsFormer: A Diffusion Transformer on Stock Factor Augmentation](https://arxiv.org/abs/2402.06656)
 
   - 05 Feb 2024, Yuan Gao, et al.
-
-- [Position: What Can Large Language Models Tell Us about Time Series Analysis](https://arxiv.org/abs/2402.02713) `ICML 2024`
-
-  - 05 Feb 2024, Ming Jin, et al.
-
-- [AutoTimes: Autoregressive Time Series Forecasters via Large Language Models](https://arxiv.org/abs/2402.02370) `NeurIPS 2024`
-
-  - 04 Feb 2024, Yong Liu, et al.
-
-  - [[Official Code - AutoTimes](https://github.com/thuml/AutoTimes)]
-
-- [Unified Training of Universal Time Series Forecasting Transformers](https://arxiv.org/abs/2402.02592) `ICML 2024`
-
-  - 04 Feb 2024, Gerald Woo, et al.
-
-  - [[Official Code - uni2ts](https://github.com/SalesforceAIResearch/uni2ts)]
 
 - [RobustTSF: Towards Theory and Design of Robust Time Series Forecasting with Anomalies](https://arxiv.org/abs/2402.02032) `ICLR 2024`
 
@@ -3796,23 +3990,21 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - RobustTSF](https://github.com/haochenglouis/robusttsf)]
 
-- [Large Language Models for Time Series: A Survey](https://arxiv.org/abs/2402.01801) `IJCAI 2024`
+- [Time-LLM: Time Series Forecasting by Reprogramming Large Language Models](https://arxiv.org/abs/2310.01728) `ICLR 2024`
 
-  - 02 Feb 2024, Xiyuan Zhang, et al.
+  - 29 Jan 2024, Ming Jin, et al.
 
-  - [[Official Code - awesome-llm-time-series](https://github.com/xiyuanzh/awesome-llm-time-series)]
+  - [[Official Code - Time-LLM](https://github.com/kimmeen/time-llm)]
 
 - [A Survey of Deep Learning and Foundation Models for Time Series Forecasting](https://arxiv.org/abs/2401.13912)
 
   - 25 Jan 2024, John A. Miller, et al.
 
-- [LLM4TS: Aligning Pre-Trained LLMs as Data-Efficient Time-Series Forecasters](https://arxiv.org/abs/2308.08469) `TIST 2025`
+- [BasisFormer: Attention-based Time Series Forecasting with Learnable and Interpretable Basis](https://arxiv.org/abs/2310.20496) `NeurIPS 2023`
 
-  - 18 Jan 2024, Ching Chang, et al.
+  - 18 Jan 2024, Zelin Ni, et al.
 
-- [MSHyper: Multi-Scale Hypergraph Transformer for Long-Range Time Series Forecasting](https://arxiv.org/abs/2401.09261) `Information Sciences 2027`
-
-  - 17 Jan 2024, Zongjiang Shang, et al.
+  - [[Official Code - Basisformer](https://github.com/nzl5116190/basisformer)]
 
 - [RWKV-TS: Beyond Traditional Recurrent Neural Network for Time Series Tasks](https://arxiv.org/abs/2401.09093)
 
@@ -3856,11 +4048,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 16 Jan 2024, Yuxin Li, et al.
 
-- [Universal Time-Series Representation Learning: A Survey](https://arxiv.org/abs/2401.03717) `ACM Computing Surveys 2026`
+- [Fully-Connected Spatial-Temporal Graph for Multivariate Time-Series Data](https://arxiv.org/abs/2309.05305) `AAAI 2024`
 
-  - 08 Jan 2024, Patara Trirat, et al.
+  - 10 Jan 2024, Yucheng Wang, et al.
 
-  - [[Official Code - awesome-deep-time-series-representations](https://github.com/itouchz/awesome-deep-time-series-representations)]
+  - [[Official Code - FCSTGNN](https://github.com/Frank-Wang-oss/FCSTGNN)]
+
+- [TSPP: A Unified Benchmarking Tool for Time-series Forecasting](https://arxiv.org/abs/2312.17100)
+
+  - 08 Jan 2024, Jan Bączek, et al.
+
+  - [[Official Code - TimeSeriesPredictionPlatform](https://github.com/NVIDIA/DeepLearningExamples/tree/master/Tools/PyTorch/TimeSeriesPredictionPlatform)]
 
 - [UnetTSF: A Better Performance Linear Complexity Time Series Prediction Model](https://arxiv.org/abs/2401.03001)
 
@@ -3868,11 +4066,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - UnetTSF](https://github.com/lichuustc/UnetTSF)]
 
+- [FITS: Modeling Time Series with 10k Parameters](https://arxiv.org/abs/2307.03756) `ICLR 2024`
+
+  - 05 Jan 2024, Zhijian Xu, et al.
+
+  - [[Official Code - FITS](https://github.com/vewoxic/fits)]
+
 - [U-Mixer: An Unet-Mixer Architecture with Stationarity Correction for Time Series Forecasting](https://arxiv.org/abs/2401.02236) `AAAI 2024`
 
   - 04 Jan 2024, Xiang Ma, et al.
 
   - [[Official Code - U-Mixer](https://github.com/XiangMa-Shaun/U-Mixer)]
+
+- [WFTNet: Exploiting Global and Local Periodicity in Long-term Time Series Forecasting](https://arxiv.org/abs/2309.11319) `ICASSP 2024`
+
+  - 04 Jan 2024, Peiyuan Liu, et al.
+
+  - [[Official Code - WFTNet](https://github.com/Hank0626/WFTNet)]
 
 ### 2023
 
@@ -3888,25 +4098,15 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - HMNet](https://github.com/yzhhoward/hmnet)]
 
-- [TSPP: A Unified Benchmarking Tool for Time-series Forecasting](https://arxiv.org/abs/2312.17100)
-
-  - 28 Dec 2023, Jan Bączek, et al.
-
-  - [[Official Code - TimeSeriesPredictionPlatform](https://github.com/NVIDIA/DeepLearningExamples/tree/master/Tools/PyTorch/TimeSeriesPredictionPlatform)]
-
-- [Continuous-time Autoencoders for Regular and Irregular Time Series Imputation](https://arxiv.org/abs/2312.16581) `WSDM 2024`
-
-  - 27 Dec 2023, Hyowon Wi, et al.
-
-- [Learning to Embed Time Series Patches Independently](https://arxiv.org/abs/2312.16427) `ICLR 2024`
-
-  - 27 Dec 2023, Seunghan Lee, et al.
-
-  - [[Official Code - pits](https://github.com/seunghan96/pits)]
-
 - [TimesURL: Self-supervised Contrastive Learning for Universal Time Series Representation Learning](https://arxiv.org/abs/2312.15709) `AAAI 2024`
 
   - 25 Dec 2023, Jiexi Liu, et al.
+
+- [Causal Discovery from Subsampled Time Series with Proxy Variables](https://arxiv.org/abs/2305.05276) `NeurIPS 2023`
+
+  - 24 Dec 2023, Mingzhou Liu, et al.
+
+  - [[Official Code - proxy_causal_discovery](https://github.com/lmz123321/proxy_causal_discovery)]
 
 - [AutoXPCR: Automated Multi-Objective Model Selection for Time Series Forecasting](https://arxiv.org/abs/2312.13038) `KDD 2024`
 
@@ -3914,33 +4114,71 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - xpcr](https://github.com/raphischer/xpcr)]
 
-- [CGS-Mask: Making Time Series Predictions Intuitive for All](https://arxiv.org/abs/2312.09513) `AAAI 2024`
+- [Uniform Sequence Better: Time Interval Aware Data Augmentation for Sequential Recommendation](https://arxiv.org/abs/2212.08262) `AAAI 2023`
 
-  - 15 Dec 2023, Feng Lu, et al.
+  - 17 Dec 2023, Yizhou Dang, et al.
+
+  - [[Official Code](https://github.com/kinggugu/ticoserec)]
 
 - [Learning from Polar Representation: An Extreme-Adaptive Model for Long-Term Time Series Forecasting](https://arxiv.org/abs/2312.08763) `AAAI 2024`
 
-  - 14 Dec 2023, Yanhong Li, et al.
+  - 16 Dec 2023, Yanhong Li, et al.
 
   - [[Official Code - DAN](https://github.com/davidanastasiu/dan)]
 
-- [SimPSI: A Simple Strategy to Preserve Spectral Information in Time Series Data Augmentation](https://arxiv.org/abs/2312.05790) `AAAI 2024`
+- [TSMixer: Lightweight MLP-Mixer Model for Multivariate Time Series Forecasting](https://arxiv.org/abs/2306.09364) `KDD 2023`
 
-  - 10 Dec 2023, Hyun Ryu, et al.
+  - 11 Dec 2023, Vijay Ekambaram, et al.
 
-  - [[Official Code - simpsi](https://github.com/hyun-ryu/simpsi)]
+  - [[Official Code - tsfm](https://github.com/ibm/tsfm)]
 
-- [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752) `COLM 2024`
+- [PromptCast: A New Prompt-based Learning Paradigm for Time Series Forecasting](https://arxiv.org/abs/2210.08964) `TKDE 2024`
 
-  - 01 Dec 2023, Albert Gu, et al.
+  - 10 Dec 2023, Hao Xue, et al.
 
-  - [[Official Code - mamba](https://github.com/state-spaces/mamba)]
+  - [[Official Code - PISA](https://github.com/haounsw/pisa)]
+
+- [Pushing the Limits of Pre-training for Time Series Forecasting in the CloudOps Domain](https://arxiv.org/abs/2310.05063)
+
+  - 05 Dec 2023, Gerald Woo, et al.
+
+  - [[Official Code - pretrain-time-series-cloudops](https://github.com/salesforceairesearch/pretrain-time-series-cloudops)]
+
+- [TimeGNN: Temporal Dynamic Graph Learning for Time Series Forecasting](https://arxiv.org/abs/2307.14680) `Complex Networks 2023`
+
+  - 30 Nov 2023, Nancy Xu, et al.
+
+  - [[Official Code - Time-GNN](https://github.com/xun468/Time-GNN)]
+
+- [Discovering Predictable Latent Factors for Time Series Forecasting](https://arxiv.org/abs/2303.10426) `TKDE 2024`
+
+  - 29 Nov 2023, Jingyi Hou, et al.
+
+  - [[Official Code - discover_PLF](https://github.com/houjingyi-ustb/discover_plf)]
+
+- [DeepTSF: Codeless machine learning operations for time series forecasting](https://arxiv.org/abs/2308.00709) `SoftwareX 2024`
+
+  - 27 Nov 2023, Sotiris Pelekis, et al.
+
+  - [[Official Code - DeepTSF](https://github.com/I-NERGY/DeepTSF)]
 
 - [Non-stationary Transformers: Exploring the Stationarity in Time Series Forecasting](https://arxiv.org/abs/2205.14415) `NeurIPS 2022`
 
   - 24 Nov 2023, Yong Liu, et al.
 
   - [[Official Code - Nonstationary_Transformers](https://github.com/thuml/Nonstationary_Transformers)]
+
+- [Predict, Refine, Synthesize: Self-Guiding Diffusion Models for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2307.11494) `NeurIPS 2023`
+
+  - 22 Nov 2023, Marcel Kollovieh, et al.
+
+  - [[Official Code - unconditional-time-series-diffusion](https://github.com/amazon-science/unconditional-time-series-diffusion)]
+
+- [ImDiffusion: Imputed Diffusion Models for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2307.00754) `VLDB 2024`
+
+  - 14 Nov 2023, Yuhang Chen, et al.
+
+  - [[Official Code - IMDiffusion](https://github.com/17000cyh/imdiffusion)]
 
 - [FourierGNN: Rethinking Multivariate Time Series Forecasting from a Pure Graph Perspective](https://arxiv.org/abs/2311.06190) `NeurIPS 2023`
 
@@ -3954,29 +4192,25 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - FreTS](https://github.com/aikunyi/frets)]
 
-- [Multi-resolution Time-Series Transformer for Long-term Forecasting](https://arxiv.org/abs/2311.04147) `AISTATS 2024`
-
-  - 07 Nov 2023, Yitian Zhang, et al.
-
-  - [[Official Code - MTST](https://github.com/networkslab/MTST)]
-
 - [PT-Tuning: Bridging the Gap between Time Series Masked Reconstruction and Forecasting via Prompt Token Tuning](https://arxiv.org/abs/2311.03768) `DASFAA 2024`
 
   - 07 Nov 2023, Hao Liu, et al.
 
-- [BasisFormer: Attention-based Time Series Forecasting with Learnable and Interpretable Basis](https://arxiv.org/abs/2310.20496) `NeurIPS 2023`
+- [Conformal Prediction for Time Series with Modern Hopfield Networks](https://arxiv.org/abs/2303.12783) `NeurIPS 2023`
 
-  - 31 Oct 2023, Zelin Ni, et al.
+  - 02 Nov 2023, Andreas Auer, et al.
 
-  - [[Official Code - Basisformer](https://github.com/nzl5116190/basisformer)]
+  - [[Official Code - HopCPT](https://github.com/ml-jku/hopcpt)]
 
-- [Progressive Neural Network for Multi-Horizon Time Series Forecasting](https://arxiv.org/abs/2310.19322) `Information Sciences 2024`
+- [A Joint Time-frequency Domain Transformer for Multivariate Time Series Forecasting](https://arxiv.org/abs/2305.14649) `Neural Networks 2024`
 
-  - 30 Oct 2023, Yang Lin
+  - 28 Oct 2023, Yushu Chen, et al.
 
-- [Hierarchical Ensemble-Based Feature Selection for Time Series Forecasting](https://arxiv.org/abs/2310.17544)
+  - [[Official Code - JTFT](https://github.com/rationalspark/jtft)]
 
-  - 26 Oct 2023, Ayşın Tümay, et al.
+- [Encoding Time-Series Explanations through Self-Supervised Model Behavior Consistency](https://arxiv.org/abs/2306.02109) `NeurIPS 2023`
+
+  - 25 Oct 2023, Owen Queen, et al.
 
 - [Attention-Based Ensemble Pooling for Time Series Forecasting](https://arxiv.org/abs/2310.16231)
 
@@ -3984,29 +4218,45 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - denpool](https://github.com/awikner/denpool)]
 
+- [Improving day-ahead Solar Irradiance Time Series Forecasting by Leveraging Spatio-Temporal Context](https://arxiv.org/abs/2306.01112) `NeurIPS 2023`
+
+  - 23 Oct 2023, Oussama Boussif, et al.
+
+  - [[Official Code - CrossViVit](https://github.com/gitbooo/CrossViVit)]
+
+- [SimMTM: A Simple Pre-Training Framework for Masked Time-Series Modeling](https://arxiv.org/abs/2302.00861) `NeurIPS 2023`
+
+  - 23 Oct 2023, Jiaxiang Dong, et al.
+
+  - [[Official Code - SimMTM](https://github.com/thuml/simmtm)]
+
+- [Learning Informative Representation for Fairness-aware Multivariate Time-series Forecasting: A Group-based Perspective](https://arxiv.org/abs/2301.11535) `TKDE 2024`
+
+  - 23 Oct 2023, Hui He, et al.
+
 - [Blending gradient boosted trees and neural networks for point and probabilistic forecasting of hierarchical time series](https://arxiv.org/abs/2310.13029) `IJF 2022`
 
   - 19 Oct 2023, Ioannis Nasios, et al.
 
   - [[Official Code - M5_Uncertainty_3rd_place](https://github.com/IoannisNasios/M5_Uncertainty_3rd_place)]
 
-- [A Multi-Scale Decomposition MLP-Mixer for Time Series Analysis](https://arxiv.org/abs/2310.11959) `VLDB 2024`
+- [Koopa: Learning Non-stationary Time Series Dynamics with Koopman Predictors](https://arxiv.org/abs/2305.18803) `NeurIPS 2023`
 
-  - 18 Oct 2023, Shuhan Zhong, et al.
+  - 18 Oct 2023, Yong Liu, et al.
 
-  - [[Official Code - MSD-Mixer](https://github.com/zshhans/msd-mixer)]
+  - [[Official Code - Koopa](https://github.com/thuml/Koopa)]
 
-- [Large Models for Time Series and Spatio-Temporal Data: A Survey and Outlook](https://arxiv.org/abs/2310.10196) `ACM Computing Surveys 2026`
+- [One Fits All:Power General Time Series Analysis by Pretrained LM](https://arxiv.org/abs/2302.11939) `NeurIPS 2023`
 
-  - 16 Oct 2023, Ming Jin, et al.
+  - 15 Oct 2023, Tian Zhou, et al.
 
-  - [[Official Code - awesome-timeseries-spatiotemporal-lm-llm](https://github.com/qingsongedu/awesome-timeseries-spatiotemporal-lm-llm)]
+  - [[Official Code - NeurIPS2023-One-Fits-All](https://github.com/DAMO-DI-ML/NeurIPS2023-One-Fits-All)]
 
-- [UniTime: A Language-Empowered Unified Model for Cross-Domain Time Series Forecasting](https://arxiv.org/abs/2310.09751) `WWW 2024`
+- [Precursor-of-Anomaly Detection for Irregular Time Series](https://arxiv.org/abs/2306.15489) `KDD 2023`
 
-  - 15 Oct 2023, Xu Liu, et al.
+  - 13 Oct 2023, SheoYon Jhin, et al.
 
-  - [[Official Code - UniTime](https://github.com/liuxu77/unitime)]
+  - [[Official Code - PAD](https://github.com/sheoyon-jhin/PAD)]
 
 - [Counterfactual Explanations for Time Series Forecasting](https://arxiv.org/abs/2310.08137) `ICDM 2023`
 
@@ -4014,37 +4264,25 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - counterfactual-explanations-for-forecasting](https://github.com/zhendong3wang/counterfactual-explanations-for-forecasting)]
 
-- [Large Language Models Are Zero-Shot Time Series Forecasters](https://arxiv.org/abs/2310.07820) `NeurIPS 2023`
+- [DCdetector: Dual Attention Contrastive Representation Learning for Time Series Anomaly Detection](https://arxiv.org/abs/2306.10347) `KDD 2023`
 
-  - 11 Oct 2023, Nate Gruver, et al.
+  - 11 Oct 2023, Yiyuan Yang, et al.
 
-  - [[Official Code - llmtime](https://github.com/ngruver/llmtime)]
+  - [[Official Code - KDD2023-DCdetector](https://github.com/DAMO-DI-ML/KDD2023-DCdetector)]
 
-- [Pushing the Limits of Pre-training for Time Series Forecasting in the CloudOps Domain](https://arxiv.org/abs/2310.05063)
+- [DYffusion: A Dynamics-informed Diffusion Model for Spatiotemporal Forecasting](https://arxiv.org/abs/2306.01984) `NeurIPS 2023`
 
-  - 08 Oct 2023, Gerald Woo, et al.
+  - 11 Oct 2023, Salva Rühling Cachay, et al.
 
-  - [[Official Code - pretrain-time-series-cloudops](https://github.com/salesforceairesearch/pretrain-time-series-cloudops)]
+  - [[Official Code - DYffusion](https://github.com/Rose-STL-Lab/dyffusion)]
 
-- [Generative Modeling of Regular and Irregular Time Series Data via Koopman VAEs](https://arxiv.org/abs/2310.02619) `ICLR 2024`
+- [PETformer: Long-term Time Series Forecasting via Placeholder-enhanced Transformer](https://arxiv.org/abs/2308.04791) `TETCI 2025`
 
-  - 04 Oct 2023, Ilan Naiman, et al.
+  - 07 Oct 2023, Shengsheng Lin, et al.
 
-- [Time-LLM: Time Series Forecasting by Reprogramming Large Language Models](https://arxiv.org/abs/2310.01728) `ICLR 2024`
+- [Deep learning models for price forecasting of financial time series: A review of recent advancements: 2020-2022](https://arxiv.org/abs/2305.04811) `WIREs DMKD 2023`
 
-  - 03 Oct 2023, Ming Jin, et al.
-
-  - [[Official Code - Time-LLM](https://github.com/kimmeen/time-llm)]
-
-- [Modality-aware Transformer for Financial Time series Forecasting](https://arxiv.org/abs/2310.01232)
-
-  - 02 Oct 2023, Hajar Emami, et al.
-
-- [PatchMixer: A Patch-Mixing Architecture for Long-Term Time Series Forecasting](https://arxiv.org/abs/2310.00655) `IJCAI 2024 Workshop`
-
-  - 01 Oct 2023, Zeying Gong, et al.
-
-  - [[Official Code - PatchMixer](https://github.com/Zeying-Gong/PatchMixer)]
+  - 28 Sep 2023, Cheng Zhang, et al.
 
 - [Adaptive Normalization for Non-stationary Time Series Forecasting: A Temporal Slice Perspective](https://openreview.net/forum?id=5BqDSw8r5j) `NeurIPS 2023`
 
@@ -4056,17 +4294,29 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - OneNet](https://github.com/yfzhang114/onenet)]
 
-- [WFTNet: Exploiting Global and Local Periodicity in Long-term Time Series Forecasting](https://arxiv.org/abs/2309.11319) `ICASSP 2024`
+- [Temporal Saliency Detection Towards Explainable Transformer-based Timeseries Forecasting](https://arxiv.org/abs/2212.07771) `ECAI 2023 Workshop`
 
-  - 20 Sep 2023, Peiyuan Liu, et al.
+  - 15 Sep 2023, Nghia Duong-Trung, et al.
 
-  - [[Official Code - WFTNet](https://github.com/Hank0626/WFTNet)]
+  - [[Official Code](https://github.com/duongtrung/time-series-temporal-saliency-patterns)]
 
-- [Fully-Connected Spatial-Temporal Graph for Multivariate Time-Series Data](https://arxiv.org/abs/2309.05305) `AAAI 2024`
+- [TSMixer: An All-MLP Architecture for Time Series Forecasting](https://arxiv.org/abs/2303.06053) `TMLR 2023`
 
-  - 11 Sep 2023, Yucheng Wang, et al.
+  - 11 Sep 2023, Si-An Chen, et al.
 
-  - [[Official Code - FCSTGNN](https://github.com/Frank-Wang-oss/FCSTGNN)]
+  - [[Official Code - tsmixer](https://github.com/google-research/google-research/tree/master/tsmixer)]
+
+- [Transferable Time-Series Forecasting under Causal Conditional Shift](https://arxiv.org/abs/2111.03422) `TPAMI 2024`
+
+  - 06 Sep 2023, Zijian Li, et al.
+
+  - [[Official Code - GCA](https://github.com/dmirlab-group/gca)]
+
+- [Enhancing Representation Learning for Periodic Time Series with Floss: A Frequency Domain Regularization Approach](https://arxiv.org/abs/2308.01011)
+
+  - 02 Sep 2023, Chunwei Yang, et al.
+
+  - [[Official Code - Floss](https://github.com/agustdd/floss)]
 
 - [PAITS: Pretraining and Augmentation for Irregularly-Sampled Time Series](https://arxiv.org/abs/2308.13703)
 
@@ -4080,10 +4330,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - TFDNet](https://github.com/YuxiaoLuo0013/TFDNet)]
 
-- [Easy attention: A simple attention mechanism for temporal predictions with transformers](https://arxiv.org/abs/2308.12874)
-
-  - 24 Aug 2023, Marcial Sanchis-Agudo, et al.
-
 - [Multi-scale Transformer Pyramid Networks for Multivariate Time Series Forecasting](https://arxiv.org/abs/2308.11946) `IEEE Access 2024`
 
   - 23 Aug 2023, Yifan Zhang, et al.
@@ -4094,9 +4340,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - SegRNN](https://github.com/lss-1138/SegRNN)]
 
-- [PETformer: Long-term Time Series Forecasting via Placeholder-enhanced Transformer](https://arxiv.org/abs/2308.04791) `TETCI 2025`
+- [CUTS+: High-dimensional Causal Discovery from Irregular Time-series](https://arxiv.org/abs/2305.05890) `AAAI 2024`
 
-  - 09 Aug 2023, Shengsheng Lin, et al.
+  - 16 Aug 2023, Yuxiao Cheng, et al.
+
+  - [[Official Code - UNN](https://github.com/jarrycyx/unn)]
+
+- [GCformer: An Efficient Framework for Accurate and Scalable Long-Term Multivariate Time Series Forecasting](https://arxiv.org/abs/2306.08325) `CIKM 2023`
+
+  - 15 Aug 2023, YanJun Zhao, et al.
+
+  - [[Official Code - GCformer](https://github.com/Yanjun-Zhao/GCformer)]
+
+- [Forecasting Irregularly Sampled Time Series using Graphs](https://arxiv.org/abs/2305.12932) `AAAI 2024`
+
+  - 10 Aug 2023, Vijaya Krishna Yalavarthi, et al.
+
+  - [[Official Code - GraFITi](https://github.com/yalavarthivk/GraFITi)]
 
 - [DSformer: A Double Sampling Transformer for Multivariate Time Series Long-term Prediction](https://arxiv.org/abs/2308.03274) `CIKM 2023`
 
@@ -4112,51 +4372,43 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - ULTS](https://github.com/mqwfrog/ULTS)]
 
+- [Mlinear: Rethink the Linear Model for Time-series Forecasting](https://arxiv.org/abs/2305.04800)
+
+  - 03 Aug 2023, Wei Li, et al.
+
 - [Automatic Feature Engineering for Time Series Classification: Evaluation and Discussion](https://arxiv.org/abs/2308.01071) `IJCNN 2023`
 
   - 02 Aug 2023, Aurélien Renault, et al.
 
   - [[Official Code - Automatic-Feature-Engineering-for-TSC](https://github.com/aurelien-renault/Automatic-Feature-Engineering-for-TSC)]
 
-- [Enhancing Representation Learning for Periodic Time Series with Floss: A Frequency Domain Regularization Approach](https://arxiv.org/abs/2308.01011)
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762) `NeurIPS 2017`
 
-  - 02 Aug 2023, Chunwei Yang, et al.
+  - 02 Aug 2023, Ashish Vaswani, et al.
 
-  - [[Official Code - Floss](https://github.com/agustdd/floss)]
+  - [[Code](https://github.com/huggingface/transformers)]
 
 - [SimpleTS: An Efficient and Universal Model Selection Framework for Time Series Forecasting](https://dl.acm.org/doi/10.14778/3611540.3611561) `VLDB 2023`
 
   - 01 Aug 2023, Yuanyuan Yao, et al.
 
-- [DeepTSF: Codeless machine learning operations for time series forecasting](https://arxiv.org/abs/2308.00709) `SoftwareX 2024`
-
-  - 28 Jul 2023, Sotiris Pelekis, et al.
-
-  - [[Official Code - DeepTSF](https://github.com/I-NERGY/DeepTSF)]
-
-- [TimeGNN: Temporal Dynamic Graph Learning for Time Series Forecasting](https://arxiv.org/abs/2307.14680) `Complex Networks 2023`
-
-  - 27 Jul 2023, Nancy Xu, et al.
-
-  - [[Official Code - Time-GNN](https://github.com/xun468/Time-GNN)]
-
-- [TransFusion: Generating Long, High Fidelity Time Series using Diffusion Models with Transformers](https://arxiv.org/abs/2307.12667) `Machine Learning with Applications 2025`
-
-  - 24 Jul 2023, Md Fahim Sikder, et al.
-
-  - [[Official Code - TransFusion](https://github.com/fahim-sikder/TransFusion)]
-
-- [Predict, Refine, Synthesize: Self-Guiding Diffusion Models for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2307.11494) `NeurIPS 2023`
-
-  - 21 Jul 2023, Marcel Kollovieh, et al.
-
-  - [[Official Code - unconditional-time-series-diffusion](https://github.com/amazon-science/unconditional-time-series-diffusion)]
-
 - [TimeTuner: Diagnosing Time Representations for Time-Series Forecasting with Counterfactual Explanations](https://arxiv.org/abs/2307.09916) `IEEE VIS 2023`
 
-  - 19 Jul 2023, Jianing Hao, et al.
+  - 27 Jul 2023, Jianing Hao, et al.
 
   - [[Official Code - TimeTuner](https://github.com/catherinehao/timetuner)]
+
+- [Contrastive Domain Adaptation for Time-Series via Temporal Mixup](https://arxiv.org/abs/2212.01555) `IEEE TAI 2024`
+
+  - 27 Jul 2023, Emadeldeen Eldele, et al.
+
+  - [[Official Code - CoTMix](https://github.com/emadeldeen24/cotmix)]
+
+- [CALDA: Improving Multi-Source Time Series Domain Adaptation with Contrastive Adversarial Learning](https://arxiv.org/abs/2109.14778) `TPAMI 2023`
+
+  - 21 Jul 2023, Garrett Wilson, et al.
+
+  - [[Official Code](https://github.com/floft/calda)]
 
 - [Look Ahead: Improving the Accuracy of Time-Series Forecasting by Previewing Future Time Features](https://dl.acm.org/doi/abs/10.1145/3539618.3592013) `SIGIR 2023`
 
@@ -4176,43 +4428,15 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - AutoGP.jl](https://github.com/probsys/AutoGP.jl)]
 
-- [A Survey on Graph Neural Networks for Time Series: Forecasting, Classification, Imputation, and Anomaly Detection](https://arxiv.org/abs/2307.03759) `TPAMI 2024`
-
-  - 07 Jul 2023, Ming Jin, et al.
-
-  - [[Official Code - Awesome-GNN4TS](https://github.com/kimmeen/awesome-gnn4ts)]
-
 - [GEANN: Scalable Graph Augmentations for Multi-Horizon Time Series Forecasting](https://arxiv.org/abs/2307.03595)
 
   - 07 Jul 2023, Sitan Yang, et al.
-
-- [FITS: Modeling Time Series with 10k Parameters](https://arxiv.org/abs/2307.03756) `ICLR 2024`
-
-  - 06 Jul 2023, Zhijian Xu, et al.
-
-  - [[Official Code - FITS](https://github.com/vewoxic/fits)]
 
 - [SAITS: Self-Attention-based Imputation for Time Series](https://arxiv.org/abs/2202.08516) `Expert Systems with Applications 2023`
 
   - 05 Jul 2023, Wenjie Du, et al.
 
   - [[Official Code - SAITS](https://github.com/WenjieDu/SAITS)]
-
-- [SageFormer: Series-Aware Framework for Long-term Multivariate Time Series Forecasting](https://arxiv.org/abs/2307.01616) `IEEE IoT Journal 2024`
-
-  - 04 Jul 2023, Zhenwei Zhang, et al.
-
-- [ImDiffusion: Imputed Diffusion Models for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2307.00754) `VLDB 2024`
-
-  - 03 Jul 2023, Yuhang Chen, et al.
-
-  - [[Official Code - IMDiffusion](https://github.com/17000cyh/imdiffusion)]
-
-- [Precursor-of-Anomaly Detection for Irregular Time Series](https://arxiv.org/abs/2306.15489) `KDD 2023`
-
-  - 27 Jun 2023, SheoYon Jhin, et al.
-
-  - [[Official Code - PAD](https://github.com/sheoyon-jhin/PAD)]
 
 - [Anomaly Detection with Score Distribution Discrimination](https://arxiv.org/abs/2306.14403) `KDD 2023`
 
@@ -4224,15 +4448,29 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 26 Jun 2023, Haizhou Cao, et al.
 
+- [Self-Interpretable Time Series Prediction with Counterfactual Explanations](https://arxiv.org/abs/2306.06024) `ICML 2023`
+
+  - 22 Jun 2023, Jingquan Yan, et al.
+
+- [Correlated Time Series Self-Supervised Representation Learning via Spatiotemporal Bootstrapping](https://arxiv.org/abs/2306.06994) `CASE 2023`
+
+  - 20 Jun 2023, Luxuan Wang, et al.
+
 - [Temporal Data Meets LLM -- Explainable Financial Time Series Forecasting](https://arxiv.org/abs/2306.11025) `EMNLP 2023 Industry Track`
 
   - 19 Jun 2023, Xinli Yu, et al.
 
-- [DCdetector: Dual Attention Contrastive Representation Learning for Time Series Anomaly Detection](https://arxiv.org/abs/2306.10347) `KDD 2023`
+- [Domain Adaptation for Time Series Under Feature and Label Shifts](https://arxiv.org/abs/2302.03133) `ICML 2023`
 
-  - 17 Jun 2023, Yiyuan Yang, et al.
+  - 19 Jun 2023, Huan He, et al.
 
-  - [[Official Code - KDD2023-DCdetector](https://github.com/DAMO-DI-ML/KDD2023-DCdetector)]
+  - [[Official Code - Raincoat](https://github.com/mims-harvard/raincoat)]
+
+- [Neural Continuous-Discrete State Space Models for Irregularly-Sampled Time Series](https://arxiv.org/abs/2301.11308) `ICML 2023`
+
+  - 18 Jun 2023, Abdul Fatir Ansari, et al.
+
+  - [[Official Code - NCDSSM](https://github.com/clear-nus/NCDSSM)]
 
 - [MultiWave: Multiresolution Deep Architectures through Wavelet Decomposition for Multivariate Time Series Prediction](https://arxiv.org/abs/2306.10164) `CHIL 2023`
 
@@ -4240,65 +4478,19 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - MultiWave](https://github.com/information-fusion-lab-umass/multiwave)]
 
-- [Self-Supervised Learning for Time Series Analysis: Taxonomy, Progress, and Prospects](https://arxiv.org/abs/2306.10125) `TPAMI 2024`
-
-  - 16 Jun 2023, Kexin Zhang, et al.
-
-  - [[Official Code - Awesome-SSL4TS](https://github.com/qingsongedu/Awesome-SSL4TS)]
-
-- [GCformer: An Efficient Framework for Accurate and Scalable Long-Term Multivariate Time Series Forecasting](https://arxiv.org/abs/2306.08325) `CIKM 2023`
-
-  - 14 Jun 2023, YanJun Zhao, et al.
-
-  - [[Official Code - GCformer](https://github.com/Yanjun-Zhao/GCformer)]
-
-- [TSMixer: Lightweight MLP-Mixer Model for Multivariate Time Series Forecasting](https://arxiv.org/abs/2306.09364) `KDD 2023`
-
-  - 14 Jun 2023, Vijay Ekambaram, et al.
-
-  - [[Official Code - tsfm](https://github.com/ibm/tsfm)]
-
-- [Correlated Time Series Self-Supervised Representation Learning via Spatiotemporal Bootstrapping](https://arxiv.org/abs/2306.06994) `CASE 2023`
-
-  - 12 Jun 2023, Luxuan Wang, et al.
-
 - [Feature Programming for Multivariate Time Series Prediction](https://arxiv.org/abs/2306.06252) `ICML 2023`
 
   - 09 Jun 2023, Alex Reneau, et al.
 
   - [[Official Code - FeatureProgramming](https://github.com/SirAlex900/FeatureProgramming)]
 
-- [Self-Interpretable Time Series Prediction with Counterfactual Explanations](https://arxiv.org/abs/2306.06024) `ICML 2023`
-
-  - 09 Jun 2023, Jingquan Yan, et al.
-
-- [Time Series Continuous Modeling for Imputation and Forecasting with Implicit Neural Representations](https://arxiv.org/abs/2306.05880) `TMLR 2024`
-
-  - 09 Jun 2023, Etienne Le Naour, et al.
-
 - [Non-autoregressive Conditional Diffusion Models for Time Series Prediction](https://arxiv.org/abs/2306.05043) `ICML 2023`
 
   - 08 Jun 2023, Lifeng Shen, et al.
 
-- [Encoding Time-Series Explanations through Self-Supervised Model Behavior Consistency](https://arxiv.org/abs/2306.02109) `NeurIPS 2023`
-
-  - 03 Jun 2023, Owen Queen, et al.
-
-- [DYffusion: A Dynamics-informed Diffusion Model for Spatiotemporal Forecasting](https://arxiv.org/abs/2306.01984) `NeurIPS 2023`
-
-  - 03 Jun 2023, Salva Rühling Cachay, et al.
-
-  - [[Official Code - DYffusion](https://github.com/Rose-STL-Lab/dyffusion)]
-
 - [An End-to-End Time Series Model for Simultaneous Imputation and Forecast](https://arxiv.org/abs/2306.00778)
 
   - 01 Jun 2023, Trang H. Tran, et al.
-
-- [Improving day-ahead Solar Irradiance Time Series Forecasting by Leveraging Spatio-Temporal Context](https://arxiv.org/abs/2306.01112) `NeurIPS 2023`
-
-  - 01 Jun 2023, Oussama Boussif, et al.
-
-  - [[Official Code - CrossViVit](https://github.com/gitbooo/CrossViVit)]
 
 - [Client: Cross-variable Linear Integrated Enhanced Transformer for Multivariate Long-Term Time Series Forecasting](https://arxiv.org/abs/2305.18838) `AI Open 2025`
 
@@ -4306,67 +4498,49 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - Client](https://github.com/daxin007/client)]
 
-- [Koopa: Learning Non-stationary Time Series Dynamics with Koopman Predictors](https://arxiv.org/abs/2305.18803) `NeurIPS 2023`
-
-  - 30 May 2023, Yong Liu, et al.
-
-  - [[Official Code - Koopa](https://github.com/thuml/Koopa)]
-
 - [Learning Perturbations to Explain Time Series Predictions](https://arxiv.org/abs/2305.18840) `ICML 2023`
 
   - 30 May 2023, Joseph Enguehard.
 
   - [[Official Code - time_interpret](https://github.com/josephenguehard/time_interpret)]
 
+- [Sequential Predictive Conformal Inference for Time Series](https://arxiv.org/abs/2212.03463) `ICML 2023`
+
+  - 30 May 2023, Chen Xu, et al.
+
+  - [[Official Code - SPCI-code](https://github.com/hamrel-cxu/SPCI-code)]
+
+- [WaveBound: Dynamic Error Bounds for Stable Time Series Forecasting](https://arxiv.org/abs/2210.14303) `NeurIPS 2022`
+
+  - 28 May 2023, Youngin Cho, et al.
+
+  - [[Official Code](https://github.com/choyi0521/WaveBound)]
+
 - [TLNets: Transformation Learning Networks for long-range time-series prediction](https://arxiv.org/abs/2305.15770)
 
   - 25 May 2023, Wei Wang, et al.
 
-- [A Joint Time-frequency Domain Transformer for Multivariate Time Series Forecasting](https://arxiv.org/abs/2305.14649) `Neural Networks 2024`
+- [SOM-CPC: Unsupervised Contrastive Learning with Self-Organizing Maps for Structured Representations of High-Rate Time Series](https://arxiv.org/abs/2205.15875) `ICML 2023`
 
-  - 24 May 2023, Yushu Chen, et al.
+  - 25 May 2023, Iris A.M. Huijben, et al.
 
-  - [[Official Code - JTFT](https://github.com/rationalspark/jtft)]
+  - [[Official Code - SOM-CPC](https://github.com/iamhuijben/som-cpc)]
 
-- [Forecasting Irregularly Sampled Time Series using Graphs](https://arxiv.org/abs/2305.12932) `AAAI 2024`
+- [Learning Deep Time-index Models for Time Series Forecasting](https://arxiv.org/abs/2207.06046) `ICML 2023`
 
-  - 22 May 2023, Vijaya Krishna Yalavarthi, et al.
+  - 20 May 2023, Gerald Woo, et al.
 
-  - [[Official Code - GraFITi](https://github.com/yalavarthivk/GraFITi)]
+  - [[Official Code - DeepTime](https://github.com/salesforce/deeptime)]
 
-- [Disentangling Structured Components: Towards Adaptive, Interpretable and Scalable Time Series Forecasting](https://arxiv.org/abs/2305.13036) `TKDE 2024`
+- [Modeling Temporal Data as Continuous Functions with Stochastic Process Diffusion](https://arxiv.org/abs/2211.02590) `ICML 2023`
 
-  - 22 May 2023, Jinliang Deng, et al.
+  - 19 May 2023, Marin Biloš, et al.
 
-  - [[Official Code - SCNN](https://github.com/KDDtest/SCNN)]
+- [Transformers in Time Series: A Survey](https://arxiv.org/abs/2202.07125) `IJCAI 2023`
 
-- [Revisiting Long-term Time Series Forecasting: An Investigation on Linear Mapping](https://arxiv.org/abs/2305.10721) `Academia AI and Applications 2026`
+  - 11 May 2023, Qingsong Wen, et al.
 
-  - 18 May 2023, Zhe Li, et al.
-
-  - [[Official Code - RTSF](https://github.com/plumprc/rtsf)]
-
-- [Towards Expressive Spectral-Temporal Graph Neural Networks for Time Series Forecasting](https://arxiv.org/abs/2305.06587) `TPAMI 2025`
-
-  - 11 May 2023, Ming Jin, et al.
-
-- [IVP-VAE: Modeling EHR Time Series with Initial Value Problem Solvers](https://arxiv.org/abs/2305.06741) `AAAI 2024`
-
-  - 11 May 2023, Jingge Xiao, et al.
-
-  - [[Official Code - ivpvae](https://github.com/jingge326/ivpvae)]
-
-- [CUTS+: High-dimensional Causal Discovery from Irregular Time-series](https://arxiv.org/abs/2305.05890) `AAAI 2024`
-
-  - 10 May 2023, Yuxiao Cheng, et al.
-
-  - [[Official Code - UNN](https://github.com/jarrycyx/unn)]
-
-- [Causal Discovery from Subsampled Time Series with Proxy Variables](https://arxiv.org/abs/2305.05276) `NeurIPS 2023`
-
-  - 09 May 2023, Mingzhou Liu, et al.
-
-  - [[Official Code - proxy_causal_discovery](https://github.com/lmz123321/proxy_causal_discovery)]
+  - [[Official Code](https://github.com/qingsongedu/time-series-transformers-review)]
 
 - [Temporal and Heterogeneous Graph Neural Network for Financial Time Series Prediction](https://arxiv.org/abs/2305.08740) `CIKM 2022`
 
@@ -4374,9 +4548,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - THGNN](https://github.com/TongjiFinLab/THGNN)]
 
-- [Mlinear: Rethink the Linear Model for Time-series Forecasting](https://arxiv.org/abs/2305.04800)
+- [Diffusion-based Time Series Imputation and Forecasting with Structured State Space Models](https://arxiv.org/abs/2208.09399) `TMLR 2023`
 
-  - 08 May 2023, Wei Li, et al.
+  - 06 May 2023, Juan Miguel Lopez Alcaraz, et al.
+
+  - [[Official Code - SSSD](https://github.com/AI4HealthUOL/SSSD)]
+
+- [ADATIME: A Benchmarking Suite for Domain Adaptation on Time Series Data](https://arxiv.org/abs/2203.08321) `TKDD 2023`
+
+  - 05 May 2023, Mohamed Ragab, et al.
+
+  - [[Official Code](https://github.com/emadeldeen24/AdaTime)]
 
 - [Diffusion Models for Time Series Applications: A Survey](https://arxiv.org/abs/2305.00624)
 
@@ -4400,15 +4582,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - SMD-SSL](https://github.com/aniruddhraghu/smd-ssl)]
 
-- [Deep learning models for price forecasting of financial time series: A review of recent advancements: 2020-2022](https://arxiv.org/abs/2305.04811) `WIREs DMKD 2023`
+- [Robust Multivariate Time-Series Forecasting: Adversarial Attacks and Defense Mechanisms](https://arxiv.org/abs/2207.09572) `ICLR 2023`
 
-  - 21 Apr 2023, Cheng Zhang, et al.
+  - 14 Apr 2023, Linbo Liu, et al.
 
-- [Long-term Forecasting with TiDE: Time-series Dense Encoder](https://arxiv.org/abs/2304.08424) `TMLR 2023`
+  - [[Official Code - gluonts](https://github.com/awslabs/gluonts)]
 
-  - 17 Apr 2023, Abhimanyu Das, et al.
+- [TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis](https://arxiv.org/abs/2210.02186) `ICLR 2023`
 
-  - [[Official Code - google-research - tide](https://github.com/google-research/google-research/tree/master/tide)] [[Unofficial Implementation - TiDE](https://github.com/lich99/TiDE)]
+  - 12 Apr 2023, Haixu Wu, et al.
+
+  - [[Official Code](https://github.com/thuml/timesnet)]
 
 - [Financial Time Series Forecasting using CNN and Transformer](https://arxiv.org/abs/2304.04912) `AAAI 2023 Bridge`
 
@@ -4419,6 +4603,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
   - 11 Apr 2023, Lu Han, et al.
 
   - [[Official Code](https://github.com/hanlu-nju/channel_independent_mtsf)]
+
+- [Multi-Scale Adaptive Graph Neural Network for Multivariate Time Series Forecasting](https://arxiv.org/abs/2201.04828) `TKDE 2023`
+
+  - 09 Apr 2023, Ling Chen, et al.
+
+  - [[Official Code - MAGNN](https://github.com/shangzongjiang/magnn)]
 
 - [Handling Concept Drift in Global Time Series Forecasting](https://arxiv.org/abs/2304.01512)
 
@@ -4432,27 +4622,15 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - OneShotSTL](https://github.com/xiao-he/oneshotstl)]
 
-- [Simple Contrastive Representation Learning for Time Series Forecasting](https://arxiv.org/abs/2303.18205) `ICASSP 2024`
+- [MHCCL: Masked Hierarchical Cluster-Wise Contrastive Learning for Multivariate Time Series](https://arxiv.org/abs/2212.01141) `AAAI 2023`
 
-  - 31 Mar 2023, Xiaochen Zheng, et al.
+  - 30 Mar 2023, Qianwen Meng, et al.
 
-  - [[Official Code - SimTS_Representation_Learning](https://github.com/xingyu617/SimTS_Representation_Learning)]
+  - [[Official Code](https://github.com/mqwfrog/mhccl)]
 
 - [Towards Diverse and Coherent Augmentation for Time-Series Forecasting](https://arxiv.org/abs/2303.14254) `ICASSP 2023`
 
   - 24 Mar 2023, Xiyuan Zhang, et al.
-
-- [UniTS: A Universal Time Series Analysis Framework Powered by Self-Supervised Representation Learning](https://arxiv.org/abs/2303.13804) `SIGMOD 2024 Companion`
-
-  - 24 Mar 2023, Zhiyu Liang, et al.
-
-  - [[Official Code](https://github.com/LceOmlet/UniTS)]
-
-- [Conformal Prediction for Time Series with Modern Hopfield Networks](https://arxiv.org/abs/2303.12783) `NeurIPS 2023`
-
-  - 22 Mar 2023, Andreas Auer, et al.
-
-  - [[Official Code - HopCPT](https://github.com/ml-jku/hopcpt)]
 
 - [Style Miner: Find Significant and Stable Explanatory Factors in Time Series with Constrained Reinforcement Learning](https://arxiv.org/abs/2303.11716) `ICONIP 2024`
 
@@ -4464,17 +4642,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/Pieter-Cawood/FFORMA-ESRNN)]
 
-- [Discovering Predictable Latent Factors for Time Series Forecasting](https://arxiv.org/abs/2303.10426) `TKDE 2024`
+- [Long-Range Transformers for Dynamic Spatiotemporal Forecasting](https://arxiv.org/abs/2109.12218)
 
-  - 18 Mar 2023, Jingyi Hou, et al.
+  - 18 Mar 2023, Jake Grigsby, et al
 
-  - [[Official Code - discover_PLF](https://github.com/houjingyi-ustb/discover_plf)]
+  - [[Official Code - spacetimeformer](https://github.com/qdata/spacetimeformer)]
 
-- [TSMixer: An All-MLP Architecture for Time Series Forecasting](https://arxiv.org/abs/2303.06053) `TMLR 2023`
+- [Dish-TS: A General Paradigm for Alleviating Distribution Shift in Time Series Forecasting](https://arxiv.org/abs/2302.14829) `AAAI 2023`
 
-  - 10 Mar 2023, Si-An Chen, et al.
+  - 14 Mar 2023, Wei Fan, et al.
 
-  - [[Official Code - tsmixer](https://github.com/google-research/google-research/tree/master/tsmixer)]
+  - [[Official Code](https://github.com/weifantt/dish-ts)]
 
 - [PHILNet: A novel efficient approach for time series forecasting using deep learning](https://www.sciencedirect.com/science/article/pii/S0020025523003183) `Information Sciences 2023`
 
@@ -4492,27 +4670,37 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - WinIT](https://github.com/layer6ai-labs/WinIT)]
 
+- [A Time Series is Worth 64 Words: Long-term Forecasting with Transformers](https://arxiv.org/abs/2211.14730) `ICLR 2023`
+
+  - 05 Mar 2023, Yuqi Nie, et al.
+
+  - [[Official Code](https://github.com/yuqinie98/PatchTST)]
+
 - [Your time series is worth a binary image: machine vision assisted deep framework for time series forecasting](https://arxiv.org/abs/2302.14390)
 
   - 28 Feb 2023, Luoxiao Yang, et al.
 
+- [Koopman Neural Forecaster for Time Series with Temporal Distribution Shifts](https://arxiv.org/abs/2210.03675) `ICLR 2023`
+
+  - 28 Feb 2023, Rui Wang, et al.
+
+  - [[Official Code](https://github.com/google-research/google-research/tree/master/KNF)]
+
+- [Out-of-Distribution Representation Learning for Time Series Classification](https://arxiv.org/abs/2209.07027) `ICLR 2023`
+
+  - 28 Feb 2023, Wang Lu, et al.
+
+  - [[Official Code](https://github.com/microsoft/robustlearn/tree/main/diversify)]
+
 - [LightCTS: A Lightweight Framework for Correlated Time Series Forecasting](https://arxiv.org/abs/2302.11974) `SIGMOD 2023`
 
-  - 23 Feb 2023, Zhichen Lai, et al.
+  - 27 Feb 2023, Zhichen Lai, et al.
 
   - [[Official Code - lightcts](https://github.com/ai4cts/lightcts)]
 
-- [One Fits All:Power General Time Series Analysis by Pretrained LM](https://arxiv.org/abs/2302.11939) `NeurIPS 2023`
+- [SLOTH: Structured Learning and Task-based Optimization for Time Series Forecasting on Hierarchies](https://arxiv.org/abs/2302.05650) `AAAI 2023`
 
-  - 23 Feb 2023, Tian Zhou, et al.
-
-  - [[Official Code - NeurIPS2023-One-Fits-All](https://github.com/DAMO-DI-ML/NeurIPS2023-One-Fits-All)]
-
-- [Dish-TS: A General Paradigm for Alleviating Distribution Shift in Time Series Forecasting](https://arxiv.org/abs/2302.14829) `AAAI 2023`
-
-  - 22 Feb 2023, Wei Fan, et al.
-
-  - [[Official Code](https://github.com/weifantt/dish-ts)]
+  - 27 Feb 2023, Fan Zhou, et al.
 
 - [FormerTime: Hierarchical Multi-Scale Representations for Multivariate Time Series Classification](https://arxiv.org/abs/2302.09818) `WWW 2023`
 
@@ -4524,15 +4712,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 18 Feb 2023, Muxi Chen, et al.
 
+- [Spatiotemporal information conversion machine for time-series prediction](https://arxiv.org/abs/2107.01353) `Fundamental Research 2024`
+
+  - 17 Feb 2023, Hao Peng, et al.
+
+  - [[Official Code - STICM](https://github.com/mahp-scut/sticm)]
+
+- [Conformal prediction for time series](https://arxiv.org/abs/2010.09107) `TPAMI 2023`
+
+  - 16 Feb 2023, Chen Xu, et al.
+
+  - [[Official Code - EnbPI](https://github.com/hamrel-cxu/EnbPI)]
+
 - [Improved Online Conformal Prediction via Strongly Adaptive Online Learning](https://arxiv.org/abs/2302.07869) `ICML 2023`
 
   - 15 Feb 2023, Aadyot Bhatnagar, et al.
 
   - [[Official Code](https://github.com/salesforce/online_conformal)]
-
-- [SLOTH: Structured Learning and Task-based Optimization for Time Series Forecasting on Hierarchies](https://arxiv.org/abs/2302.05650) `AAAI 2023`
-
-  - 11 Feb 2023, Fan Zhou, et al.
 
 - [MTS-Mixers: Multivariate Time Series Forecasting via Factorized Temporal and Channel Mixing](https://arxiv.org/abs/2302.04501) `IJCNN 2025`
 
@@ -4546,11 +4742,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/ranakroychowdhury/PrimeNet)]
 
-- [Domain Adaptation for Time Series Under Feature and Label Shifts](https://arxiv.org/abs/2302.03133) `ICML 2023`
+- [Contrastive Learning for Unsupervised Domain Adaptation of Time Series](https://arxiv.org/abs/2206.06243) `ICLR 2023`
 
-  - 06 Feb 2023, Huan He, et al.
+  - 07 Feb 2023, Yilmazcan Ozyurt, et al.
 
-  - [[Official Code - Raincoat](https://github.com/mims-harvard/raincoat)]
+  - [[Official Code](https://github.com/oezyurty/cluda)]
+
+- [Scaleformer: Iterative Multi-scale Refining Transformers for Time Series Forecasting](https://arxiv.org/abs/2206.04038) `ICLR 2023`
+
+  - 07 Feb 2023, Amin Shabani, et al.
+
+  - [[Official Code](https://github.com/Scaleformer/Scaleformer)]
 
 - [Crossformer: Transformer Utilizing Cross-Dimension Dependency for Multivariate Time Series Forecasting](https://openreview.net/forum?id=vSVLM2j9eie) `ICLR 2023`
 
@@ -4564,25 +4766,9 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - MICN](https://github.com/wanghq21/MICN)]
 
-- [SimMTM: A Simple Pre-Training Framework for Masked Time-Series Modeling](https://arxiv.org/abs/2302.00861) `NeurIPS 2023`
-
-  - 02 Feb 2023, Jiaxiang Dong, et al.
-
-  - [[Official Code - SimMTM](https://github.com/thuml/simmtm)]
-
-- [Learning Informative Representation for Fairness-aware Multivariate Time-series Forecasting: A Group-based Perspective](https://arxiv.org/abs/2301.11535) `TKDE 2024`
-
-  - 27 Jan 2023, Hui He, et al.
-
 - [Improving Text-based Early Prediction by Distillation from Privileged Time-Series Text](https://arxiv.org/abs/2301.10887) `ALTA 2022`
 
   - 26 Jan 2023, Jinghui Liu, et al.
-
-- [Neural Continuous-Discrete State Space Models for Irregularly-Sampled Time Series](https://arxiv.org/abs/2301.11308) `ICML 2023`
-
-  - 26 Jan 2023, Abdul Fatir Ansari, et al.
-
-  - [[Official Code - NCDSSM](https://github.com/clear-nus/NCDSSM)]
 
 - [Multi-view Kernel PCA for Time series Forecasting](https://arxiv.org/abs/2301.09811) `Neurocomputing 2023`
 
@@ -4612,12 +4798,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
 ### 2022
 
-- [End-to-End Modeling Hierarchical Time Series Using Autoregressive Transformer and Conditional Normalizing Flow based Reconciliation](https://arxiv.org/abs/2212.13706) `ICDM 2022 Workshop`
-
-  - 28 Dec 2022, Shiyu Wang, et al.
-
-  - [[Official Code](https://github.com/philipperemy/n-beats)]
-
 - [Dynamic Sparse Network for Time Series Classification: Learning What to "see"](https://arxiv.org/abs/2212.09840) `NeurIPS 2022`
 
   - 19 Dec 2022, Qiao Xiao, et al.
@@ -4630,29 +4810,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/slaweks17/es-adrnn-with-context)]
 
-- [Uniform Sequence Better: Time Interval Aware Data Augmentation for Sequential Recommendation](https://arxiv.org/abs/2212.08262) `AAAI 2023`
-
-  - 16 Dec 2022, Yizhou Dang, et al.
-
-  - [[Official Code](https://github.com/kinggugu/ticoserec)]
-
 - [First De-Trend then Attend: Rethinking Attention for Time-Series Forecasting](https://arxiv.org/abs/2212.08151) `NeurIPS 2022 Workshop`
 
   - 15 Dec 2022, Xiyuan Zhang, et al.
 
   - [[Code](https://github.com/xiyuanzh/gluonts/tree/tdformer/src/gluonts/nursery/TDformer)]
-
-- [Temporal Saliency Detection Towards Explainable Transformer-based Timeseries Forecasting](https://arxiv.org/abs/2212.07771) `ECAI 2023 Workshop`
-
-  - 15 Dec 2022, Nghia Duong-Trung, et al.
-
-  - [[Official Code](https://github.com/duongtrung/time-series-temporal-saliency-patterns)]
-
-- [Sequential Predictive Conformal Inference for Time Series](https://arxiv.org/abs/2212.03463) `ICML 2023`
-
-  - 07 Dec 2022, Chen Xu, et al.
-
-  - [[Official Code - SPCI-code](https://github.com/hamrel-cxu/SPCI-code)]
 
 - [A K-variate Time Series Is Worth K Words: Evolution of the Vanilla Transformer Architecture for Long-term Multivariate Time Series Forecasting](https://arxiv.org/abs/2212.02789)
 
@@ -4670,27 +4832,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/hrna-ox/camelot-icml)]
 
-- [Contrastive Domain Adaptation for Time-Series via Temporal Mixup](https://arxiv.org/abs/2212.01555) `IEEE TAI 2024`
-
-  - 03 Dec 2022, Emadeldeen Eldele, et al.
-
-  - [[Official Code - CoTMix](https://github.com/emadeldeen24/cotmix)]
-
 - [FECAM: Frequency Enhanced Channel Attention Mechanism for Time Series Forecasting](https://arxiv.org/abs/2212.01209) `Advanced Engineering Informatics 2023`
 
   - 02 Dec 2022, Maowei Jiang, et al.
 
   - [[Official Code](https://github.com/zero-coder/fecam)]
-
-- [MHCCL: Masked Hierarchical Cluster-Wise Contrastive Learning for Multivariate Time Series](https://arxiv.org/abs/2212.01141) `AAAI 2023`
-
-  - 02 Dec 2022, Qianwen Meng, et al.
-
-  - [[Official Code](https://github.com/mqwfrog/mhccl)]
-
-- [Correlation recurrent units: A novel neural architecture for improving the predictive performance of time-series data](https://arxiv.org/abs/2211.16653) `TPAMI 2023`
-
-  - 30 Nov 2022, Sunghyun Sim, et al.
 
 - [AirFormer: Predicting Nationwide Air Quality in China with Transformers](https://arxiv.org/abs/2211.15979) `AAAI 2023`
 
@@ -4704,21 +4850,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/zhycs/LaST)]
 
-- [A Time Series is Worth 64 Words: Long-term Forecasting with Transformers](https://arxiv.org/abs/2211.14730) `ICLR 2023`
+- [N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting](https://arxiv.org/abs/2201.12886) `AAAI 2023`
 
-  - 27 Nov 2022, Yuqi Nie, et al.
+  - 29 Nov 2022, Cristian Challu, et al.
 
-  - [[Official Code](https://github.com/yuqinie98/PatchTST)]
+  - [[Official Code - n-hits](https://github.com/cchallu/n-hits)]
 
 - [A Comprehensive Survey of Regression Based Loss Functions for Time Series Forecasting](https://arxiv.org/abs/2211.02989) `ICDMAI 2024`
 
   - 05 Nov 2022, Aryan Jadon, et al.
 
   - [[Official Code](https://github.com/aryan-jadon/regression-loss-functions-in-time-series-forecasting-tensorflow)]
-
-- [Modeling Temporal Data as Continuous Functions with Stochastic Process Diffusion](https://arxiv.org/abs/2211.02590) `ICML 2023`
-
-  - 04 Nov 2022, Marin Biloš, et al.
 
 - [Multivariate Time-Series Forecasting with Temporal Polynomial Graph Neural Networks](https://openreview.net/forum?id=pMumil2EJh) `NeurIPS 2022`
 
@@ -4728,33 +4870,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 01 Nov 2022, Yuzhou Chen, et al.
 
-- [TILDE-Q: A Transformation Invariant Loss Function for Time-Series Forecasting](https://arxiv.org/abs/2210.15050)
+- [Self-Supervised Contrastive Pre-Training For Time Series via Time-Frequency Consistency](https://arxiv.org/abs/2206.08496) `NeurIPS 2022`
 
-  - 26 Oct 2022, Hyunwook Lee, et al.
+  - 15 Oct 2022, Xiang Zhang, et al.
 
-- [WaveBound: Dynamic Error Bounds for Stable Time Series Forecasting](https://arxiv.org/abs/2210.14303) `NeurIPS 2022`
-
-  - 25 Oct 2022, Youngin Cho, et al.
-
-  - [[Official Code](https://github.com/choyi0521/WaveBound)]
+  - [[Official Code](https://github.com/mims-harvard/tfc-pretraining)]
 
 - [SCINet: Time Series Modeling and Forecasting with Sample Convolution and Interaction](https://arxiv.org/abs/2106.09305) `NeurIPS 2022`
 
   - 13 Oct 2022, Minhao Liu, et al
 
   - [[Official Code - SCINet](https://github.com/cure-lab/SCINet)]
-
-- [Koopman Neural Forecaster for Time Series with Temporal Distribution Shifts](https://arxiv.org/abs/2210.03675) `ICLR 2023`
-
-  - 07 Oct 2022, Rui Wang, et al.
-
-  - [[Official Code](https://github.com/google-research/google-research/tree/master/KNF)]
-
-- [TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis](https://arxiv.org/abs/2210.02186) `ICLR 2023`
-
-  - 05 Oct 2022, Haixu Wu, et al.
-
-  - [[Official Code](https://github.com/thuml/timesnet)]
 
 - [Retrieval Based Time Series Forecasting](https://arxiv.org/abs/2209.13525) `CIKM 2022 Workshop`
 
@@ -4766,21 +4892,21 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/OrigamiSL/FDNet)]
 
-- [PromptCast: A New Prompt-based Learning Paradigm for Time Series Forecasting](https://arxiv.org/abs/2210.08964) `TKDE 2024`
+- [FiLM: Frequency improved Legendre Memory Model for Long-term Time Series Forecasting](https://arxiv.org/abs/2205.08897) `NeurIPS 2022`
 
-  - 20 Sep 2022, Hao Xue, et al.
+  - 16 Sep 2022, Tian Zhou, et al.
 
-  - [[Official Code - PISA](https://github.com/haounsw/pisa)]
-
-- [Out-of-Distribution Representation Learning for Time Series Classification](https://arxiv.org/abs/2209.07027) `ICLR 2023`
-
-  - 15 Sep 2022, Wang Lu, et al.
-
-  - [[Official Code](https://github.com/microsoft/robustlearn/tree/main/diversify)]
+  - [[Official Code](https://github.com/tianzhou2011/FiLM/)]
 
 - [Statistical, machine learning and deep learning forecasting methods: Comparisons and ways forward](https://www.tandfonline.com/doi/full/10.1080/01605682.2022.2118629) `JORS 2022`
 
   - 05 Sep 2022, Spyros Makridakis, et al.
+
+- [Yformer: U-Net Inspired Transformer Architecture for Far Horizon Time Series Forecasting](https://arxiv.org/abs/2110.08255) `ECML PKDD 2022`
+
+  - 25 Aug 2022, Kiran Madhusudhanan, et al.
+
+  - [[Official Code](https://github.com/18kiran12/Yformer-Time-Series-Forecasting)]
 
 - [Expressing Multivariate Time Series as Graphs with Time Series Attention Transformer](https://arxiv.org/abs/2208.09300) `IJCAI 2022 Workshop`
 
@@ -4788,11 +4914,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/radiantresearch/tsat)]
 
-- [Diffusion-based Time Series Imputation and Forecasting with Structured State Space Models](https://arxiv.org/abs/2208.09399) `TMLR 2023`
+- [Spatial-Temporal Identity: A Simple yet Effective Baseline for Multivariate Time Series Forecasting](https://arxiv.org/abs/2208.05233) `CIKM 2022`
 
-  - 19 Aug 2022, Juan Miguel Lopez Alcaraz, et al.
+  - 19 Aug 2022, Zezhi Shao, et al.
 
-  - [[Official Code - SSSD](https://github.com/AI4HealthUOL/SSSD)]
+  - [[Official Code](https://github.com/zezhishao/stid)]
+
+- [Are Transformers Effective for Time Series Forecasting?](https://arxiv.org/abs/2205.13504) `AAAI 2023`
+
+  - 17 Aug 2022, Ailing Zeng, et al.
+
+  - [[Official Code - LTSF-Linear](https://github.com/cure-lab/LTSF-Linear)]
 
 - [Pre-training Enhanced Spatial-temporal Graph Neural Network for Multivariate Time Series Forecasting](https://dl.acm.org/doi/10.1145/3534678.3539396) `KDD 2022`
 
@@ -4800,11 +4932,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/zezhishao/STEP)]
 
-- [Spatial-Temporal Identity: A Simple yet Effective Baseline for Multivariate Time Series Forecasting](https://arxiv.org/abs/2208.05233) `CIKM 2022`
+- [Modeling Irregular Time Series with Continuous Recurrent Units](https://arxiv.org/abs/2111.11344) `ICML 2022`
 
-  - 10 Aug 2022, Zezhi Shao, et al.
+  - 26 Jul 2022, Mona Schirmer, et al.
 
-  - [[Official Code](https://github.com/zezhishao/stid)]
+  - [[Official Code - Continuous-Recurrent-Units](https://github.com/boschresearch/continuous-recurrent-units)]
 
 - [Respecting Time Series Properties Makes Deep Time Series Forecasting Perfect](https://arxiv.org/abs/2207.10941)
 
@@ -4812,27 +4944,15 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/OrigamiSL/RTNet2022)]
 
+- [Efficient Automated Deep Learning for Time Series Forecasting](https://arxiv.org/abs/2205.05511)
+
+  - 22 Jul 2022, Difan Deng, et al.
+
+  - [[Official Code](https://github.com/automl/Auto-PyTorch)]
+
 - [Formal Algorithms for Transformers](https://arxiv.org/abs/2207.09238)
 
   - 19 Jul 2022, Mary Phuong, Marcus Hutter
-
-- [Robust Multivariate Time-Series Forecasting: Adversarial Attacks and Defense Mechanisms](https://arxiv.org/abs/2207.09572) `ICLR 2023`
-
-  - 19 Jul 2022, Linbo Liu, et al.
-
-  - [[Official Code - gluonts](https://github.com/awslabs/gluonts)]
-
-- [Mitigating Data Redundancy to Revitalize Transformer-based Long-Term Time Series Forecasting System](https://arxiv.org/abs/2207.07827) `TIST 2026`
-
-  - 16 Jul 2022, Mingjie Li, et al.
-
-  - [[Official Code - CLMFormer](https://github.com/mlii0117/CLMFormer)]
-
-- [Learning Deep Time-index Models for Time Series Forecasting](https://arxiv.org/abs/2207.06046) `ICML 2023`
-
-  - 13 Jul 2022, Gerald Woo, et al.
-
-  - [[Official Code - DeepTime](https://github.com/salesforce/deeptime)]
 
 - [Volatility Based Kernels and Moving Average Means for Accurate Forecasting with Gaussian Processes](https://arxiv.org/abs/2207.06544) `ICML 2022`
 
@@ -4840,9 +4960,21 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/g-benton/Volt)]
 
+- [Reconstructing Nonlinear Dynamical Systems from Multi-Modal Time Series](https://arxiv.org/abs/2111.02922) `ICML 2022`
+
+  - 06 Jul 2022, Daniel Kramer, et al.
+
+  - [[Official Code - mmPLRNN](https://github.com/durstewitzlab/mmplrnn)]
+
 - [Less Is More: Fast Multivariate Time Series Forecasting with Light Sampling-oriented MLP Structures](https://arxiv.org/abs/2207.01186)
 
   - 04 Jul 2022, Tianping Zhang, et al.
+
+- [Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy](https://arxiv.org/abs/2110.02642) `ICLR 2022`
+
+  - 29 Jun 2022, Jiehui Xu, et al.
+
+  - [[Official Code - Anomaly-Transformer](https://github.com/thuml/Anomaly-Transformer)]
 
 - [CATN: Cross Attentive Tree-Aware Network for Multivariate Time Series Forecasting](https://ojs.aaai.org/index.php/AAAI/article/view/20320) `AAAI 2022`
 
@@ -4854,17 +4986,29 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - ESG](https://github.com/liuzh-19/esg)]
 
+- [TACTiS: Transformer-Attentional Copulas for Time Series](https://arxiv.org/abs/2202.03528) `ICML 2022`
+
+  - 27 Jun 2022, Alexandre Drouin, et al.
+
+  - [[Official Code - TACTiS](https://github.com/ServiceNow/tactis)]
+
 - [Utilizing Expert Features for Contrastive Learning of Time-Series Representations](https://arxiv.org/abs/2206.11517) `ICML 2022`
 
   - 23 Jun 2022, Manuel Nonnenmacher, et al.
 
   - [[Official Code](https://github.com/boschresearch/expclr)]
 
-- [Self-Supervised Contrastive Pre-Training For Time Series via Time-Frequency Consistency](https://arxiv.org/abs/2206.08496) `NeurIPS 2022`
+- [Domain Adaptation for Time Series Forecasting via Attention Sharing](https://arxiv.org/abs/2102.06828) `ICML 2022`
 
-  - 17 Jun 2022, Xiang Zhang, et al.
+  - 22 Jun 2022, Xiaoyong Jin, et al.
 
-  - [[Official Code](https://github.com/mims-harvard/tfc-pretraining)]
+  - [[Official Code](https://github.com/DMIRLAB-Group/SASA)]
+
+- [ETSformer: Exponential Smoothing Transformers for Time-series Forecasting](https://arxiv.org/abs/2202.01381)
+
+  - 20 Jun 2022, Gerald Woo, et al.
+
+  - [[Official Code - ETSformer](https://github.com/salesforce/ETSformer)]
 
 - [Closed-Form Diffeomorphic Transformations for Time Series Alignment](https://arxiv.org/abs/2206.08107) `ICML 2022`
 
@@ -4872,41 +5016,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/imartinezl/difw)]
 
-- [Contrastive Learning for Unsupervised Domain Adaptation of Time Series](https://arxiv.org/abs/2206.06243) `ICLR 2023`
+- [FEDformer: Frequency Enhanced Decomposed Transformer for Long-term Series Forecasting](https://arxiv.org/abs/2201.12740) `ICML 2022`
 
-  - 13 Jun 2022, Yilmazcan Ozyurt, et al.
+  - 16 Jun 2022, Tian Zhou, et al.
 
-  - [[Official Code](https://github.com/oezyurty/cluda)]
+  - [[Official Code - FEDformer](https://github.com/MAZiqing/FEDformer)]
 
-- [Scaleformer: Iterative Multi-scale Refining Transformers for Time Series Forecasting](https://arxiv.org/abs/2206.04038) `ICLR 2023`
+- [CoST: Contrastive Learning of Disentangled Seasonal-Trend Representations for Time Series Forecasting](https://arxiv.org/abs/2202.01575) `ICLR 2022`
 
-  - 08 Jun 2022, Amin Shabani, et al.
+  - 05 May 2022, Gerald Woo, et al.
 
-  - [[Official Code](https://github.com/Scaleformer/Scaleformer)]
-
-- [SOM-CPC: Unsupervised Contrastive Learning with Self-Organizing Maps for Structured Representations of High-Rate Time Series](https://arxiv.org/abs/2205.15875) `ICML 2023`
-
-  - 31 May 2022, Iris A.M. Huijben, et al.
-
-  - [[Official Code - SOM-CPC](https://github.com/iamhuijben/som-cpc)]
-
-- [Are Transformers Effective for Time Series Forecasting?](https://arxiv.org/abs/2205.13504) `AAAI 2023`
-
-  - 26 May 2022, Ailing Zeng, et al.
-
-  - [[Official Code - LTSF-Linear](https://github.com/cure-lab/LTSF-Linear)]
-
-- [FiLM: Frequency improved Legendre Memory Model for Long-term Time Series Forecasting](https://arxiv.org/abs/2205.08897) `NeurIPS 2022`
-
-  - 18 May 2022, Tian Zhou, et al.
-
-  - [[Official Code](https://github.com/tianzhou2011/FiLM/)]
-
-- [Efficient Automated Deep Learning for Time Series Forecasting](https://arxiv.org/abs/2205.05511)
-
-  - 11 May 2022, Difan Deng, et al.
-
-  - [[Official Code](https://github.com/automl/Auto-PyTorch)]
+  - [[Official Code - CoST](https://github.com/salesforce/CoST)]
 
 - [Triformer: Triangular, Variable-Specific Attentions for Long Sequence Multivariate Time Series Forecasting--Full Version](https://arxiv.org/abs/2204.13767) `IJCAI 2022`
 
@@ -4932,17 +5052,39 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 21 Apr 2022, Kostas Tzoumpas, et al.
 
-- [ADATIME: A Benchmarking Suite for Domain Adaptation on Time Series Data](https://arxiv.org/abs/2203.08321) `TKDD 2023`
+- [Spatio-Temporal Recurrent Networks for Event-Based Optical Flow Estimation](https://arxiv.org/abs/2109.04871) `AAAI 2022`
 
-  - 15 Mar 2022, Mohamed Ragab, et al.
+  - 05 Apr 2022, Ziluo Ding, et al.
 
-  - [[Official Code](https://github.com/emadeldeen24/AdaTime)]
+  - [[Official Code](https://github.com/ruizhao26/ste-flownet)]
+
+- [Neural basis expansion analysis with exogenous variables: Forecasting electricity prices with NBEATSx](https://arxiv.org/abs/2104.05522) `IJF 2023`
+
+  - 04 Apr 2022, Kin G. Olivares, et al.
+
+  - [[Code](https://github.com/cchallu/nbeatsx)]
+
+- [Time Series Data Augmentation for Deep Learning: A Survey](https://arxiv.org/abs/2002.12478) `IJCAI 2021`
+
+  - 31 Mar 2022, Qingsong Wen, et al.
 
 - [DEPTS: Deep Expansion Learning for Periodic Time Series Forecasting](https://arxiv.org/abs/2203.07681) `ICLR 2022`
 
   - 15 Mar 2022, Wei Fan, et al.
 
   - [[Official Code](https://github.com/weifantt/depts)]
+
+- [TLogic: Temporal Logical Rules for Explainable Link Forecasting on Temporal Knowledge Graphs](https://arxiv.org/abs/2112.08025) `AAAI 2022`
+
+  - 09 Mar 2022, Yushan Liu, et al.
+
+  - [[Official Code - TLogic](https://github.com/liu-yushan/tlogic)]
+
+- [CAMul: Calibrated and Accurate Multi-view Time-Series Forecasting](https://arxiv.org/abs/2109.07438) `WWW 2022`
+
+  - 25 Feb 2022, Harshavardhan Kamarthi, et al.
+
+  - [[Official Code](https://github.com/adityalab/camul)]
 
 - [Preformer: Predictive Transformer with Multi-Scale Segment-wise Correlations for Long-Term Time Series Forecasting](https://arxiv.org/abs/2202.11356) `ICASSP 2023`
 
@@ -4968,41 +5110,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/k51/STGSP)]
 
-- [Transformers in Time Series: A Survey](https://arxiv.org/abs/2202.07125) `IJCAI 2023`
+- [TCCT: Tightly-Coupled Convolutional Transformer on Time Series Forecasting](https://arxiv.org/abs/2108.12784) `Neurocomputing 2022`
 
-  - 15 Feb 2022, Qingsong Wen, et al.
+  - 12 Feb 2022, Li Shen, Yangzhu Wang
 
-  - [[Official Code](https://github.com/qingsongedu/time-series-transformers-review)]
+  - [[Official Code](https://github.com/OrigamiSL/TCCT2021-Neurocomputing-)]
 
-- [TACTiS: Transformer-Attentional Copulas for Time Series](https://arxiv.org/abs/2202.03528) `ICML 2022`
+- [TS2Vec: Towards Universal Representation of Time Series](https://arxiv.org/abs/2106.10466) `AAAI 2022`
 
-  - 07 Feb 2022, Alexandre Drouin, et al.
+  - 03 Feb 2022, Zhihan Yue, et al.
 
-  - [[Official Code - TACTiS](https://github.com/ServiceNow/tactis)]
-
-- [CoST: Contrastive Learning of Disentangled Seasonal-Trend Representations for Time Series Forecasting](https://arxiv.org/abs/2202.01575) `ICLR 2022`
-
-  - 03 Feb 2022, Gerald Woo, et al.
-
-  - [[Official Code - CoST](https://github.com/salesforce/CoST)]
-
-- [ETSformer: Exponential Smoothing Transformers for Time-series Forecasting](https://arxiv.org/abs/2202.01381)
-
-  - 03 Feb 2022, Gerald Woo, et al.
-
-  - [[Official Code - ETSformer](https://github.com/salesforce/ETSformer)]
-
-- [FEDformer: Frequency Enhanced Decomposed Transformer for Long-term Series Forecasting](https://arxiv.org/abs/2201.12740) `ICML 2022`
-
-  - 30 Jan 2022, Tian Zhou, et al.
-
-  - [[Official Code - FEDformer](https://github.com/MAZiqing/FEDformer)]
-
-- [N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting](https://arxiv.org/abs/2201.12886) `AAAI 2023`
-
-  - 30 Jan 2022, Cristian Challu, et al.
-
-  - [[Official Code - n-hits](https://github.com/cchallu/n-hits)]
+  - [[Code](https://github.com/yuezhihan/ts2vec)]
 
 - [Reversible Instance Normalization for Accurate Time-Series Forecasting against Distribution Shift](https://openreview.net/forum?id=cGDAkQo1C0p) `ICLR 2022`
 
@@ -5010,11 +5128,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - RevIN](https://github.com/ts-kim/RevIN)]
 
-- [Multi-Scale Adaptive Graph Neural Network for Multivariate Time Series Forecasting](https://arxiv.org/abs/2201.04828) `TKDE 2023`
+- [HIST: A Graph-based Framework for Stock Trend Forecasting via Mining Concept-Oriented Shared Information](https://arxiv.org/abs/2110.13716)
 
-  - 13 Jan 2022, Ling Chen, et al.
+  - 20 Jan 2022, Wentao Xu, et al.
 
-  - [[Official Code - MAGNN](https://github.com/shangzongjiang/magnn)]
+  - [[Official Code](https://github.com/wentao-xu/hist)]
+
+- [Voice2Series: Reprogramming Acoustic Models for Time Series Classification](https://arxiv.org/abs/2106.09296) `ICML 2021`
+
+  - 14 Jan 2022, Chao-Han Huck Yang, et al.
+
+  - [[Official Code](https://github.com/huckiyang/Voice2Series-Reprogramming)]
+
+- [Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting](https://arxiv.org/abs/2106.13008) `NeurIPS 2021`
+
+  - 07 Jan 2022, Haixu Wu, et al.
+
+  - [[Code](https://github.com/thuml/Autoformer)]
 
 ### 2021
 
@@ -5028,17 +5158,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - 17 Dec 2021, Saroj Gopali, et al.
 
-- [TLogic: Temporal Logical Rules for Explainable Link Forecasting on Temporal Knowledge Graphs](https://arxiv.org/abs/2112.08025) `AAAI 2022`
-
-  - 15 Dec 2021, Yushan Liu, et al.
-
-  - [[Official Code - TLogic](https://github.com/liu-yushan/tlogic)]
-
 - [Parameter Efficient Deep Probabilistic Forecasting](https://arxiv.org/abs/2112.02905) `IJF 2023`
 
   - 14 Dec 2021, Olivier Sprangers, et al.
 
   - [[Official Code - PEDPF](https://github.com/elephaint/pedpf)]
+
+- [Conditional Local Convolution for Spatio-temporal Meteorological Forecasting](https://arxiv.org/abs/2101.01000) `AAAI 2022`
+
+  - 11 Dec 2021, Haitao Lin, et al.
+
+  - [[Official Code](https://github.com/BIRD-TAO/CLCRN)]
 
 - [NeuralProphet: Explainable Forecasting at Scale](https://arxiv.org/abs/2111.15397)
 
@@ -5046,53 +5176,29 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - NeuralProphet](https://github.com/ourownstory/neural_prophet)]
 
-- [Modeling Irregular Time Series with Continuous Recurrent Units](https://arxiv.org/abs/2111.11344) `ICML 2022`
-
-  - 22 Nov 2021, Mona Schirmer, et al.
-
-  - [[Official Code - Continuous-Recurrent-Units](https://github.com/boschresearch/continuous-recurrent-units)]
-
-- [Transferable Time-Series Forecasting under Causal Conditional Shift](https://arxiv.org/abs/2111.03422) `TPAMI 2024`
-
-  - 05 Nov 2021, Zijian Li, et al.
-
-  - [[Official Code - GCA](https://github.com/dmirlab-group/gca)]
-
-- [Reconstructing Nonlinear Dynamical Systems from Multi-Modal Time Series](https://arxiv.org/abs/2111.02922) `ICML 2022`
-
-  - 04 Nov 2021, Daniel Kramer, et al.
-
-  - [[Official Code - mmPLRNN](https://github.com/durstewitzlab/mmplrnn)]
-
 - [ClaSP - Time Series Segmentation](https://dl.acm.org/doi/abs/10.1145/3459637.3482240) `CIKM 2021`
 
   - 30 Oct 2021, Patrick Schäfer, et al.
 
   - [[Official Code](https://github.com/ermshaua/time-series-segmentation-benchmark)]
 
-- [HIST: A Graph-based Framework for Stock Trend Forecasting via Mining Concept-Oriented Shared Information](https://arxiv.org/abs/2110.13716)
+- [CSDI: Conditional Score-based Diffusion Models for Probabilistic Time Series Imputation](https://arxiv.org/abs/2107.03502) `NeurIPS 2021`
 
-  - 26 Oct 2021, Wentao Xu, et al.
+  - 27 Oct 2021, Yusuke Tashiro, et al.
 
-  - [[Official Code](https://github.com/wentao-xu/hist)]
+  - [[Official Code - CSDI](https://github.com/ermongroup/csdi)]
 
-- [Yformer: U-Net Inspired Transformer Architecture for Far Horizon Time Series Forecasting](https://arxiv.org/abs/2110.08255) `ECML PKDD 2022`
+- [Do We Really Need Deep Learning Models for Time Series Forecasting?](https://arxiv.org/abs/2101.02118)
 
-  - 13 Oct 2021, Kiran Madhusudhanan, et al.
+  - 20 Oct 2021, Shereen Elsayed, et al.
 
-  - [[Official Code](https://github.com/18kiran12/Yformer-Time-Series-Forecasting)]
+  - [[Code](https://github.com/Daniela-Shereen/GBRT-for-TSF)]
 
-- [Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy](https://arxiv.org/abs/2110.02642) `ICLR 2022`
+- [Adjusting for Autocorrelated Errors in Neural Networks for Time Series](https://arxiv.org/abs/2101.12578) `NeurIPS 2021`
 
-  - 06 Oct 2021, Jiehui Xu, et al.
+  - 08 Oct 2021, Fan-Keng Sun, et al.
 
-  - [[Official Code - Anomaly-Transformer](https://github.com/thuml/Anomaly-Transformer)]
-
-- [CALDA: Improving Multi-Source Time Series Domain Adaptation with Contrastive Adversarial Learning](https://arxiv.org/abs/2109.14778) `TPAMI 2023`
-
-  - 30 Sep 2021, Garrett Wilson, et al.
-
-  - [[Official Code](https://github.com/floft/calda)]
+  - [[Official Code](https://github.com/Daikon-Sun/AdjustAutocorrelation)]
 
 - [Pyraformer: Low-Complexity Pyramidal Attention for Long-Range Time Series Modeling and Forecasting](https://openreview.net/forum?id=0EXmFzUn5I) `ICLR 2022`
 
@@ -5100,35 +5206,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Code](https://github.com/alipay/Pyraformer)]
 
-- [Long-Range Transformers for Dynamic Spatiotemporal Forecasting](https://arxiv.org/abs/2109.12218)
-
-  - 24 Sep 2021, Jake Grigsby, et al
-
-  - [[Official Code - spacetimeformer](https://github.com/qdata/spacetimeformer)]
-
 - [DeepAID: Interpreting and Improving Deep Learning-based Anomaly Detection in Security Applications](https://arxiv.org/abs/2109.11495) `CCS 2021`
 
   - 23 Sep 2021, Dongqi Han, et al.
 
   - [[Official Code](https://github.com/dongtsi/deepaid)]
-
-- [CAMul: Calibrated and Accurate Multi-view Time-Series Forecasting](https://arxiv.org/abs/2109.07438) `WWW 2022`
-
-  - 15 Sep 2021, Harshavardhan Kamarthi, et al.
-
-  - [[Official Code](https://github.com/adityalab/camul)]
-
-- [Spatio-Temporal Recurrent Networks for Event-Based Optical Flow Estimation](https://arxiv.org/abs/2109.04871) `AAAI 2022`
-
-  - 10 Sep 2021, Ziluo Ding, et al.
-
-  - [[Official Code](https://github.com/ruizhao26/ste-flownet)]
-
-- [TCCT: Tightly-Coupled Convolutional Transformer on Time Series Forecasting](https://arxiv.org/abs/2108.12784) `Neurocomputing 2022`
-
-  - 29 Aug 2021, Li Shen, Yangzhu Wang
-
-  - [[Official Code](https://github.com/OrigamiSL/TCCT2021-Neurocomputing-)]
 
 - [Machine learning in the Chinese stock market](https://www.sciencedirect.com/science/article/pii/S0304405X21003743?via%3Dihu) `Journal of Financial Economics 2022`
 
@@ -5142,21 +5224,9 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
 - [AdaRNN: Adaptive Learning and Forecasting of Time Series](https://arxiv.org/abs/2108.04443) `CIKM 2021`
 
-  - 10 Aug 2021, Yuntao Du, et al.
+  - 11 Aug 2021, Yuntao Du, et al.
 
   - [[Official Code](https://github.com/jindongwang/transferlearning)]
-
-- [CSDI: Conditional Score-based Diffusion Models for Probabilistic Time Series Imputation](https://arxiv.org/abs/2107.03502) `NeurIPS 2021`
-
-  - 07 Jul 2021, Yusuke Tashiro, et al.
-
-  - [[Official Code - CSDI](https://github.com/ermongroup/csdi)]
-
-- [Spatiotemporal information conversion machine for time-series prediction](https://arxiv.org/abs/2107.01353) `Fundamental Research 2024`
-
-  - 03 Jul 2021, Hao Peng, et al.
-
-  - [[Official Code - STICM](https://github.com/mahp-scut/sticm)]
 
 - [Time-Series Representation Learning via Temporal and Contextual Contrasting](https://arxiv.org/abs/2106.14112) `IJCAI 2021`
 
@@ -5164,29 +5234,23 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/emadeldeen24/TS-TCC)]
 
-- [Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting](https://arxiv.org/abs/2106.13008) `NeurIPS 2021`
+- [TimeSHAP: Explaining Recurrent Models through Sequence Perturbations](https://arxiv.org/abs/2012.00073) `KDD 2021`
 
-  - 24 Jun 2021, Haixu Wu, et al.
+  - 26 Jun 2021, João Bento, et al.
 
-  - [[Code](https://github.com/thuml/Autoformer)]
+  - [[Official Code](https://github.com/feedzai/timeshap)]
 
-- [TS2Vec: Towards Universal Representation of Time Series](https://arxiv.org/abs/2106.10466) `AAAI 2022`
+- [Perceiver: General Perception with Iterative Attention](https://arxiv.org/abs/2103.03206) `ICML 2021`
 
-  - 19 Jun 2021, Zhihan Yue, et al.
+  - 23 Jun 2021, Andrew Jaegle, et al.
 
-  - [[Code](https://github.com/yuezhihan/ts2vec)]
+  - [[Official Code](https://github.com/deepmind/deepmind-research/tree/master/perceiver)] [[Community Code](https://github.com/lucidrains/perceiver-pytorch)]
 
 - [ScoreGrad: Multivariate Probabilistic Time Series Forecasting with Continuous Energy-based Generative Models](https://arxiv.org/abs/2106.10121)
 
   - 18 Jun 2021, Tijin Yan, et al.
 
   - [[Official Code](https://github.com/yantijin/ScoreGradPred)]
-
-- [Voice2Series: Reprogramming Acoustic Models for Time Series Classification](https://arxiv.org/abs/2106.09296) `ICML 2021`
-
-  - 17 Jun 2021, Chao-Han Huck Yang, et al.
-
-  - [[Official Code](https://github.com/huckiyang/Voice2Series-Reprogramming)]
 
 - [Unsupervised Representation Learning for Time Series with Temporal Neighborhood Coding](https://arxiv.org/abs/2106.00750) `ICLR 2021`
 
@@ -5200,17 +5264,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/Z-GCNETs/Z-GCNETs)]
 
-- [Neural basis expansion analysis with exogenous variables: Forecasting electricity prices with NBEATSx](https://arxiv.org/abs/2104.05522) `IJF 2023`
-
-  - 12 Apr 2021, Kin G. Olivares, et al.
-
-  - [[Code](https://github.com/cchallu/nbeatsx)]
-
 - [An Experimental Review on Deep Learning Architectures for Time Series Forecasting](https://arxiv.org/abs/2103.12057) `International Journal of Neural Systems 2021`
 
-  - 22 Mar 2021, Pedro Lara-Benítez, et al.
+  - 08 Apr 2021, Pedro Lara-Benítez, et al.
 
   - [[Official Code - TimeSeriesForecasting-DeepLearning](https://github.com/pedrolarben/TimeSeriesForecasting-DeepLearning)]
+
+- [Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting](https://arxiv.org/abs/2012.07436) `AAAI 2021`
+
+  - 28 Mar 2021, Haoyi Zhou, et al.
+
+  - [[Code](https://github.com/zhouhaoyi/Informer2020)]
 
 - [Spectral Temporal Graph Neural Network for Multivariate Time-series Forecasting](https://arxiv.org/abs/2103.07719) `NeurIPS 2020`
 
@@ -5224,11 +5288,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/jlidw/FluxEV)]
 
-- [Perceiver: General Perception with Iterative Attention](https://arxiv.org/abs/2103.03206) `ICML 2021`
+- [Long Horizon Forecasting With Temporal Point Processes](https://arxiv.org/abs/2101.02815) `WSDM 2021`
 
-  - 04 Mar 2021, Andrew Jaegle, et al.
+  - 07 Mar 2021, Prathamesh Deshpande, et al.
 
-  - [[Official Code](https://github.com/deepmind/deepmind-research/tree/master/perceiver)] [[Community Code](https://github.com/lucidrains/perceiver-pytorch)]
+  - [[Official Code](https://github.com/pratham16cse/DualTPP)]
 
 - [Dynamic Gaussian Mixture based Deep Generative Model For Robust Forecasting on Sparse Multivariate Time Series](https://arxiv.org/abs/2103.02164) `AAAI 2021`
 
@@ -5236,11 +5300,11 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/thuwuyinjun/DGM2)]
 
-- [Domain Adaptation for Time Series Forecasting via Attention Sharing](https://arxiv.org/abs/2102.06828) `ICML 2022`
+- [Autoregressive Denoising Diffusion Models for Multivariate Probabilistic Time Series Forecasting](https://arxiv.org/abs/2101.12072) `ICML 2021`
 
-  - 13 Feb 2021, Xiaoyong Jin, et al.
+  - 02 Feb 2021, Kashif Rasul, et al.
 
-  - [[Official Code](https://github.com/DMIRLAB-Group/SASA)]
+  - [[Official Code - pytorch-ts](https://github.com/zalandoresearch/pytorch-ts)]
 
 - [Synergetic Learning of Heterogeneous Temporal Sequences for Multi-Horizon Probabilistic Forecasting](https://arxiv.org/abs/2102.00431) `AAAI 2021`
 
@@ -5248,61 +5312,35 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/longyuanli/VSMHN)]
 
-- [Adjusting for Autocorrelated Errors in Neural Networks for Time Series](https://arxiv.org/abs/2101.12578) `NeurIPS 2021`
-
-  - 28 Jan 2021, Fan-Keng Sun, et al.
-
-  - [[Official Code](https://github.com/Daikon-Sun/AdjustAutocorrelation)]
-
-- [Autoregressive Denoising Diffusion Models for Multivariate Probabilistic Time Series Forecasting](https://arxiv.org/abs/2101.12072) `ICML 2021`
-
-  - 28 Jan 2021, Kashif Rasul, et al.
-
-  - [[Official Code - pytorch-ts](https://github.com/zalandoresearch/pytorch-ts)]
-
-- [Long Horizon Forecasting With Temporal Point Processes](https://arxiv.org/abs/2101.02815) `WSDM 2021`
-
-  - 08 Jan 2021, Prathamesh Deshpande, et al.
-
-  - [[Official Code](https://github.com/pratham16cse/DualTPP)]
-
-- [Do We Really Need Deep Learning Models for Time Series Forecasting?](https://arxiv.org/abs/2101.02118)
-
-  - 06 Jan 2021, Shereen Elsayed, et al.
-
-  - [[Code](https://github.com/Daniela-Shereen/GBRT-for-TSF)]
-
-- [Conditional Local Convolution for Spatio-temporal Meteorological Forecasting](https://arxiv.org/abs/2101.01000) `AAAI 2022`
-
-  - 04 Jan 2021, Haitao Lin, et al.
-
-  - [[Official Code](https://github.com/BIRD-TAO/CLCRN)]
-
 ### 2020
-
-- [Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting](https://arxiv.org/abs/2012.07436) `AAAI 2021`
-
-  - 14 Dec 2020, Haoyi Zhou, et al.
-
-  - [[Code](https://github.com/zhouhaoyi/Informer2020)]
-
-- [TimeSHAP: Explaining Recurrent Models through Sequence Perturbations](https://arxiv.org/abs/2012.00073) `KDD 2021`
-
-  - 30 Nov 2020, João Bento, et al.
-
-  - [[Official Code](https://github.com/feedzai/timeshap)]
-
-- [Conformal prediction for time series](https://arxiv.org/abs/2010.09107) `TPAMI 2023`
-
-  - 18 Oct 2020, Chen Xu, et al.
-
-  - [[Official Code - EnbPI](https://github.com/hamrel-cxu/EnbPI)]
 
 - [A Transformer-based Framework for Multivariate Time Series Representation Learning](https://arxiv.org/abs/2010.02803) `KDD 2021`
 
-  - 06 Oct 2020, George Zerveas, et al.
+  - 08 Dec 2020, George Zerveas, et al.
 
   - [[Code](https://github.com/gzerveas/mvts_transformer)]
+
+- [Deep Learning for Anomaly Detection: A Review](https://arxiv.org/abs/2007.02500) `ACM Computing Surveys 2021`
+
+  - 05 Dec 2020, Guansong Pang, et al.
+
+- [InceptionTime: Finding AlexNet for Time Series Classification](https://arxiv.org/abs/1909.04939) `DMKD 2020`
+
+  - 05 Dec 2020, Hassan Ismail Fawaz, et al.
+
+  - [[Official Code](https://github.com/hfawaz/InceptionTime)]
+
+- [Time-Series Event Prediction with Evolutionary State Graph](https://arxiv.org/abs/1905.05006) `WSDM 2021`
+
+  - 25 Nov 2020, Wenjie Hu, et al.
+
+  - [[Official Code](https://github.com/VachelHU/EvoNet)]
+
+- [Temporal Fusion Transformers for Interpretable Multi-horizon Time Series Forecasting](https://arxiv.org/abs/1912.09363) `IJF 2021`
+
+  - 27 Sep 2020, Bryan Lim, et al.
+
+  - [[Code](https://github.com/mattsherar/Temporal_Fusion_Transform)]
 
 - [Deep Switching Auto-Regressive Factorization:Application to Time Series Forecasting](https://arxiv.org/abs/2009.05135) `AAAI 2021`
 
@@ -5310,37 +5348,41 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code](https://github.com/ostadabbas/DSARF)]
 
-- [Deep Learning for Anomaly Detection: A Review](https://arxiv.org/abs/2007.02500) `ACM Computing Surveys 2021`
-
-  - 06 Jul 2020, Guansong Pang, et al.
-
-- [On Multivariate Singular Spectrum Analysis: Tensor and Matrix Variants](https://arxiv.org/abs/2006.13448) `Operations Research 2026`
-
-  - 24 Jun 2020, Anish Agarwal, et al.
-
-  - [[Official Code - mSSA](https://github.com/AbdullahO/mSSA)]
-
 - [Connecting the Dots: Multivariate Time Series Forecasting with Graph Neural Networks](https://arxiv.org/abs/2005.11650) `KDD 2020`
 
   - 24 May 2020, Zonghan Wu, et al.
 
   - [[Official Code - MTGNN](https://github.com/nnzhan/MTGNN)]
 
-- [Time Series Data Augmentation for Deep Learning: A Survey](https://arxiv.org/abs/2002.12478) `IJCAI 2021`
+- [Probabilistic Forecasting with Temporal Convolutional Neural Network](https://arxiv.org/abs/1906.04397) `Neurocomputing 2020`
 
-  - 27 Feb 2020, Qingsong Wen, et al.
+  - 16 Mar 2020, Yitian Chen, et al.
+
+  - [[Official Code - deepTCN](https://github.com/oneday88/deepTCN)]
+
+- [N-BEATS: Neural basis expansion analysis for interpretable time series forecasting](https://arxiv.org/abs/1905.10437) `ICLR 2020`
+
+  - 20 Feb 2020, Boris N. Oreshkin, et al.
+
+  - [[Code](https://github.com/ElementAI/N-BEATS)]
 
 - [Deep Transformer Models for Time Series Forecasting: The Influenza Prevalence Case](https://arxiv.org/abs/2001.08317)
 
   - 23 Jan 2020, Neo Wu, et al.
 
+- [Enhancing the Locality and Breaking the Memory Bottleneck of Transformer on Time Series Forecasting](https://arxiv.org/abs/1907.00235) `NeurIPS 2019`
+
+  - 03 Jan 2020, Shiyang Li, et al.
+
+  - [[Code](https://github.com/mlpotter/Transformer_Time_Series)] [[Community Code](https://github.com/ghsama/ConvTransformerTimeSeries)]
+
+- [Unsupervised Scalable Representation Learning for Multivariate Time Series](https://arxiv.org/abs/1901.10738) `NeurIPS 2019`
+
+  - 03 Jan 2020, Jean-Yves Franceschi, et al.
+
+  - [[Official Code](https://github.com/White-Link/UnsupervisedScalableRepresentationLearningTimeSeries)]
+
 ### 2019
-
-- [Temporal Fusion Transformers for Interpretable Multi-horizon Time Series Forecasting](https://arxiv.org/abs/1912.09363) `IJF 2021`
-
-  - 19 Dec 2019, Bryan Lim, et al.
-
-  - [[Code](https://github.com/mattsherar/Temporal_Fusion_Transform)]
 
 - [Towards Better Forecasting by Fusing Near and Distant Future Visions](https://arxiv.org/abs/1912.05122) `AAAI 2020`
 
@@ -5351,6 +5393,12 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 - [Financial Time Series Forecasting with Deep Learning : A Systematic Literature Review: 2005-2019](https://arxiv.org/abs/1911.13288) `Applied Soft Computing 2020`
 
   - 29 Nov 2019, Omer Berat Sezer, et al.
+
+- [Shape and Time Distortion Loss for Training Deep Time Series Forecasting Models](https://arxiv.org/abs/1909.09020) `NeurIPS 2019`
+
+  - 10 Nov 2019, Vincent Le Guen, et al.
+
+  - [[Official Code](https://github.com/vincent-leguen/DILATE)]
 
 - [DSANet: Dual Self-Attention Network for Multivariate Time Series Forecasting](https://dl.acm.org/doi/10.1145/3357384.3358132) `CIKM 2019`
 
@@ -5366,21 +5414,15 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
 - [High-Dimensional Multivariate Forecasting with Low-Rank Gaussian Copula Processes](https://arxiv.org/abs/1910.03002) `NeurIPS 2019`
 
-  - 07 Oct 2019, David Salinas, et al.
+  - 24 Oct 2019, David Salinas, et al.
 
   - [[Code](https://github.com/awslabs/gluon-ts/tree/dev/src/gluonts/mx/model/gpvar)]
 
-- [Shape and Time Distortion Loss for Training Deep Time Series Forecasting Models](https://arxiv.org/abs/1909.09020) `NeurIPS 2019`
+- [Deep Adaptive Input Normalization for Time Series Forecasting](https://arxiv.org/abs/1902.07892) `TNNLS 2020`
 
-  - 19 Sep 2019, Vincent Le Guen, et al.
+  - 22 Sep 2019, Nikolaos Passalis, et al.
 
-  - [[Official Code](https://github.com/vincent-leguen/DILATE)]
-
-- [InceptionTime: Finding AlexNet for Time Series Classification](https://arxiv.org/abs/1909.04939) `DMKD 2020`
-
-  - 11 Sep 2019, Hassan Ismail Fawaz, et al.
-
-  - [[Official Code](https://github.com/hfawaz/InceptionTime)]
+  - [[Official Code](https://github.com/passalis/dain)]
 
 - [Time2Vec: Learning a Vector Representation of Time](https://arxiv.org/abs/1907.05321)
 
@@ -5394,41 +5436,17 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - latent_ode](https://github.com/YuliaRubanova/latent_ode)]
 
-- [Enhancing the Locality and Breaking the Memory Bottleneck of Transformer on Time Series Forecasting](https://arxiv.org/abs/1907.00235) `NeurIPS 2019`
+- [Deep learning for time series classification: a review](https://arxiv.org/abs/1809.04356) `DMKD 2019`
 
-  - 29 Jun 2019, Shiyang Li, et al.
+  - 14 May 2019, Hassan Ismail Fawaz, et al.
 
-  - [[Code](https://github.com/mlpotter/Transformer_Time_Series)] [[Community Code](https://github.com/ghsama/ConvTransformerTimeSeries)]
+  - [[Official Code](https://github.com/hfawaz/dl-4-tsc)]
 
-- [Probabilistic Forecasting with Temporal Convolutional Neural Network](https://arxiv.org/abs/1906.04397) `Neurocomputing 2020`
+- [DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks](https://arxiv.org/abs/1704.04110) `IJF 2020`
 
-  - 11 Jun 2019, Yitian Chen, et al.
+  - 22 Feb 2019, David Salinas, et al.
 
-  - [[Official Code - deepTCN](https://github.com/oneday88/deepTCN)]
-
-- [N-BEATS: Neural basis expansion analysis for interpretable time series forecasting](https://arxiv.org/abs/1905.10437) `ICLR 2020`
-
-  - 24 May 2019, Boris N. Oreshkin, et al.
-
-  - [[Code](https://github.com/ElementAI/N-BEATS)]
-
-- [Time-Series Event Prediction with Evolutionary State Graph](https://arxiv.org/abs/1905.05006) `WSDM 2021`
-
-  - 10 May 2019, Wenjie Hu, et al.
-
-  - [[Official Code](https://github.com/VachelHU/EvoNet)]
-
-- [Deep Adaptive Input Normalization for Time Series Forecasting](https://arxiv.org/abs/1902.07892) `TNNLS 2020`
-
-  - 21 Feb 2019, Nikolaos Passalis, et al.
-
-  - [[Official Code](https://github.com/passalis/dain)]
-
-- [Unsupervised Scalable Representation Learning for Multivariate Time Series](https://arxiv.org/abs/1901.10738) `NeurIPS 2019`
-
-  - 30 Jan 2019, Jean-Yves Franceschi, et al.
-
-  - [[Official Code](https://github.com/White-Link/UnsupervisedScalableRepresentationLearningTimeSeries)]
+  - [[Code](https://github.com/jdb78/pytorch-forecasting)]
 
 - [Causal Discovery with Attention-Based Convolutional Neural Networks](https://www.mdpi.com/2504-4990/1/1/19) `Machine Learning and Knowledge Extraction 2019`
 
@@ -5444,12 +5462,6 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Code](https://github.com/LeeDoYup/RobustSTL)]
 
-- [Deep learning for time series classification: a review](https://arxiv.org/abs/1809.04356) `DMKD 2019`
-
-  - 12 Sep 2018, Hassan Ismail Fawaz, et al.
-
-  - [[Official Code](https://github.com/hfawaz/dl-4-tsc)]
-
 - [BRITS: Bidirectional Recurrent Imputation for Time Series](https://arxiv.org/abs/1805.10572) `NeurIPS 2018`
 
   - 27 May 2018, Wei Cao, et al.
@@ -5462,39 +5474,27 @@ Public benchmarks for forecasting and for the adjacent tasks, in alphabetical or
 
   - [[Official Code - TCN](https://github.com/locuslab/TCN)]
 
+- [Modeling Long- and Short-Term Temporal Patterns with Deep Neural Networks](https://arxiv.org/abs/1703.07015) `SIGIR 2018`
+
+  - 18 Apr 2018, Guokun Lai, et al.
+
+  - [[Official Code - LSTNet](https://github.com/laiguokun/LSTNet)]
+
 - [Universal features of price formation in financial markets: perspectives from Deep Learning](https://arxiv.org/abs/1803.06917) `Quantitative Finance 2019`
 
   - 19 Mar 2018, Justin Sirignano, et al.
 
-### 2017
-
 - [Graph Attention Networks](https://arxiv.org/abs/1710.10903) `ICLR 2018`
 
-  - 30 Oct 2017, Petar Veličković, et al.
+  - 04 Feb 2018, Petar Veličković, et al.
 
   - [[Code](https://github.com/PetarV-/GAT)]
 
-- [Attention Is All You Need](https://arxiv.org/abs/1706.03762) `NeurIPS 2017`
-
-  - 12 Jun 2017, Ashish Vaswani, et al.
-
-  - [[Code](https://github.com/huggingface/transformers)]
+### 2017
 
 - [Deep Learning for Precipitation Nowcasting: A Benchmark and A New Model](https://arxiv.org/abs/1706.03458) `NeurIPS 2017`
 
-  - 12 Jun 2017, Xingjian Shi, et al.
-
-- [DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks](https://arxiv.org/abs/1704.04110) `IJF 2020`
-
-  - 13 Apr 2017, David Salinas, et al.
-
-  - [[Code](https://github.com/jdb78/pytorch-forecasting)]
-
-- [Modeling Long- and Short-Term Temporal Patterns with Deep Neural Networks](https://arxiv.org/abs/1703.07015) `SIGIR 2018`
-
-  - 21 Mar 2017, Guokun Lai, et al.
-
-  - [[Official Code - LSTNet](https://github.com/laiguokun/LSTNet)]
+  - 05 Oct 2017, Xingjian Shi, et al.
 
 <!-- PAPERS_END -->
 
