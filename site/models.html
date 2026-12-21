@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Time series foundation models compared: architecture, size, data and license</title>
+  <meta name="description" content="Compare pretrained time series forecasting models by architecture, parameters, pretraining data, inputs, forecast type and license. Sort them and filter by commercial use.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Time series foundation models compared">
+  <meta property="og:description" content="Compare pretrained time series forecasting models by architecture, parameters, pretraining data, inputs, forecast type and license. Sort them and filter by commercial use.">
+  <meta property="og:url" content="https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/models.html">
+  <link rel="canonical" href="https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/models.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="models.js" defer></script>
+</head>
+<body class="wide">
+  <header class="hero">
+    <div class="wrap">
+      <nav class="site-nav" aria-label="Pages">
+        <a href="./">Papers</a>
+        <a href="models.html" aria-current="page">Foundation models</a>
+      </nav>
+      <p class="eyebrow">Model comparison</p>
+      <h1>Time Series Foundation Models</h1>
+      <p class="lead">Pretrained models that forecast series they were not trained on, one row for each model generation. Every value comes from the paper, the model card or the license file of the model, as of December 2026. The table describes the models and does not rank their accuracy.</p>
+      <ul class="stats" id="stats" hidden>
+        <li><strong id="stat-models"></strong> models</li>
+        <li><strong id="stat-weights"></strong> with released weights</li>
+        <li><strong id="stat-commercial"></strong> allow commercial use</li>
+        <li><strong id="stat-years"></strong></li>
+      </ul>
+      <p class="actions">
+        <a class="button primary" href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
+          Star on GitHub
+        </a>
+        <a class="button" href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning/blob/main/CONTRIBUTING.md#adding-or-correcting-a-foundation-model">Add a model or correct a value</a>
+        <a class="button" href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning#benchmarks">Accuracy leaderboards</a>
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form class="filters" id="filters" role="search">
+      <label class="search">
+        <span class="visually-hidden">Search models</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.68 11.74a6 6 0 1 1 1.06-1.06l3.04 3.04a.75.75 0 1 1-1.06 1.06l-3.04-3.04ZM11.5 7a4.5 4.5 0 1 0-9 0 4.5 4.5 0 0 0 9 0Z"/></svg>
+        <input type="search" id="q" placeholder="Search models" autocomplete="off" spellcheck="false">
+        <kbd title="Press / to search">/</kbd>
+      </label>
+      <label class="field">
+        <span>License</span>
+        <select id="use">
+          <option value="">Any license</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Forecast</span>
+        <select id="forecast">
+          <option value="">Any forecast</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Sort</span>
+        <select id="sort">
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+          <option value="name">Name A to Z</option>
+          <option value="largest">Largest first</option>
+          <option value="smallest">Smallest first</option>
+        </select>
+      </label>
+      <div class="checks">
+        <label class="check">
+          <input type="checkbox" id="multivariate">
+          <span>Multivariate</span>
+        </label>
+        <label class="check">
+          <input type="checkbox" id="covariates">
+          <span>Covariates</span>
+        </label>
+      </div>
+    </form>
+
+    <div class="summary">
+      <p class="count" id="count" role="status">Loading models…</p>
+      <button type="button" class="link-button" id="reset" hidden>Clear filters</button>
+    </div>
+
+    <div class="table-scroll" id="table-scroll" hidden>
+      <table class="models" id="models">
+        <thead>
+          <tr>
+            <th scope="col" class="col-model" data-sort-key="name"><button type="button" class="sort-button">Model</button></th>
+            <th scope="col" class="col-released" data-sort-key="released"><button type="button" class="sort-button">Released</button></th>
+            <th scope="col" class="col-architecture">Architecture</th>
+            <th scope="col" class="col-parameters" data-sort-key="parameters"><button type="button" class="sort-button">Parameters</button></th>
+            <th scope="col" class="col-data">Pretraining data</th>
+            <th scope="col" class="col-inputs">Inputs</th>
+            <th scope="col" class="col-forecast">Forecast</th>
+            <th scope="col" class="col-license">License</th>
+            <th scope="col" class="col-links">Links</th>
+          </tr>
+        </thead>
+      </table>
+    </div>
+
+    <noscript>
+      <p class="notice">This page needs JavaScript to show the models. The same table is in the <a href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning#foundation-model-comparison">README on GitHub</a>.</p>
+    </noscript>
+
+    <section class="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">How to read the table</h2>
+      <dl>
+        <dt>Model</dt>
+        <dd>The name links to the paper, or to the model card when there is no paper. The sizes of one generation share a row.</dd>
+        <dt>Released</dt>
+        <dd>The month of the first arXiv version of the paper. For a model that has no paper, or whose weights came out before the paper, it is the month the weights were published.</dd>
+        <dt>Parameters</dt>
+        <dd>The total parameters of each released size. Sorting by size uses the largest one.</dd>
+        <dt>Pretraining data</dt>
+        <dd>The corpus as the paper or the model card describes it.</dd>
+        <dt>Inputs</dt>
+        <dd>What the pretrained model reads without fine-tuning. A <code>Univariate</code> model forecasts each series on its own, and a <code>Multivariate</code> model forecasts related series together. With <code>covariates</code>, the model also reads other variables that help the forecast.</dd>
+        <dt>Forecast</dt>
+        <dd>The form of the output. <code>Point</code> is one value for each step. <code>Intervals</code> is a point forecast with prediction intervals from conformal prediction. <code>Quantiles</code>, <code>Samples</code> and <code>Distribution</code> are probabilistic forecasts, given as fixed quantile levels, as sample paths or as the parameters of a distribution.</dd>
+        <dt>License</dt>
+        <dd>The license of the released weights, which can differ from the license of the code. The label under it says what that license means for commercial use. <code>Commercial use limited</code> means that the license allows it only under a condition, such as a revenue limit, which the note in the row states. <code>API only</code> means that no weights are released. Read the license text before you use a model in a product.</dd>
+      </dl>
+      <p>The table lists general-purpose forecasting models that have a paper or a model card, and that anyone can use through released weights or a public API. It is a selection and not a complete list.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        Maintained on <a href="https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning">GitHub</a>.
+        The table is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        and is available as <a href="models.json">JSON</a>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
