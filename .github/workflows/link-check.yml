@@ -23,6 +23,19 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v7
 
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # The pages link to papers.json and models.json, which exist only in the built site.
+      - name: Build the site
+        run: python3 scripts/build_site.py --out _site
+
       # 403 and 429 are accepted because publishers and arXiv return them to
       # automated clients for pages that load fine in a browser.
       - name: Check links
@@ -38,7 +51,7 @@ jobs:
             --retry-wait-time 10
             --timeout 30
             --accept '100..=103,200..=299,403,429'
-            README.md CONTRIBUTING.md site/index.html
+            README.md CONTRIBUTING.md _site/index.html _site/models.html
           output: lychee/out.md
           fail: false
 
