@@ -12,6 +12,26 @@
   venue: "NeurIPS 2026"
   topics: [decomposition, distribution-shift]
 
+- title: "CoGenCast: A Coupled Autoregressive-Flow Generative Framework for Time Series Forecasting"
+  url: "https://arxiv.org/abs/2602.03564"
+  date: 2026-12-16
+  authors: "Mingyue Cheng, et al."
+  venue: "ICML 2026"
+  topics: [llm, generative]
+  links:
+    - label: "Official Code - CoGenCast"
+      url: "https://github.com/ustc-time-series/CoGenCast"
+
+- title: "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning"
+  url: "https://arxiv.org/abs/2602.03164"
+  date: 2026-12-14
+  authors: "Xiaoyu Tao, et al."
+  venue: "ICML 2026"
+  topics: [llm]
+  links:
+    - label: "Official Code - MemCast"
+      url: "https://github.com/ustc-time-series/MemCast"
+
 - title: "DynaPFN: Zero-Shot Dynamical System Forecasting with Tabular Prior-Fitted Networks"
   url: "https://openreview.net/forum?id=m581slK2rD"
   date: 2026-12-06
@@ -396,6 +416,16 @@
   venue: "NeurIPS 2026"
   topics: [foundation-models, multimodal, anomaly-detection]
 
+- title: "Towards Foundation Models for Zero-Shot Time Series Anomaly Detection: Leveraging Synthetic Data and Relative Context Discrepancy"
+  url: "https://arxiv.org/abs/2509.21190"
+  date: 2026-11-09
+  authors: "Tian Lan, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, anomaly-detection]
+  links:
+    - label: "Official Code - Time-RCD"
+      url: "https://github.com/thu-sail-lab/Time-RCD"
+
 - title: "Revisiting the Generic Transformer: Deconstructing a Strong Baseline for Time Series Foundation Models"
   url: "https://arxiv.org/abs/2602.06909"
   date: 2026-11-06
@@ -533,6 +563,13 @@
     - label: "Official Code - REMIND"
       url: "https://github.com/LvHaochenBANG/REMIND"
 
+- title: "Dynamic Relational Priming Improves Transformer in Multivariate Time Series"
+  url: "https://arxiv.org/abs/2509.12196"
+  date: 2026-10-22
+  authors: "Hunjae Lee, et al."
+  venue: "ICML 2026"
+  topics: [transformers, multivariate]
+
 - title: "Robust Residual Correction via Selective Deployment for Time Series Forecasting"
   url: "https://arxiv.org/abs/2512.22428"
   date: 2026-10-20
@@ -668,6 +705,16 @@
   venue: "NeurIPS 2026"
   topics: [foundation-models]
 
+- title: "ZeroDiff: Zero-Shot Time Series Reconstruction via Informed-Prior Diffusion"
+  url: "https://arxiv.org/abs/2609.37078"
+  date: 2026-09-29
+  authors: "Yingda Fan, et al."
+  venue: "ICML 2026"
+  topics: [generative, multivariate, spatio-temporal]
+  links:
+    - label: "Official Code - ZeroDiff"
+      url: "https://github.com/YingdaFan/ZeroDiff-ICML2026"
+
 - title: "Kairos: Toward Adaptive and Parameter-Efficient Time Series Foundation Models"
   url: "https://arxiv.org/abs/2509.25826"
   date: 2026-09-28
@@ -702,6 +749,13 @@
   venue: "NeurIPS 2026"
   topics: [foundation-models, probabilistic, efficiency]
 
+- title: "Position: A Dynamical Systems Perspective is Needed to Advance Time Series Modeling"
+  url: "https://arxiv.org/abs/2602.16864"
+  date: 2026-09-18
+  authors: "Daniel Durstewitz, et al."
+  venue: "ICML 2026"
+  topics: [survey]
+
 - title: "MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters"
   url: "https://arxiv.org/abs/2608.23473"
   date: 2026-09-03
@@ -711,6 +765,44 @@
   links:
     - label: "Official Code - MetaCaster"
       url: "https://github.com/D2I-Group/metacaster"
+
+- title: "Universal Redundancies in Time Series Foundation Models"
+  url: "https://arxiv.org/abs/2602.01605"
+  date: 2026-08-30
+  authors: "Anthony Bao, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, interpretability]
+  links:
+    - label: "Official Code - tsfm-lens"
+      url: "https://github.com/abao1999/tsfm-lens"
+
+- title: "Interpretability in Deep Time Series Models Demands Semantic Alignment"
+  url: "https://arxiv.org/abs/2602.02239"
+  date: 2026-08-20
+  authors: "Giovanni De Felice, et al."
+  venue: "ICML 2026"
+  topics: [interpretability, survey]
+
+- title: "The Label Horizon Paradox: Rethinking Supervision Targets in Financial Forecasting"
+  url: "https://arxiv.org/abs/2602.03395"
+  date: 2026-08-19
+  authors: "Chen-Hui Song, et al."
+  venue: "ICML 2026"
+  topics: [training, finance]
+
+- title: "How (Not) to Hybridize Neural and Mechanistic Models for Epidemiological Forecasting"
+  url: "https://arxiv.org/abs/2602.06323"
+  date: 2026-08-18
+  authors: "Yiqi Su, et al."
+  venue: "ICML 2026"
+  topics: [decomposition, distribution-shift]
+
+- title: "StarEmbed: Benchmarking Time Series Foundation Models on Astronomical Observations of Variable Stars"
+  url: "https://arxiv.org/abs/2510.06200"
+  date: 2026-08-13
+  authors: "Weijian Li, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, classification, benchmark]
 
 - title: "OATS: Online Data Augmentation for Time Series Foundation Models"
   url: "https://arxiv.org/abs/2601.19040"
@@ -732,6 +824,44 @@
     - label: "Official Code - Align-RAG"
       url: "https://github.com/masadi-99/align-rag"
 
+- title: "Invariant Representation Learning for Source-Free Time Series Forecasting with LLM-Centric Proxy Denoising"
+  url: "https://arxiv.org/abs/2510.05589"
+  date: 2026-08-06
+  authors: "Kangjia Yan, et al."
+  venue: "ICML 2026"
+  topics: [llm, distribution-shift]
+  links:
+    - label: "Official Code - TimeID"
+      url: "https://github.com/decisionintelligence/TimeID"
+
+- title: "Residual-Guided Multi-Resolution Refinement of Foundation Models: A Case Study in Drought Forecasting"
+  url: "https://arxiv.org/abs/2607.17507"
+  date: 2026-07-20
+  authors: "Wentao Gao, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, decomposition]
+
+- title: "Adaptive Time Series Reasoning via Segment Selection"
+  url: "https://arxiv.org/abs/2602.18645"
+  date: 2026-07-16
+  authors: "Shvat Messica, et al."
+  venue: "ICML 2026"
+  topics: [llm, training]
+
+- title: "Overcoming the Modality Gap in Context-Aided Forecasting"
+  url: "https://arxiv.org/abs/2603.12451"
+  date: 2026-07-15
+  authors: "Vincent Zhihao Zheng, et al."
+  venue: "ICML 2026"
+  topics: [multimodal, benchmark]
+
+- title: "Rethinking Multimodal Time-Series Forecasting Evaluation"
+  url: "https://arxiv.org/abs/2607.06973"
+  date: 2026-07-08
+  authors: "Haoxin Liu, et al."
+  venue: "ICML 2026"
+  topics: [multimodal, benchmark]
+
 - title: "Channel Adapter for Time Series Foundation Models in Zero-Shot Multivariate Forecasting"
   url: "https://proceedings.mlr.press/v306/li26bu.html"
   date: 2026-07-06
@@ -751,6 +881,260 @@
   links:
     - label: "Official Code - DualTimesField"
       url: "https://github.com/WisdomTogether/DualTimesField"
+
+- title: "Information Geometry Loss for Time Series Forecasting"
+  url: "https://openreview.net/forum?id=2NbXZDl4nB"
+  date: 2026-07-06
+  authors: "Jiayu Fang, et al."
+  venue: "ICML 2026"
+  topics: [training]
+
+- title: "ConFlux: Multivariate Time Series in Flux, One Unified Forecast in Confluence"
+  url: "https://openreview.net/forum?id=qugRvYjaFx"
+  date: 2026-07-06
+  authors: "Shiyu Wang, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, multivariate]
+
+- title: "Generative Modeling of Irregular Time Series via SDE-Induced Continuous-Discrete Variational Inference"
+  url: "https://openreview.net/forum?id=IXdjkxDXI0"
+  date: 2026-07-06
+  authors: "Zexin Yuan, et al."
+  venue: "ICML 2026"
+  topics: [generative, irregular]
+  links:
+    - label: "Official Code - SDE-VI"
+      url: "https://github.com/SamoyedY/SDE-VI"
+
+- title: "One Batch Is Enough: A Unified Dataset Condensation Framework for General Time Series Analysis"
+  url: "https://openreview.net/forum?id=i8FO7f2OYJ"
+  date: 2026-07-06
+  authors: "Wei Shao, et al."
+  venue: "ICML 2026"
+  topics: [efficiency, training]
+
+- title: "Robust Inter-Series Dependency Modeling for Time Series Forecasting via Information-Theoretic Alignment"
+  url: "https://openreview.net/forum?id=YQPQuHVLLQ"
+  date: 2026-07-06
+  authors: "Wuqing Yu, et al."
+  venue: "ICML 2026"
+  topics: [transformers, gnn, multivariate]
+  links:
+    - label: "Official Code - Consistent-CGTFra"
+      url: "https://github.com/05Pikachu24/Consistent-CGTFra"
+
+- title: "Time-Series Decomposition as a Standalone Task: A Mechanism-Driven Diagnostic Benchmark"
+  url: "https://openreview.net/forum?id=U5ZRwmfhTF"
+  date: 2026-07-06
+  authors: "Zipeng Wu, et al."
+  venue: "ICML 2026"
+  topics: [decomposition, benchmark]
+
+- title: "FIPN: Forward Self-Organizing Interpretable Polynomial Networks for Time Series Forecasting"
+  url: "https://openreview.net/forum?id=QlLPY2cWh4"
+  date: 2026-07-06
+  authors: "YiZhen Wang, et al."
+  venue: "ICML 2026"
+  topics: [efficiency, interpretability]
+
+- title: "See More, Forecast Better and Faster: Enhancing Time Series Foundation Models via Inference-Time Plug-and-Play Downsampling"
+  url: "https://openreview.net/forum?id=Ql4P9hu3Pa"
+  date: 2026-07-06
+  authors: "Longlong Xu, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, decomposition, efficiency]
+  links:
+    - label: "Official Code - SPRINT"
+      url: "https://github.com/NetManAIOps/SPRINT"
+
+- title: "Parameter Decorrelation via Transition-Variance Alignment for Multivariate Time-series Forecasting"
+  url: "https://openreview.net/forum?id=LIQfBYvHei"
+  date: 2026-07-06
+  authors: "Ji-Eun Choi, et al."
+  venue: "ICML 2026"
+  topics: [training]
+
+- title: "KITE: Knowledge-Guided Probabilistic Modeling for Time Series Forecasting with Exogenous Variables"
+  url: "https://openreview.net/forum?id=FYkXNAqq2D"
+  date: 2026-07-06
+  authors: "Hanyin Cheng, et al."
+  venue: "ICML 2026"
+  topics: [generative, probabilistic, multivariate]
+
+- title: "LagLLM: LLM-empowered lead–lag dependency learning for spatial-temporal time series forecasting"
+  url: "https://openreview.net/forum?id=64LGgWZ47X"
+  date: 2026-07-06
+  authors: "Binqing Wu, et al."
+  venue: "ICML 2026"
+  topics: [llm, spatio-temporal]
+  links:
+    - label: "Official Code - LagLLM"
+      url: "https://github.com/w2obin/LagLLM-2026"
+
+- title: "KineFlow: Kinematic Second-Order Flow Matching for Time-Series Forecasting"
+  url: "https://openreview.net/forum?id=5uxdusZsa7"
+  date: 2026-07-06
+  authors: "Haiqi Jiang, et al."
+  venue: "ICML 2026"
+  topics: [generative, probabilistic]
+
+- title: "TSFAdv: Frequency-Guided Black-Box Adversarial Attacks on Time Series Forecasting"
+  url: "https://openreview.net/forum?id=5i3hT9eZCT"
+  date: 2026-07-06
+  authors: "Qizhuo Han, et al."
+  venue: "ICML 2026"
+  topics: [decomposition]
+
+- title: "Not All Frequencies Are Equal: Energy-Adaptive Diffusion for Time Series Forecasting"
+  url: "https://openreview.net/forum?id=4kdkm56U5b"
+  date: 2026-07-06
+  authors: "Zining Qin, et al."
+  venue: "ICML 2026"
+  topics: [generative, decomposition]
+  links:
+    - label: "Official Code - EADiff"
+      url: "https://github.com/KurohaneReko/EADiff"
+
+- title: "Position: Time-Series Foundation Models Require Explicit Domain-Level Benchmarks"
+  url: "https://openreview.net/forum?id=W2eEMPjzIQ"
+  date: 2026-07-06
+  authors: "Md Asif Bin Syed, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, survey, benchmark]
+
+- title: "Revealing Scaling Paradox in Large-scale Time Series Models: Implications for More Efficient and Accurate Forecasting"
+  url: "https://openreview.net/forum?id=YmFkYtD6wO"
+  date: 2026-07-06
+  authors: "Xin Qiu, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, llm, efficiency]
+
+- title: "Time-PEFT: Temporal and Multichannel Complexity-Based Fine-Tuning for Time-Series Foundation Models"
+  url: "https://openreview.net/forum?id=n8seTOinYs"
+  date: 2026-07-06
+  authors: "Jihye Na, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, multivariate, efficiency]
+
+- title: "TimeSeed: Effective Time Series Forecasting with Sparse Endogenous Variables"
+  url: "https://openreview.net/forum?id=p6VlvdOky9"
+  date: 2026-07-06
+  authors: "Zhaowang Wu, et al."
+  venue: "ICML 2026"
+  topics: [linear-mlp, multivariate, irregular]
+
+- title: "Conditional Quantile Adjusted Conformal Prediction for Time Series"
+  url: "https://openreview.net/forum?id=I7qW7mXhRF"
+  date: 2026-07-06
+  authors: "Cheng Yu, et al."
+  venue: "ICML 2026"
+  topics: [probabilistic]
+
+- title: "TimeMRA: LLM-Empowered Time Series Forecasting via Multi-Scale Retrieval-Augmented Representations"
+  url: "https://openreview.net/forum?id=h3HLLGCfVy"
+  date: 2026-07-06
+  authors: "Zongjiang Shang, et al."
+  venue: "ICML 2026"
+  topics: [llm, decomposition]
+  links:
+    - label: "Official Code - TimeMRA"
+      url: "https://github.com/shangzongjiang/TimeMRA"
+
+- title: "Crisp: A Spectral-Based Interaction Strategy for Multivariate Time Series Forecasting"
+  url: "https://openreview.net/forum?id=avYLuILgcr"
+  date: 2026-07-06
+  authors: "Binwu Wang, et al."
+  venue: "ICML 2026"
+  topics: [multivariate, decomposition]
+
+- title: "DSENet: A Novel Dual-Stream Enhancement Network for Multi-Scale Non-Stationary Time Series Forecasting"
+  url: "https://openreview.net/forum?id=jAJJfsEwtd"
+  date: 2026-07-06
+  authors: "Yuhan Wang, et al."
+  venue: "ICML 2026"
+  topics: [decomposition]
+
+- title: "Anti-Aliasing Matters: A Dynamic Network for Time Series Forecasting"
+  url: "https://openreview.net/forum?id=fvfJWiTrfF"
+  date: 2026-07-06
+  authors: "Heng Zhou, et al."
+  venue: "ICML 2026"
+  topics: [cnn-rnn, decomposition]
+  links:
+    - label: "Official Code - DMANet"
+      url: "https://github.com/HenryZhou2024/DMANet"
+
+- title: "Decoupling Universal Laws and Environmental Heterogeneity: A Physics-Inspired Framework for Robust Spatio-Temporal Forecasting"
+  url: "https://openreview.net/forum?id=qiy68EEwhh"
+  date: 2026-07-06
+  authors: "Aoyu Liu, et al."
+  venue: "ICML 2026"
+  topics: [distribution-shift, spatio-temporal]
+
+- title: "KUMA: A Novel Framework with Koopman Separation and Efficient Multilevel Extraction in Time Series Forecasting"
+  url: "https://openreview.net/forum?id=KIJq2riCoy"
+  date: 2026-07-06
+  authors: "Sijie Xiong, et al."
+  venue: "ICML 2026"
+  topics: [transformers, distribution-shift]
+
+- title: "Bridging Dynamics and Data: A Unified Diffusion Framework for Mechanistically-Informed Epidemic Forecasting"
+  url: "https://openreview.net/forum?id=AY7L7acRtD"
+  date: 2026-07-06
+  authors: "Guanghui Min, et al."
+  venue: "ICML 2026"
+  topics: [generative, distribution-shift]
+
+- title: "Bootstrapped Exploration with Causal Reasoning: A Training Paradigm for Adaptive Forecasting Agent"
+  url: "https://openreview.net/forum?id=8d2LLxwU1r"
+  date: 2026-07-06
+  authors: "Qingwen Zeng, et al."
+  venue: "ICML 2026"
+  topics: [llm, automl]
+
+- title: "Taming the Recent-Data Bias: Towards Robust Time Series Forecasting with Global Context"
+  url: "https://openreview.net/forum?id=gDA03Yn3fi"
+  date: 2026-07-06
+  authors: "Longlong Xu, et al."
+  venue: "ICML 2026"
+  topics: [decomposition, training]
+  links:
+    - label: "Official Code - TameR"
+      url: "https://github.com/NetManAIOps/TameR"
+
+- title: "Zeus: Towards Tuning-Free Foundation Model for Time Series Analysis"
+  url: "https://arxiv.org/abs/2607.01918"
+  date: 2026-07-02
+  authors: "Yisong Fu, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models]
+  links:
+    - label: "Official Code - Zeus"
+      url: "https://github.com/GestaltCogTeam/Zeus"
+
+- title: "Mantis: Lightweight Foundation Model for Time Series Classification"
+  url: "https://arxiv.org/abs/2502.15637"
+  date: 2026-06-29
+  authors: "Vasilii Feofanov, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, classification]
+
+- title: "HEARTS: Benchmarking LLM Reasoning on Health Time Series"
+  url: "https://arxiv.org/abs/2603.06638"
+  date: 2026-06-27
+  authors: "Sirui Li, et al."
+  venue: "ICML 2026"
+  topics: [llm, benchmark]
+
+- title: "Benchmarking Physics-Informed Time-Series Models for Operational Global Station Weather Forecasting"
+  url: "https://arxiv.org/abs/2406.14399"
+  date: 2026-06-17
+  authors: "Tao Han, et al."
+  venue: "ICML 2026"
+  topics: [spatio-temporal, benchmark]
+  links:
+    - label: "Official Code - WEATHER-5K"
+      url: "https://github.com/taohan10200/WEATHER-5K"
 
 - title: "FlowState: Sampling-Rate-Equivariant Time-Series Forecasting"
   url: "https://arxiv.org/abs/2508.05287"
@@ -772,6 +1156,16 @@
     - label: "Official Code - TS-ICL"
       url: "https://github.com/EDF-Lab/ts-icl"
 
+- title: "Lightweight and Interpretable Transformer via Mixed Graph Algorithm Unrolling for Traffic Forecast"
+  url: "https://arxiv.org/abs/2505.13102"
+  date: 2026-06-11
+  authors: "Ji Qi, et al."
+  venue: "ICML 2026"
+  topics: [gnn, spatio-temporal, efficiency]
+  links:
+    - label: "Official Code - Unrolling-GSP-STForecast"
+      url: "https://github.com/SingularityUndefined/Unrolling-GSP-STForecast"
+
 - title: "Falcon-X: A Time Series Foundation Model for Heterogeneous Multivariate Modeling"
   url: "https://arxiv.org/abs/2605.27286"
   date: 2026-06-09
@@ -790,6 +1184,43 @@
   links:
     - label: "Official Code - toto"
       url: "https://github.com/DataDog/toto"
+
+- title: "Robust Causal Discovery in Real-World Time Series with Power-Laws"
+  url: "https://arxiv.org/abs/2507.12257"
+  date: 2026-06-03
+  authors: "Matteo Tusoni, et al."
+  venue: "ICML 2026"
+  topics: [decomposition, interpretability]
+  links:
+    - label: "Official Code - PLACy"
+      url: "https://github.com/matteotusoni/PLACy"
+
+- title: "It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks"
+  url: "https://arxiv.org/abs/2602.12147"
+  date: 2026-06-03
+  authors: "Zhongzheng Qiao, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, benchmark]
+
+- title: "TimeOmni-VL: Unified Models for Time Series Understanding and Generation"
+  url: "https://arxiv.org/abs/2602.17149"
+  date: 2026-06-02
+  authors: "Tong Guan, et al."
+  venue: "ICML 2026"
+  topics: [llm, multimodal]
+  links:
+    - label: "Official Code - TimeOmni-VL"
+      url: "https://github.com/AntonGuan/TimeOmni-VL"
+
+- title: "Latent Laplace Diffusion for Irregular Multivariate Time Series"
+  url: "https://arxiv.org/abs/2605.19805"
+  date: 2026-06-02
+  authors: "Zinuo You, et al."
+  venue: "ICML 2026"
+  topics: [generative, irregular]
+  links:
+    - label: "Official Code - LLapDiffusion"
+      url: "https://github.com/pixelhero98/LLapDiffusion"
 
 - title: "RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting"
   url: "https://arxiv.org/abs/2606.02852"
@@ -811,6 +1242,27 @@
     - label: "Official Code - wlcw"
       url: "https://github.com/LucaButera/wlcw"
 
+- title: "Byte Pair Encoding for Efficient Time Series Forecasting"
+  url: "https://arxiv.org/abs/2505.14411"
+  date: 2026-06-01
+  authors: "Leon Götz, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, efficiency]
+
+- title: "PATRA: Pattern-Aware Alignment and Balanced Reasoning for Time Series Question Answering"
+  url: "https://arxiv.org/abs/2602.23161"
+  date: 2026-06-01
+  authors: "Junkai Lu, et al."
+  venue: "ICML 2026"
+  topics: [llm, multimodal]
+
+- title: "AnomSeer: Reinforcing Multimodal LLMs to Reason for Time-Series Anomaly Detection"
+  url: "https://arxiv.org/abs/2602.08868"
+  date: 2026-05-31
+  authors: "Junru Zhang, et al."
+  venue: "ICML 2026"
+  topics: [llm, multimodal, anomaly-detection]
+
 - title: "Position: Current Benchmarking Hinders Real Progress in Deep Learning for Time Series Forecasting"
   url: "https://arxiv.org/abs/2512.22702"
   date: 2026-05-30
@@ -821,12 +1273,52 @@
     - label: "Official Code - deep-forecasting-benchmarking-issues"
       url: "https://github.com/valentina-moretti/deep-forecasting-benchmarking-issues"
 
+- title: "DistMatch: Adaptive Binning via Distribution Matching for Robust Sequential Conformal Prediction"
+  url: "https://arxiv.org/abs/2606.00690"
+  date: 2026-05-30
+  authors: "Enver Menadjiev, et al."
+  venue: "ICML 2026"
+  topics: [probabilistic, distribution-shift]
+  links:
+    - label: "Official Code - DistMatch"
+      url: "https://github.com/enver1323/dist_match_conformal"
+
+- title: "Generalizing Multi-Scale Time-Series Modeling with a Single Operator"
+  url: "https://arxiv.org/abs/2605.31129"
+  date: 2026-05-29
+  authors: "Cheonwoo Lee, et al."
+  venue: "ICML 2026"
+  topics: [decomposition]
+  links:
+    - label: "Official Code - SiGMA"
+      url: "https://github.com/cheonwoolee/SiGMA"
+
 - title: "Rethinking Post-Training Recipes for Multimodal Time-Series Forecasting"
   url: "https://arxiv.org/abs/2605.29401"
   date: 2026-05-28
   authors: "Haoxin Liu, et al."
   venue: "NeurIPS 2026"
   topics: [foundation-models, llm, multimodal]
+
+- title: "Beyond Model Ranking: Predictability-Aligned Evaluation for Time Series Forecasting"
+  url: "https://arxiv.org/abs/2509.23074"
+  date: 2026-05-27
+  authors: "Wanjin Feng, et al."
+  venue: "ICML 2026"
+  topics: [benchmark]
+  links:
+    - label: "Official Code - TS_Predictability"
+      url: "https://github.com/WanjinVon/TS_Predictability"
+
+- title: "TelecomTS: A Multi-Modal Observability Dataset for Time Series and Language Analysis"
+  url: "https://arxiv.org/abs/2510.06063"
+  date: 2026-05-27
+  authors: "Austin Feng, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, multimodal, benchmark]
+  links:
+    - label: "Official Code - TelecomTS"
+      url: "https://github.com/Ali-maatouk/TelecomTS"
 
 - title: "Beyond Holistic Models: Systematic Component-level Benchmarking of Deep Multivariate Time-Series Forecasting"
   url: "https://arxiv.org/abs/2605.26562"
@@ -838,12 +1330,107 @@
     - label: "Official Code - TSCOMP"
       url: "https://github.com/SUFE-AILAB/TSCOMP"
 
+- title: "TimeGuard: Channel-wise Pool Training for Backdoor Defense in Time Series Forecasting"
+  url: "https://arxiv.org/abs/2605.22365"
+  date: 2026-05-25
+  authors: "Quang Duc Nguyen, et al."
+  venue: "ICML 2026"
+  topics: [training]
+  links:
+    - label: "Official Code - TimeGuard"
+      url: "https://github.com/qducnguyen/TimeGuard"
+
+- title: "L-Drive: Beyond a Single Mapping-Latent Context Drives Time Series Forecasting"
+  url: "https://arxiv.org/abs/2605.17730"
+  date: 2026-05-25
+  authors: "Fan Zhang, et al."
+  venue: "ICML 2026"
+  topics: [distribution-shift]
+
 - title: "AME-TS: Anchored Mixture-of-Experts for Time Series Forecasting"
   url: "https://arxiv.org/abs/2605.25166"
   date: 2026-05-24
   authors: "Rui Wang, et al."
   venue: "NeurIPS 2026"
   topics: [foundation-models, efficiency]
+
+- title: "DropoutTS: Sample-Adaptive Dropout for Robust Time Series Forecasting"
+  url: "https://arxiv.org/abs/2601.21726"
+  date: 2026-05-23
+  authors: "Siru Zhong, et al."
+  venue: "ICML 2026"
+  topics: [training]
+  links:
+    - label: "Official Code - DropoutTS"
+      url: "https://github.com/CityMind-Lab/DropoutTS"
+
+- title: "Parametric Prior Mapping Framework for Non-stationary Probabilistic Time Series Forecasting"
+  url: "https://arxiv.org/abs/2605.23402"
+  date: 2026-05-22
+  authors: "Jinglin Li, et al."
+  venue: "ICML 2026"
+  topics: [generative, probabilistic, distribution-shift]
+  links:
+    - label: "Official Code - PPM"
+      url: "https://github.com/ljl8336/PPM"
+
+- title: "Dynamic TMoE: A Drift-Aware Dynamic Mixture of Experts Framework for Non-Stationary Time Series Forecasting"
+  url: "https://arxiv.org/abs/2605.20678"
+  date: 2026-05-20
+  authors: "Jiawen Zhu, et al."
+  venue: "ICML 2026"
+  topics: [distribution-shift]
+  links:
+    - label: "Official Code - Dynamic TMoE"
+      url: "https://github.com/andone-07/Dynamic-TMoE"
+
+- title: "PULSE: Generative Phase Evolution for Non-Stationary Time Series Forecasting"
+  url: "https://arxiv.org/abs/2605.16793"
+  date: 2026-05-20
+  authors: "Yangyou Liu, et al."
+  venue: "ICML 2026"
+  topics: [decomposition, distribution-shift]
+  links:
+    - label: "Official Code - PULSE"
+      url: "https://github.com/Gemost/PULSE"
+
+- title: "Reviving Error Correction in Modern Deep Time-Series Forecasting"
+  url: "https://arxiv.org/abs/2605.21088"
+  date: 2026-05-20
+  authors: "Minh Hoang Nguyen, et al."
+  venue: "ICML 2026"
+  topics: [decomposition, training]
+
+- title: "Beyond Extrapolation: Knowledge Utilization Paradigm with Bidirectional Inspiration for Time Series Forecasting"
+  url: "https://arxiv.org/abs/2605.19249"
+  date: 2026-05-19
+  authors: "Liu Chong, et al."
+  venue: "ICML 2026"
+  topics: [training]
+
+- title: "Olivia: Harmonizing Time Series Foundation Models with Power Spectral Density"
+  url: "https://arxiv.org/abs/2605.17340"
+  date: 2026-05-19
+  authors: "Jingru Fei, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, decomposition]
+  links:
+    - label: "Official Code - Olivia"
+      url: "https://github.com/TSTS13/Olivia"
+
+- title: "Nested Spatio-Temporal Time Series Forecasting"
+  url: "https://arxiv.org/abs/2605.16447"
+  date: 2026-05-19
+  authors: "Yinghao Ai, et al."
+  venue: "ICML 2026"
+  topics: [spatio-temporal]
+
+- title: "PESD-TSF: A Period-Aware and Explicit Structured Decomposition Framework for Long-Term Time Series Forecasting"
+  url: "https://arxiv.org/abs/2605.16449"
+  date: 2026-05-15
+  authors: "Hua Wang, et al."
+  venue: "ICML 2026"
+  topics: [multivariate, decomposition]
 
 - title: "SeesawNet: Towards Non-stationary Time Series Forecasting with Balanced Modeling of Common and Specific Dependencies"
   url: "https://arxiv.org/abs/2605.14551"
@@ -855,6 +1442,40 @@
     - label: "Official Code - SeesawNet"
       url: "https://github.com/dreamone-Lee/SeesawNet"
 
+- title: "ReNF: Rethinking the Design of Neural Long-Term Time Series Forecasters"
+  url: "https://arxiv.org/abs/2509.25914"
+  date: 2026-05-14
+  authors: "Yihang Lu, et al."
+  venue: "ICML 2026"
+  topics: [linear-mlp, training]
+  links:
+    - label: "Official Code - ReNF"
+      url: "https://github.com/Luoauoa/ReNF"
+
+- title: "What if Tomorrow is the World Cup Final? Counterfactual Time Series Forecasting with Textual Conditions"
+  url: "https://arxiv.org/abs/2605.14422"
+  date: 2026-05-14
+  authors: "Shuqi Gu, et al."
+  venue: "ICML 2026"
+  topics: [multimodal, benchmark]
+
+- title: "Time Series Forecasting Through the Lens of Dynamics"
+  url: "https://arxiv.org/abs/2507.15774"
+  date: 2026-05-14
+  authors: "Alexis-Raja Brachet, et al."
+  venue: "ICML 2026"
+  topics: [transformers, linear-mlp]
+
+- title: "DRL-STAF: A Deep Reinforcement Learning Framework for State-Aware Forecasting of Complex Multivariate Hidden Markov Processes"
+  url: "https://arxiv.org/abs/2605.14632"
+  date: 2026-05-14
+  authors: "Manrui Jiang, et al."
+  venue: "ICML 2026"
+  topics: [state-space]
+  links:
+    - label: "Official Code - DRL-STAF"
+      url: "https://github.com/Jiangmanrui/DRL-STAF"
+
 - title: "Characteristic Root Analysis and Regularization for Linear Time Series Forecasting"
   url: "https://arxiv.org/abs/2509.23597"
   date: 2026-05-13
@@ -864,6 +1485,16 @@
   links:
     - label: "Official Code - RootPurge"
       url: "https://github.com/Wangzzzzzzzz/RootPurge"
+
+- title: "From Observations to States: Latent Time Series Forecasting"
+  url: "https://arxiv.org/abs/2602.00297"
+  date: 2026-05-12
+  authors: "Jie Yang, et al."
+  venue: "ICML 2026"
+  topics: [training, representation-learning]
+  links:
+    - label: "Official Code - LatentTSF"
+      url: "https://github.com/Muyiiiii/LatentTSF"
 
 - title: "TimeClaw: A Time-Series AI Agent with Exploratory Execution Learning"
   url: "https://arxiv.org/abs/2605.10038"
@@ -889,6 +1520,13 @@
   venue: "NeurIPS 2026"
   topics: [gnn, decomposition, finance]
 
+- title: "What If We Let Forecasting Forget? A Sparse Bottleneck for Cross-Variable Dependencies"
+  url: "https://arxiv.org/abs/2605.08289"
+  date: 2026-05-08
+  authors: "Fan Zhang, et al."
+  venue: "ICML 2026"
+  topics: [multivariate]
+
 - title: "Does Synthetic Data Help? Empirical Evidence from Deep Learning Time Series Forecasters"
   url: "https://arxiv.org/abs/2605.06032"
   date: 2026-05-07
@@ -898,6 +1536,61 @@
   links:
     - label: "Official Code - synthetic-ts"
       url: "https://github.com/hugoiscracked/synthetic-ts"
+
+- title: "TSRBench: A Comprehensive Multi-task Multi-modal Time Series Reasoning Benchmark for Generalist Models"
+  url: "https://arxiv.org/abs/2601.18744"
+  date: 2026-05-07
+  authors: "Fangxu Yu, et al."
+  venue: "ICML 2026"
+  topics: [llm, multimodal, benchmark]
+
+- title: "Time series saliency maps: explaining models across multiple domains"
+  url: "https://arxiv.org/abs/2505.13100"
+  date: 2026-05-07
+  authors: "Christodoulos Kechris, et al."
+  venue: "ICML 2026"
+  topics: [interpretability]
+
+- title: "Time Series Reasoning via Process-Verifiable Thinking Data Synthesis and Scheduling for Tailored LLM Reasoning"
+  url: "https://arxiv.org/abs/2602.07830"
+  date: 2026-05-07
+  authors: "Jiahui Zhou, et al."
+  venue: "ICML 2026"
+  topics: [llm, training]
+
+- title: "Delving into Non-Exchangeability for Conformal Prediction in Graph-Structured Multivariate Time Series"
+  url: "https://arxiv.org/abs/2605.04957"
+  date: 2026-05-06
+  authors: "Ruichao Guo, et al."
+  venue: "ICML 2026"
+  topics: [probabilistic, decomposition, spatio-temporal]
+
+- title: "HELIX: Hybrid Encoding with Learnable Identity and Cross-dimensional Synthesis for Time Series Imputation"
+  url: "https://arxiv.org/abs/2605.02278"
+  date: 2026-05-04
+  authors: "Fengming Zhang, et al."
+  venue: "ICML 2026"
+  topics: [transformers, multivariate, irregular]
+  links:
+    - label: "Official Code - HELIX"
+      url: "https://github.com/milaogou/HELIX"
+
+- title: "Ellipsoidal Time Series Forecasting"
+  url: "https://arxiv.org/abs/2505.17370"
+  date: 2026-05-02
+  authors: "Qilin Wang"
+  venue: "ICML 2026"
+  topics: [probabilistic, distribution-shift]
+
+- title: "CombinationTS: A Modular Framework for Understanding Time-Series Forecasting Models"
+  url: "https://arxiv.org/abs/2605.01231"
+  date: 2026-05-02
+  authors: "Xiaorui Wang, et al."
+  venue: "ICML 2026"
+  topics: [benchmark]
+  links:
+    - label: "Official Code - CombinationTS"
+      url: "https://github.com/BenchCouncil/CombinationTS"
 
 - title: "PAMod: Modeling Cyclical Shifts via Phase-Amplitude Modulation for Non-stationary Time Series Forecasting"
   url: "https://arxiv.org/abs/2605.00466"
@@ -945,6 +1638,13 @@
     - label: "Official Code - Timer-S1"
       url: "https://huggingface.co/bytedance-research/Timer-S1"
 
+- title: "TFRBench: A Reasoning Benchmark for Evaluating Forecasting Systems"
+  url: "https://arxiv.org/abs/2604.05364"
+  date: 2026-04-07
+  authors: "Md Atik Ahamed, et al."
+  venue: "ICML 2026"
+  topics: [llm, benchmark]
+
 - title: "TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness"
   url: "https://arxiv.org/abs/2506.06482"
   date: 2026-03-25
@@ -971,6 +1671,13 @@
   authors: "Aobo Liang, et al."
   topics: [foundation-models, multivariate]
 
+- title: "Baguan-TS: A Sequence-Native In-Context Learning Model for Time Series Forecasting with Covariates"
+  url: "https://arxiv.org/abs/2603.17439"
+  date: 2026-03-18
+  authors: "Linxiao Yang, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, multivariate]
+
 - title: "Unlocking the Value of Text: Event-Driven Reasoning and Multi-Level Alignment for Time Series Forecasting"
   url: "https://arxiv.org/abs/2603.15452"
   date: 2026-03-16
@@ -981,6 +1688,13 @@
     - label: "Official Code - VoT"
       url: "https://github.com/decisionintelligence/VoT"
 
+- title: "From Text to Forecasts: Bridging Modality Gap with Temporal Evolution Semantic Space"
+  url: "https://arxiv.org/abs/2603.12664"
+  date: 2026-03-16
+  authors: "Lehui Li, et al."
+  venue: "ICML 2026"
+  topics: [llm, multimodal]
+
 - title: "TimeCAP: A Channel-Aware Pre-Training Framework for Multivariate Time Series Forecasting"
   url: "https://ojs.aaai.org/index.php/AAAI/article/view/39700"
   date: 2026-03-14
@@ -990,6 +1704,13 @@
   links:
     - label: "Official Code - TimeCAP"
       url: "https://github.com/RCR-LYY/TimeCAP"
+
+- title: "TsLLM: Augmenting LLMs for General Time Series Understanding and Prediction"
+  url: "https://arxiv.org/abs/2510.01111"
+  date: 2026-03-14
+  authors: "Felix Parker, et al."
+  venue: "ICML 2026"
+  topics: [llm, multimodal]
 
 - title: "From Tokenizer Bias to Backbone Capability: A Controlled Study of LLMs for Time Series Forecasting"
   url: "https://arxiv.org/abs/2504.08818"
@@ -1078,6 +1799,13 @@
     - label: "Official Code - MixLinear"
       url: "https://github.com/aitianma/MixLinear"
 
+- title: "OpenTSLM: Time-Series Language Models for Reasoning over Multivariate Medical Text- and Time-Series Data"
+  url: "https://arxiv.org/abs/2510.02410"
+  date: 2026-02-14
+  authors: "Patrick Langer, et al."
+  venue: "ICML 2026"
+  topics: [llm, multimodal]
+
 - title: "Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting"
   url: "https://arxiv.org/abs/2510.06419"
   date: 2026-02-11
@@ -1126,6 +1854,30 @@
   links:
     - label: "Official Code - EvolutionaryForecasting"
       url: "https://github.com/PoorOtterBob/EvolutionaryForecasting"
+
+- title: "ChaosNexus: A Foundation Model for ODE-based Chaotic System Forecasting with Hierarchical Multi-scale Awareness"
+  url: "https://arxiv.org/abs/2509.21802"
+  date: 2026-02-01
+  authors: "Chang Liu, et al."
+  venue: "ICML 2026"
+  topics: [foundation-models, decomposition]
+  links:
+    - label: "Official Code - ChaosNexus"
+      url: "https://github.com/tsinghua-fib-lab/ChaosNexus"
+
+- title: "SEER: Transformer-based Robust Time Series Forecasting via Automated Patch Enhancement and Replacement"
+  url: "https://arxiv.org/abs/2602.00589"
+  date: 2026-01-31
+  authors: "Xiangfei Qiu, et al."
+  venue: "ICML 2026"
+  topics: [transformers]
+
+- title: "Bridging Time and Frequency: A Joint Modeling Framework for Irregular Multivariate Time Series Forecasting"
+  url: "https://arxiv.org/abs/2602.00582"
+  date: 2026-01-31
+  authors: "Xiangfei Qiu, et al."
+  venue: "ICML 2026"
+  topics: [decomposition, irregular]
 
 - title: "Conformal Prediction Algorithms for Time Series Forecasting: Methods and Benchmarking"
   url: "https://arxiv.org/abs/2601.18509"
