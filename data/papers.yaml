@@ -503,6 +503,15 @@
     - label: "Official Code - TimeES"
       url: "https://github.com/wwy155/TimeES"
 
+- title: "Memory in Deep Time-Series Models"
+  url: "https://arxiv.org/abs/2609.06006"
+  date: 2026-09-05
+  authors: "Minh Hoang Nguyen, et al."
+  topics: [survey]
+  links:
+    - label: "Official Code - Time-series-memory"
+      url: "https://github.com/DA2I2-SLM/Time-series-memory"
+
 - title: "MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters"
   url: "https://arxiv.org/abs/2608.23473"
   date: 2026-08-24
