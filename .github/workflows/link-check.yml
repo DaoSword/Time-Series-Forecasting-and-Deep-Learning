@@ -15,10 +15,28 @@ concurrency:
 
 env:
   ISSUE_TITLE: Broken links report
+  # 401, 403 and 429 are accepted because publishers, arXiv and sites behind a
+  # bot check return them to automated clients for pages that load fine in a
+  # browser. Loopback addresses are skipped because CONTRIBUTING.md names the
+  # local preview. The cache keeps only the links that passed.
+  LYCHEE_ARGS: >-
+    --no-progress
+    --cache
+    --max-concurrency 16
+    --host-concurrency 2
+    --host-request-interval 500ms
+    --max-retries 3
+    --retry-wait-time 10
+    --timeout 30
+    --accept '100..=103,200..=299,401,403,429'
+    --exclude-loopback
+    README.md CONTRIBUTING.md _site/index.html _site/models.html _site/venues/index.html
 
 jobs:
   check:
     runs-on: ubuntu-latest
+    outputs:
+      exit_code: ${{ steps.lychee.outputs.exit_code }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
@@ -36,31 +54,58 @@ jobs:
       - name: Build the site
         run: python3 scripts/build_site.py --out _site
 
-      # 403 and 429 are accepted because publishers and arXiv return them to
-      # automated clients for pages that load fine in a browser. Loopback
-      # addresses are skipped because CONTRIBUTING.md names the local preview.
       - name: Check links
         id: lychee
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          args: >-
-            --no-progress
-            --max-concurrency 16
-            --host-concurrency 2
-            --host-request-interval 500ms
-            --max-retries 3
-            --retry-wait-time 10
-            --timeout 30
-            --accept '100..=103,200..=299,403,429'
-            --exclude-loopback
-            README.md CONTRIBUTING.md _site/index.html _site/models.html _site/venues/index.html
+          args: ${{ env.LYCHEE_ARGS }}
+          output: lychee/out.md
+          fail: false
+
+      - name: Save the results and the site for the second check
+        if: steps.lychee.outputs.exit_code != '0'
+        uses: actions/upload-artifact@v7
+        with:
+          name: link-check
+          path: |
+            .lycheecache
+            _site
+          include-hidden-files: true
+          retention-days: 7
+
+  # A site can be down for a few minutes, or not answer one runner's address.
+  # Links that failed are checked again later from another runner, and only the
+  # links that fail both times are reported.
+  report:
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Get the results of the first check
+        if: needs.check.outputs.exit_code != '0'
+        uses: actions/download-artifact@v8
+        with:
+          name: link-check
+
+      - name: Wait before the second check
+        if: needs.check.outputs.exit_code != '0'
+        run: sleep 600
+
+      - name: Check the failed links again
+        id: recheck
+        if: needs.check.outputs.exit_code != '0'
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: ${{ env.LYCHEE_ARGS }}
           output: lychee/out.md
           fail: false
 
       - name: Open, update or close the report issue
         env:
           GH_TOKEN: ${{ github.token }}
-          LYCHEE_EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+          LYCHEE_EXIT_CODE: ${{ steps.recheck.outputs.exit_code || needs.check.outputs.exit_code }}
         run: |
           number=$(gh issue list --state open --limit 200 --json number,title \
             --jq "[.[] | select(.title == \"$ISSUE_TITLE\")][0].number // empty")
